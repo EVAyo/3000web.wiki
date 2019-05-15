@@ -1,7 +1,12 @@
 ```diff
+
+
 - 把三千问看清楚，不要在群里重複提问有关问题
+
 - 禁止私聊 / 群@打扰（時段性: 每日22点-次日8点），
+
 - 违者可能获得本群豪华“单程飞机票”。
+
 ```
 
 # 群购信息区
@@ -28,17 +33,18 @@
   
 如果觉得价格高，可以购买[NanoPi NEO2单板与配件](#2-NanoPi-NEO2-单板与配件) **`(自行注意型号规格)`**  　　
 
-1. * NanoPi NEO2 套件 (最新版本V11)  包括：  
-  -   NanoPi NEO2 主板   
-  -   OLED显示屏扩展板   
-  -   铝合金外壳    
-2. * V11接口规格:  
-  -   USB口
-  -   1000M网络接口 
-  -   3.5mm音频 
-  -   内存卡插孔
-  -   供电插孔   
-3. 屏幕支持性说明: 已支持屏幕驱动，可以显示负载、网速、时间、温度等信息
+1.  NanoPi NEO2 套件 (最新版本V11)  包括：  
+      -   NanoPi NEO2 主板   
+      -   OLED显示屏扩展板   
+      -   铝合金外壳    
+2.  V11接口规格:  
+      -   USB口
+      -   1000M网络接口 
+      -   3.5mm音频 
+      -   内存卡插孔
+      -   供电插孔   
+3. 屏幕支持性说明: 
+      -   已支持屏幕驱动，可以显示负载、网速、时间、温度等信息
 
  <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2B.png" alt="图片" align=center />  
  <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2C.png" alt="图片" align=center />  
