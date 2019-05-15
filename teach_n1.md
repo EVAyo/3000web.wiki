@@ -68,11 +68,11 @@ B. 烧录固件U盘准备
 2. 使用烧录工具将固件烧入U盘，写入完成后，拔出U盘待用。
 　　  
   
-   <img width = "700" src="https://github.com/pin1group/300web/blob/master/images/etcher.png" alt="图片" align=center />  
+   <img width = "700" src="https://github.com/pin1group/3000web/blob/master/images/etcher.png" alt="图片" align=center />  
 
    **`建议`**: Etcher界面  
 　　  
-   <img width = "700" src="https://github.com/pin1group/300web/blob/master/t_images/win32diskimager01.png" alt="图片" align=center />  
+   <img width = "700" src="https://github.com/pin1group/3000web/blob/master/t_images/win32diskimager01.png" alt="图片" align=center />  
 
     Win32diskimager 界面   
     (注意：二次写入固件前需要先将内存卡中所有分区删除！)  
@@ -100,19 +100,19 @@ C. 原厂N1盒子降级-打开U盘启动
 
 2. N1降级
    1) 在N1盒子上开启adb : 连续多次(4次)点击 “固件版本号”  
-       <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/n1set02.png" alt="图片" align=center />      
+       <img width = "500" src="https://github.com/pin1group/3000web/blob/master/t_images/n1set02.png" alt="图片" align=center />      
         
   
    2) 盒子通过有线或Wifi 后， 纪录获取的 **`IP地址`** （如下图IP为192.168.2.105) 。
-       <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/n1set03.png" alt="图片" align=center />      
+       <img width = "500" src="https://github.com/pin1group/3000web/blob/master/t_images/n1set03.png" alt="图片" align=center />      
        
   
    3) 使用电脑连接盒子， 打开 `一键降级工具` ， 进行降级工作:  
       选择［２］进行N1盒子降级， 输入盒子IP ，出现如下图所示：  
-       <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/n1set04.png" alt="图片" align=center />     
+       <img width = "500" src="https://github.com/pin1group/3000web/blob/master/t_images/n1set04.png" alt="图片" align=center />     
        
    4) 按任意键开始降级。降级成功后(**`盒子显示版本不变`**)，等待盒子重启。
-      <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/n1set05.png" alt="图片" align=center />      
+      <img width = "500" src="https://github.com/pin1group/3000web/blob/master/t_images/n1set05.png" alt="图片" align=center />      
  
 
 
@@ -130,11 +130,11 @@ C. 原厂N1盒子降级-打开U盘启动
       - 日后把系统刷入EMMC，可重刷固件U盘。  
     
       盒子出现下图所示  
-      <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/n1set06.png" alt="图片" align=center />      
+      <img width = "500" src="https://github.com/pin1group/3000web/blob/master/t_images/n1set06.png" alt="图片" align=center />      
      
 
       此处代表N1盒子开机时，能够成功自动启动U盘上的系统。
-      <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/n1set07.png" alt="图片" align=center />      
+      <img width = "500" src="https://github.com/pin1group/3000web/blob/master/t_images/n1set07.png" alt="图片" align=center />      
  
       部份无法正常运作情况原因: 
       - 刷固件错误或失败，重新刷固件。
