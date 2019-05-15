@@ -7,8 +7,8 @@
 * [Pi教程](https://github.com/pin1group/300web/wiki/teach_pi)
 
 # 其他玩法
-* [N1玩法](優惠)
-* [Pi玩法](優惠)
+* [N1玩法]()
+* [Pi玩法]()
 
 # 其他
 * [
