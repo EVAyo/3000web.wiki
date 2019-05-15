@@ -73,10 +73,8 @@ https://item.taobao.com/item.htm?id=572291731778
 
 # 优惠安利区
 
-
-需要买魅视9018 usb dac 的或者华硕耳放的 可以 刷群主脸 dac 5折 耳放 75折
  
-|  DAC购买：|  
+|  魅视9018 USB DAC购买：|  
 |------------|  
 | <img width = "500" src="https://img.alicdn.com/imgextra/i1/1840220527/TB2Xm6WyS8mpuFjSZFMXXaxpVXa_!!1840220527.jpg" alt="图片" align=center />  | 
 |  优惠： 5折 |   
