@@ -30,7 +30,7 @@
 - ‼️‼️‼️  我们只负责谈价，功能性开发纯属爱好。  ‼️‼️‼️ 
 ```
 
- <img width = "500" src="https://github.com/pin1group/300web/blob/master/images/neo2A.png" alt="图片" align=center />  
+ <img width = "500" src="https://github.com/pin1group/3000web/blob/master/images/neo2A.png" alt="图片" align=center />  
 
 在下单时，请写上备注  **`《Blacktitty推荐NEO2-512MB主板+OLED+金属壳+运费=265》`** 。  
 然后等待或联系卖家把 **`价格修改为￥265后再付款（包邮）`** 。  
@@ -50,9 +50,9 @@
 3. 屏幕支持性说明: 
       -   已支持屏幕驱动，可以显示负载、网速、时间、温度等信息
 
- <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2B.png" alt="图片" align=center />  
- <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2C.png" alt="图片" align=center />  
- <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2D.png" alt="图片" align=center />  
+ <img width = "350" src="https://github.com/pin1group/3000web/blob/master/images/neo2B.png" alt="图片" align=center />  
+ <img width = "350" src="https://github.com/pin1group/3000web/blob/master/images/neo2C.png" alt="图片" align=center />  
+ <img width = "350" src="https://github.com/pin1group/3000web/blob/master/images/neo2D.png" alt="图片" align=center />  
 
 ## 2 NanoPi NEO2 单板与配件  
 自行注意型号规格
