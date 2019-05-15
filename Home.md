@@ -6,7 +6,7 @@
 
 # 信息区
 
-## 1-NanoPi-NEO2套件群购优惠
+## 1 NanoPi NEO2套件群购优惠
 
 ```diff
 + [状态：开车中]  群购价265包邮 
@@ -21,10 +21,12 @@
 - ‼️‼️‼️  本群与商家没有任何利益关系，也不负责发货，发货及售后都是官方 。我们只负责谈价，功能性开发纯属爱好。  ‼️‼️‼️ 
 ```
 
+ <img width = "500" src="https://github.com/pin1group/300web/blob/master/images/neo2A.png" alt="图片" align=center />  
+
 在下单时，请写上备注  **`《Blacktitty推荐NEO2-512MB主板+OLED+金属壳+运费=265》`** 。  
 然后等待或联系卖家把 **`价格修改为￥265后再付款（包邮）`** 。  
   
-如果觉得价格高，可以购买[NanoPi NEO2单板与配件](2-NanoPi-NEO2-单板与配件) **`(自行注意型号规格)`**  　　
+如果觉得价格高，可以购买[NanoPi NEO2单板与配件](#2-NanoPi-NEO2-单板与配件) **`(自行注意型号规格)`**  　　
 
 1. * NanoPi NEO2 套件 (最新版本V11)  包括：  
   -   NanoPi NEO2 主板   
@@ -38,18 +40,60 @@
   -   供电插孔   
 3. 屏幕支持性说明: 已支持屏幕驱动，可以显示负载、网速、时间、温度等信息
 
-## 2-NanoPi-NEO2-单板与配件  
+ <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2B.png" alt="图片" align=center />  
+ <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2C.png" alt="图片" align=center />  
+ <img width = "350" src="https://github.com/pin1group/300web/blob/master/images/neo2D.png" alt="图片" align=center />  
+
+## 2 NanoPi NEO2 单板与配件  
 自行注意型号规格
 
-[店A] 友善超小NanoPi NEO2    
+[店A] 友善超小NanoPi NEO2      
 https://item.taobao.com/item.htm?id=546671692554
 
-[店B] 友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)
+[店B] 友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)  
 https://item.taobao.com/item.htm?id=571597321716
 
-[店B] 配件: 散热片
+[店B] 配件: 散热片  
 https://item.taobao.com/item.htm?id=572291731778
 
 
 
-# 安利區
+# 安利区
+
+
+需要买魅视9018 usb dac 的或者华硕耳放的 可以 刷群主脸 dac 5折 耳放 75折
+ 
+|  DAC购买：|  
+|------------|  
+| <img width = "500" src="https://img.alicdn.com/imgextra/i1/1840220527/TB2Xm6WyS8mpuFjSZFMXXaxpVXa_!!1840220527.jpg" alt="图片" align=center />  | 
+|  优惠： 5折 |   
+|  暗号： 老竭力 |   
+|  https://m.tb.cn/h.ebgPek3?sm=eb1b10|  
+ 
+
+|  耳放购买：|  
+|------------|  
+| <img width = "500" src="https://img.alicdn.com/imgextra/i3/1840220527/O1CN01EN7UR01FlPDAfhFVj_!!1840220527.jpg" alt="图片" align=center />  | 
+|  优惠： 75折 |  
+|  暗号： 老竭力|  
+|  https://m.tb.cn/h.e0sFBKv?sm=3d2378|  
+
+|  斐迅全家桶的TC1 |  
+|------------|  
+|  那么多pi和N1在工作，你们需要一个收纳盒排插，推荐斐迅全家桶的TC1|  
+|  购买链接：出门左转，PDD或转转 |  
+|  刷机教程：出门右转，github项目——https://github.com/a2633063/zTC1|  
+|  注意事项：|  
+|  固件烧录过程中，灯虽然不亮了，请继续刷，无论最后是否显示失败。  |  
+|  烧录完成后排插通电会自动关闭，这属于正常现象，请继续下一步设置即可。|  
+| 可请请教本群折腾小达人， ΛЯЯӨЩ ᄃΉΣП ，Stephen,  Blacktitty ）|  
+
+
+
+
+
+
+
+
+
+
