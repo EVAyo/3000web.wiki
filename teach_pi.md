@@ -20,12 +20,12 @@
    开启写入软件选择，选择xxx.img，点击写入，即完成固件的写入。  
 
    **Etcher**  
-   <img width = "700" src="https://github.com/pin1group/300web/blob/master/images/etcher.png" alt="图片" align=center />  
+   <img width = "700" src="https://github.com/pin1group/3000web/blob/master/images/etcher.png" alt="图片" align=center />  
 　　   
    
    **Win32DiskImager**  
    (注意：二次写入固件前需要先将内存卡中所有分区删除！)  
-   <img width = "700" src="https://github.com/pin1group/300web/blob/master/t_images/win32diskimager01.png" alt="图片" align=center />  
+   <img width = "700" src="https://github.com/pin1group/3000web/blob/master/t_images/win32diskimager01.png" alt="图片" align=center />  
 　　    
   2.3. 启动Pi  
       将TF卡插入 Pi 的卡槽中，再用网线接入到路由器Lan口。  
