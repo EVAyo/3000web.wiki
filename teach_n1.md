@@ -2,8 +2,9 @@
 
 ## 目录
 * [N1教程-降级-打开U盘启动命令](#N1教程-降级-打开U盘启动命令)
-* [N1疑难](#N1疑难)
-   
+* [N1刷Armbian](#N1刷Armbian)
+* [N1备份还原EMMC](#N1备份还原EMMC)
+* [N1疑难](#N1疑难)   
 
 ***
 
@@ -148,8 +149,74 @@ C. 原厂N1盒子降级-打开U盘启动
     　　  
     　　  
 
+
+# N1刷Armbian 
+[目录](#目录)  
+感謝 HintLee  
+
+注意: 
+1. 降级完成后，版本号不变
+2. 務必断网情況(断开路由器WAN)下降级，以免官方强制升级，造成系统错误。
+
+教程链接：https://www.cnblogs.com/HintLee/p/9866485.html
+　　　  
+　　　  
+　　　  
+　　　  
+# N1备份还原EMMC
+[目录](#目录)  
+
+```diff
++ 注意: 
+- 刷机有风险，请自行承担。
+- 1. 建议: 在刷写  原机EMMC 前，最好先用 ddbr 指令备份 原EMMC分区 (可用作救分区表)。
+- 2. 借用DDBR，理论上可以借用 (备份及还原 DDBR档) 切换各种已刷过的EMMC系统，减少各种复杂刷机步骤。
+     如从 小钢炮<>Openwrt<>电视盒子<> Armbian
+```
+
+參考帖子:  N1 eMMC 镜像，理论上可以用于TTL救砖  
+https://www.right.com.cn/forum/thread-335882-1-1.html
+帖子自带N1原机EMMC镜像，以后还原EMMC分区作用。
+
+
+1. U盘写入XQ7大神的Armbian 5.60版 ( 任何armbian包皆可，只是使用借用ddbr命令 )  
+     链接：https://share.weiyun.com/5MouLHG 密码：yrs6pj  [20190111更新]   
+
+   **Etcher**  
+   <img width = "700" src="https://github.com/pin1group/300web/blob/master/images/etcher.png" alt="图片" align=center />  
+　　  
+
+ 
+2. N1盒子启动`U盘固件系统 `   
+    使用 `SSH工具` 连入N1的 Armbian系统，先进行帐号初始化。（**`Xshell / Final Shell 等SSH工具`**）   
+    或者  
+    在N1盒子上插入键鼠﹑显示器进行  
+     ```ruby
+     Armbian帐号:　　root  
+     Armbian密码:　　1234  
+     ```
+     <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/winscp01.png" alt="图片" align=center />  　　  
+    输入原密码一次，更改密码输入两次 ，Ctrl+C取消新建用户
+
+
+3.   再次使用`SSH工具`连入N1的 Armbian系统 ,  先执行
+     ```ruby
+     ddbr
+     ```
+     `backup` 　即备份EMMC  
+     `restore` 　即还原EMMC备份档  
+     <img width = "500" src="https://github.com/pin1group/300web/blob/master/t_images/ddbr01.png" alt="图片" align=center />  
+
+     备份档案大小会根据U盘大小进行压缩。 (U盘容量建议4G以上)  
+     完成后，可以使用 Putty工具 提取位于 `/ddbr/` 下的 `.img.gz`档案  
+　　　  
+　　　  
+　　　  
+　　　  
+***
+
 # N1疑难
-[目录](#目录)
+[目录](#目录)  
 
 N1无法正常运作固件U盤情况    
 原因:     
