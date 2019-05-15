@@ -43,7 +43,7 @@ A.准备工具
 
 1. 硬件：　
      - N1盒子 (原厂默认没降级﹑没开U盘系统自动启动)
-     - U盘  （ 魔改openwrt固件系统 ）
+     - U盘  
      - HDMI线
      - 可 HDMI 的 显示屏 / TV
      - 鼠标
@@ -53,7 +53,7 @@ A.准备工具
 
 2. 软件：
      - N1盒子 一键降级工具  (https://www.right.com.cn/forum/thread-340279-1-1.html)
-     - 魔改openwrt固件  (群内不定时更新版本)
+     - 固件 
      - U盘烧录工具 :
           -  建议: Etcher ( https://www.balena.io/etcher/ )
           - win32diskimager
