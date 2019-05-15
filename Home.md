@@ -4,7 +4,7 @@
 - 违者可能获得本群豪华“单程飞机票”。
 ```
 
-# 信息区
+# 群购信息区
 
 ## 1 NanoPi NEO2套件群购优惠
 
@@ -57,8 +57,11 @@ https://item.taobao.com/item.htm?id=571597321716
 https://item.taobao.com/item.htm?id=572291731778
 
 
+　　　　　　　　
+　　　　　　　　
+　　　　　　　　
 
-# 安利区
+# 优惠安利区
 
 
 需要买魅视9018 usb dac 的或者华硕耳放的 可以 刷群主脸 dac 5折 耳放 75折
