@@ -6,7 +6,7 @@
 
 # 信息区
 
-## 1 NanoPi NEO2套件群购优惠
+## 1-NanoPi-NEO2套件群购优惠
 
 ```diff
 + [状态：开车中]  群购价265包邮 
@@ -38,20 +38,18 @@
   -   供电插孔   
 3. 屏幕支持性说明: 已支持屏幕驱动，可以显示负载、网速、时间、温度等信息
 
-## 2 NanoPi NEO2 单板与配件
-[补充] 购买单板信息  (自行注意型号规格)  
+## 2-NanoPi-NEO2-单板与配件  
+自行注意型号规格
 
-          [官方店]友善超小NanoPi NEO2    
-          https://item.taobao.com/item.htm?id=546671692554
+[店A] 友善超小NanoPi NEO2    
+https://item.taobao.com/item.htm?id=546671692554
 
-              友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)
-              https://item.taobao.com/item.htm?id=571597321716
-            配件: 散热片
-              https://item.taobao.com/item.htm?id=572291731778
+[店B] 友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)
+https://item.taobao.com/item.htm?id=571597321716
+
+[店B] 配件: 散热片
+https://item.taobao.com/item.htm?id=572291731778
 
 
-感谢大家对Pi&N1玩家交流群的支持和理解！如需帮助请输入/或在聊天框右边点击/查看机器人菜单和说明！
-
-## NEO單板
 
 # 安利區
