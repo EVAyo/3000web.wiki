@@ -78,8 +78,9 @@ https://item.taobao.com/item.htm?id=572291731778
 |------------|  
 | <img width = "500" src="https://img.alicdn.com/imgextra/i1/1840220527/TB2Xm6WyS8mpuFjSZFMXXaxpVXa_!!1840220527.jpg" alt="图片" align=center />  | 
 |  优惠： 5折 |   
+|  [店家: 魅视播放机](https://shop116941357.world.taobao.com/?spm=2013.1.1000126.2.377c43f1wOEcXX) |   
 |  暗号： 老竭力 |   
-|  https://m.tb.cn/h.edShSJy?sm=9112f2|  
+|  https://item.taobao.com/item.htm?id=527069712834|  
  
 
 |  耳放购买：|  
