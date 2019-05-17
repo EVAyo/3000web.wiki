@@ -11,7 +11,7 @@
 * [N1玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
 * [Pi玩法](https://github.com/pin1group/3000web/wiki/playerdev_pi)
 ### 玩法
-* [Pi玩法](https://github.com/pin1group/3000web/wiki/player_dac)
+* [數播玩法](https://github.com/pin1group/3000web/wiki/player_dac)
 
 # 其他
 * [绝版DIY盒子晒照](https://www.evernote.com/shard/s652/sh/70ee33ec-3200-462b-b57f-a75850d14998/05e1de0fde0a68db0d787581f13c7552)
