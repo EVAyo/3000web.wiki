@@ -5,11 +5,13 @@ https://www.right.com.cn/forum/thread-396711-1-1.html
 
 今天到手一个斐讯N1砖机，插电啥都不显示，灯亮，短接法不行，1%就凉了
 
-准备工具： 
+准备工具：   
+
 硬件
   1. TTL线  
   2. USB双公头  
   3. 小电线若干(焊接)  
+
 軟件:
   1. N1 降级包N1_V2.19_imgs  解压后包含:`bootloader.img` ﹑ `recovery.img` ﹑  `boot.img`   
         - 链接：https://pan.baidu.com/s/1QqPRTpTwud7mzn6UzJhghg   (提取码：mm5h)
@@ -19,13 +21,16 @@ https://www.right.com.cn/forum/thread-396711-1-1.html
      - Webpad的2.2线刷包地址  
        -  https://www.znds.com/tv-1118656-1-1.html  
 
+　　　　
+　　　　
+
 
 
 1. 首先拆开盒子，焊接TTL，主板上标志很明显，都写好了。
-  我这个不知道为啥GND死活焊不，于是打表找了C109空焊的C标志那个点也是GND点。
-  - RX  接TTL上的 TXD  
-  - TX  接TTL上的 RXD  
-  - GND 接 GND  
+   我这个不知道为啥GND死活焊不，于是打表找了C109空焊的C标志那个点也是GND点。
+   - RX  接TTL上的 TXD  
+   - TX  接TTL上的 RXD  
+   - GND 接 GND  
 
 2. 接上TTL，设备管理器看下com多少。  如查得: 设置波率为115200   
 
