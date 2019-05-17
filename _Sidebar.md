@@ -8,8 +8,8 @@
 
 # 其他玩法
 #### 設備
-- [N1玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
-- [Pi玩法](https://github.com/pin1group/3000web/wiki/playerdev_pi)
+- [N1 玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
+- [Pi 玩法](https://github.com/pin1group/3000web/wiki/playerdev_pi)
 #### 玩法
 - [數播玩法](https://github.com/pin1group/3000web/wiki/player_dac)
 
