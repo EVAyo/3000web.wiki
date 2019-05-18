@@ -10,6 +10,9 @@
 ***
 # N1使用指南
 [目录](#目录)
+![https://github.com/pin1group/3000web/blob/master/player_images/N1Guide.jpg](https://github.com/pin1group/3000web/blob/master/player_images/N1Guide.jpg)
+
+
 
 # N1教程-降级-打开U盘启动命令
 [目录](#目录)
