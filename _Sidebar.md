@@ -2,16 +2,19 @@
 * [群购信息区](https://github.com/pin1group/3000web/wiki#%E7%BE%A4%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%8C%BA)
 * [优惠安利区](https://github.com/pin1group/3000web/wiki#%E4%BC%98%E6%83%A0%E5%AE%89%E5%88%A9%E5%8C%BA)
 
-# 教程
+# 玩转教程
 * [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)
 * [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi)
 
 # 其他玩法
-#### 設備
+#### 设备
 - [N1 玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
 - [Pi 玩法](https://github.com/pin1group/3000web/wiki/playerdev_pi)
+- 贝壳云 玩法（待定）
+- 闻上云 玩法（待定）
+
 #### 玩法
-- [數播玩法](https://github.com/pin1group/3000web/wiki/player_dac)
+- [数播玩法](https://github.com/pin1group/3000web/wiki/player_dac)
 
 # 其他
 * [绝版DIY盒子晒照](https://www.evernote.com/shard/s652/sh/70ee33ec-3200-462b-b57f-a75850d14998/05e1de0fde0a68db0d787581f13c7552)
