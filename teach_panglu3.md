@@ -11,9 +11,12 @@
   - 缺点：
     - 相对方案一，需要更多学习时间。 有些主路由强势不让接管。
 
+
+***
+
 示例：
 
-
+![](https://github.com/pin1group/3000web/blob/master/images/fa301.png?raw=true)
 
 
 
@@ -33,6 +36,7 @@
 -  　　忽略接口:　　不要勾上  
 ````
 
+![](https://github.com/pin1group/3000web/blob/master/images/fa302.png?raw=true)
 
 
 在 【 此页面底部】設置：  
@@ -40,8 +44,12 @@
 2.  在【 高级设置 】 中，勾选动态DHCP，勾选强制  
 3. ipv4子网掩码：255.255.255.0  
 4. DHCP选项 设置 ： 　**请用英文输入法输入“,”符号**  
-   `3, 你的PI地址 　　 　　（假设  3,192.168.2.100） `  
-   `6, 你的PI地址 　　 　　（假设  6,192.168.2.100） `  
+   `3,你的PI地址 　　 　　（假设  3,192.168.2.100） `  
+   `6,你的PI地址 　　 　　（假设  6,192.168.2.100） `  
+
+
+![](https://github.com/pin1group/3000web/blob/master/images/fa303.png?raw=true)
+
 5. 设置完，重启Pi 和 主路由， PI  接管DHCP。  
    补充:  拔除 Pi  並 重启路由后 ，主路由重新接管 DHCP 。
       
