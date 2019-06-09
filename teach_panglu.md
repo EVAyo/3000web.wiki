@@ -17,7 +17,7 @@
 
 ***
 
-[ 方案1:  ](https://github.com/pin1group/3000web/wiki/teach_panglu1)  
+[ 方案1:](https://github.com/pin1group/3000web/wiki/teach_panglu1)  
 (新手建议)   
 个体设备 通过设置 【旁路由】 为网关， 独自通过 【旁路由】 上网  
   - 应用场景: 个别PC﹑个别手机需要通过【旁路由】上网，其他设备不需要。  
@@ -27,8 +27,11 @@
   - 缺点：   
     - 面对多设备，每个设备都需单独设置 。  
  
+ 　　  
+
+***
  
-[方案2 : 　](https://github.com/pin1group/3000web/wiki/teach_panglu2)  
+[方案2:](https://github.com/pin1group/3000web/wiki/teach_panglu2)  
 路由器 设置【旁路由】 为该路由器网关，该路由器下所有内网设备都通过 【旁路由】 上网
   - 应用场景: 家中所有设备都有需要 (包括有线/Wifi) ，访客手机通过 Wifi 亦可以。
   - 优点： 
