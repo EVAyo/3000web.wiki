@@ -14,7 +14,7 @@
 - [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)
 
 #### 玩法
-- [网关旁路](https://github.com/pin1group/3000web/wiki/teach_op)
+- [网关旁路](https://github.com/pin1group/3000web/wiki/panglu)
 - [数播玩法](https://github.com/pin1group/3000web/wiki/player_dac)
 
 
