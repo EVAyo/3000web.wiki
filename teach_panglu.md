@@ -89,9 +89,9 @@
 ***
 
 
-# 疑难
-国内网站上不了或慢速
-防火墙加上
-````
-iptables -t nat -I POSTROUTING -j MASQUERADE
-````
+# 疑难  
+国内网站上不了或慢速  
+- 防火墙加上  
+  ````
+  iptables -t nat -I POSTROUTING -j MASQUERADE
+  ````
