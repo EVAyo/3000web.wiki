@@ -194,7 +194,7 @@ https://www.right.com.cn/forum/thread-335882-1-1.html
 帖子自带N1原机EMMC镜像，以后还原EMMC分区作用。
 
 
-1. U盘写入XQ7大神的Armbian 5.60版 ( 任何armbian包皆可，只是使用借用ddbr命令 )  
+1. U盘写入XQ7大神的Armbian 5.60版  
      链接：https://share.weiyun.com/5MouLHG 密码：yrs6pj  [20190111更新]   
 
    **Etcher**  
