@@ -60,7 +60,7 @@
 [店A] 友善超小NanoPi NEO2      
 https://item.taobao.com/item.htm?id=546671692554
 
-[店A] 配件: NanoPi NEO2 小金属外盒     
+[店A] 配件: NanoPi NEO2 单层小金属外盒     
 https://item.taobao.com/item.htm?id=595853713741
 
 [店B] 友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)  
