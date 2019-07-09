@@ -1,21 +1,21 @@
-# 數播
+# 數播(MoOde使用指南)
 
 ## 目录
-- [Volumio使用指南](#Volumio使用指南)
-- [MoOde使用指南](#MoOde使用指南)
-
+- [固件准备](#固件准备)
+- [数播登陆方式](#数播登陆方式)
+- [参数设置](#参数设置)
+- [音频文件加载](#音频文件加载)
+- [播放界面定制](#播放界面定制)
    
 
 ***
-# MoOde使用指南
+# 固件准备
 [目录](#目录)
 
-![https://github.com/pin1group/3000web/blob/master/player_images/N1Guide.jpg](https://github.com/pin1group/3000web/blob/master/player_images/N1Guide.jpg)
+- 固件下载地址：https://pan.baidu.com/s/1y95HK-vrxNYy9K4TPTsbYg
+- 提取码:`xdrv`
 
-- 超清版下载地址：
-[N1使用指南UHD版](https://github.com/pin1group/3000web/blob/master/zip/N1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97UHD%E7%89%88_20190515.rar)
-- 解压密码：`PIN1Group`
-
+- 烧录方式：推荐使用balenaEtcher (https://www.balena.io/etcher/) 写入u盘
 
 # N1教程-降级-打开U盘启动命令
 [目录](#目录)
