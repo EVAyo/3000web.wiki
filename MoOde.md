@@ -26,7 +26,7 @@
 # 参数设置
 [目录](#目录)
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.jpg)
+![https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG)
 
 # 音频文件加载
 [目录](#目录)
