@@ -15,7 +15,7 @@
 
 #### 玩法
 - [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
-- [数播玩法](https://github.com/pin1group/3000web/wiki/player_dac)
+- [数播玩法](https://github.com/pin1group/3000web/wiki/MoOde)
 
 
 # 其他
