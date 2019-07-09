@@ -22,6 +22,8 @@
 
 - 浏览器输入：http://dml.local/
 - 前往路由器中查找数播的IP地址并登陆
+![https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG)
+
 
 # 参数设置
 [目录](#目录)
