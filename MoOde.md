@@ -22,6 +22,7 @@
 
 - 浏览器输入：http://dml.local/
 - 前往路由器中查找数播的IP地址并登陆
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG)
 
 
@@ -29,23 +30,32 @@
 [目录](#目录)
 
 - 选择右上角的菜单，点击“Config”
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG)
 
+
 - 首先点击“System”
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config02_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config02_moode.JPG)
 
+
 - 确保网线连接已经打开
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config03_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config03_moode.JPG)
 
+
 - 点击正中间顶部的“Audio Config”，进入MPD的设置
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG)
 
 
 - “Volume control”中若设置成“Disabled”，即为100%播放音量输出；若设置为"Software”，则播放音量可调（**默认音量为0**）
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config05_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_moode.JPG)
 
 
 - MoOde支持ios的Airplay推送，也支持BubbleUPNP等提供的UPNP服务，设置如下图
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG)
 
 
@@ -53,23 +63,31 @@
 [目录](#目录)
 
 - 进入“Library”，点击“Create”加载内网中的NAS资源
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG)
+
 
 - 先扫描内网的NAS设备后选择存有音频文件的NAS分区（建议EDIT将加载NAS的具体地址编辑上去，而非NAS的HOST名称）
 - 输入加载分区的访问账号与密码（若无，此处无须设置）
 - 设置加载分区的名称后，点击左上角的SAVE按钮，并返回上一页
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config08_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config08_moode.JPG)
 
+
 - 成功加载分区后，播放资源里就能有该地址的选择：点击NAS
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config09_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config09_moode.JPG)
 
 
 - 第一次加载成功NAS分区，地址前面会有绿色的✔
 - 第一次加载的分区，数播系统将自带扫描其内所有目录下的音频文件及相关封面等，右上角有标识加载中的转圈（扫描时间长短视文件多寡为准）
 - 之后若加载分区内新增或更新了音频内容，可点击UPDATE进行资料库的更新扫描
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG)
 
+
 - 若要加载某个目录或音频文件到播放列表，可点击该目录或音频文件前的图标弹出相关菜单
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config10_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_moode.JPG)
 
 
@@ -78,12 +96,17 @@
 
 - 若MPD的Volume Control设置成Disabled，播放界面中的播放音量即不可调整；
 - 若MPD的Volume Control设置成Software，播放界面中的播放音量默认为0，请按实际需求进行调整
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config11_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config11_moode.JPG)
 
+
 - 点击右上角菜单，选择Appearance，可对播放界面进行定制
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config12_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_moode.JPG)
 
+
 - 可加载自己喜欢的壁纸作为播放界面的背景图案，壁纸大小不得大于1M，Alpha blend(背景图透明度）设置成1.0以下即可
+
 ![https://github.com/pin1group/3000web/blob/master/player_images/config13_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config13_moode.JPG)
 
 ***
