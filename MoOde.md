@@ -20,7 +20,7 @@
 # 数播登陆方式
 [目录](#目录)
 
-- 浏览器输入：http://dml.local/
+- 浏览器输入：http://aml.local/
 - 前往路由器中查找数播的IP地址并登陆
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG)
