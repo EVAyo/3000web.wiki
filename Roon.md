@@ -10,13 +10,13 @@
    
 
 ***
-# 固件准备
+# 软件准备
 [目录](#目录)
 
-- 固件下载地址：https://pan.baidu.com/s/1y95HK-vrxNYy9K4TPTsbYg
-  提取码:`xdrv`
+- 软件下载地址：见TG群的群文件
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_roon.JPG)
 
-- 烧录方式：推荐使用balenaEtcher (https://www.balena.io/etcher/) 写入u盘
+- 和谐版安装说明：https://github.com/pin1group/3000web/blob/master/zip/%E5%92%8C%E8%B0%90%E7%89%88%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.pdf
 
 
 
