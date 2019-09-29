@@ -2,7 +2,7 @@
 
 ## 目录
 - [软件准备](#软件准备)
-- [数播登陆方式](#数播登陆方式)
+- [Roon登陆方式](#Roon登陆方式)
 - [参数设置](#参数设置)
 - [音频文件加载](#音频文件加载)
 - [播放界面定制](#播放界面定制)
@@ -14,11 +14,69 @@
 [目录](#目录)
 
 - 软件下载地址：见TG群的群文件
+
   ![https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG)
+
 
 - 软件安装说明：[和谐版安装说明](https://github.com/pin1group/3000web/blob/master/zip/%E5%92%8C%E8%B0%90%E7%89%88%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.pdf)
 - 说明档访问密码：TG群完整群名，注意字母大小写
 
+
+# Roon登陆方式
+[目录](#目录)
+
+- Roon的核心(Core)，即为音乐库，也是系统解析音频的所在。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config01_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_roon.JPG)
+
+
+- 通过不同的遥控器(Remote)，可以控制核心(Core)处理相关的音频文件，并输出至相关的设备(Output)。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config02_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config02_roon.JPG)
+
+
+- 遥控器(Remote)本身，也可控制核心(Core)处理相关的音频文件，并在遥控器(Remote)上进行播放。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config03_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config03_roon.JPG)
+
+
+- 一台遥控器(Remote)，可以控制核心(Core)处理相关的音频文件，并输出给不同的多个设备(Output)。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config04_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_roon.JPG)
+
+
+- 下表为不同设备实现不同Roon功能的分工图。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config05_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_roon.JPG)
+
+
+# 参数设置
+[目录](#目录)
+
+- 无论是Roon，还是Roon Remote，在登陆Core之后等会出现Roon的播放界面。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config06_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_roon.JPG)
+
+- Roon Server与Roon Bridge无播放界面。
+
+
+- 初次进入Roon Core，请先进行设置。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config07_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_roon.JPG)
+
+- 在“通用”设置中，打开图示红色标记的开关，保证在音乐库显示时可以区别同一专辑/歌曲的不同版本。
+
+
+- 在“储存”中打开“实时观察”的开关，可以保证添加的音乐库中的任何变动都能即时被系统识别并更新。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config08_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config08_roon.JPG)
+
+
+- 初次进入Roon Core，请先进行设置。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config09_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config09_roon.JPG)
+
+- 在“通用”设置中，打开图示红色标记的开关，保证在音乐库显示时可以区别同一专辑/歌曲的不同版本。
 
 
 ***
