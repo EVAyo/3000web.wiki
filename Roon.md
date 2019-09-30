@@ -177,16 +177,19 @@
 
 - 对于树莓派3B及以下设备(armv7hf)，你需要这三句话：
 
--- curl -O http://download.roonlabs.com/builds/roonbridge-installer-linuxarmv7hf.sh
--- chmod +x roonbridge-installer-linuxarmv7hf.sh
--- sudo ./roonbridge-installer-linuxarmv7hf.sh
-
+```diff
+- curl -O http://download.roonlabs.com/builds/roonbridge-installer-linuxarmv7hf.sh
+- chmod +x roonbridge-installer-linuxarmv7hf.sh
+- sudo ./roonbridge-installer-linuxarmv7hf.sh
+```
 
 - 对于树莓派3B+，N1或贝壳云等设备(armv8)，你需要这三句话：
 
--- curl -O http://download.roonlabs.com/builds/roonbridge-installer-linuxarmv8.sh
--- chmod +x roonbridge-installer-linuxarmv8.sh
--- sudo ./roonbridge-installer-linuxarmv8.sh
+```diff
+- curl -O http://download.roonlabs.com/builds/roonbridge-installer-linuxarmv8.sh
+- chmod +x roonbridge-installer-linuxarmv8.sh
+- sudo ./roonbridge-installer-linuxarmv8.sh
+```
 
 - Bridge搭建完成后，用户可在Roon Core的音频设备中找到并选定使用。
 
