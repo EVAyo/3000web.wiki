@@ -148,3 +148,23 @@
   ![https://github.com/pin1group/3000web/blob/master/player_images/config22_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config22_roon.JPG)
 
 ***
+
+# 遥控播放
+[返回目录](#目录)
+
+- 安卓设备作为Roon的遥控器(Remote)，可前往Google Play中搜索并安装。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config24_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config24_roon.JPG)
+
+- 同时，安卓设备也可前往Roon官网下载客户端
+  ![http://download.roonlabs.com/builds/RoonMobile.apk](http://download.roonlabs.com/builds/RoonMobile.apk)
+
+
+- iOS的Roon Remote在水果商店中可搜索并安装（中国区就有），请注意iOS版本号必须为11以上。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.JPG)
+
+- 推荐使用iPad的Roon Remote，其播放控制界面的选项最为完整。
+
+
+***
