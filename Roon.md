@@ -7,6 +7,8 @@
 - [音频加载](#音频加载)
 - [播放控制](#播放控制)
 - [遥控播放](#遥控播放)
+- [Bridge搭建](#Bridge搭建)
+- [派群云音乐库](#派群云音乐库)
    
 
 ***
@@ -163,7 +165,47 @@
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.JPG)
 
-- 推荐使用iPad的Roon Remote，其播放控制界面的选项最为完整。
+- 推荐Roon Server作为Core(消耗的主机性能最小)，iPad的Roon Remote作为遥控器(播放控制界面的选项最为完整，相当于Roon)。
+
+
+***
+
+# Bridge搭建
+[返回目录](#目录)
+
+- 对于已经拥有Volumio或Moode系统的群友，只要三句话，你就可以轻松（3分钟）的SSH登陆前者的系统后台搭建Roon Bridge。
+
+- 对于树莓派3B及以下设备(armv7hf)，你需要这三句话：
+
+$ curl -O http://download.roonlabs.com/builds/roonbridge-installer-linuxarmv7hf.sh
+$ chmod +x roonbridge-installer-linuxarmv7hf.sh
+$ sudo ./roonbridge-installer-linuxarmv7hf.sh
+
+
+- 对于树莓派3B+，N1或贝壳云等设备(armv8)，你需要这三句话：
+
+$ curl -O http://download.roonlabs.com/builds/roonbridge-installer-linuxarmv8.sh
+$ chmod +x roonbridge-installer-linuxarmv8.sh
+$ sudo ./roonbridge-installer-linuxarmv8.sh
+
+***
+
+# 派群云音乐库
+[返回目录](#目录)
+
+- 为群友们都能玩上数播系统，本群特别提供了500G的谷歌盘云音乐库（将近3W首各种音乐），[获取地址](https://drive.google.com/open?id=1zdlfcv582CFwrPBUGUaFPyGcAlif3XTr)
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG)
+
+- 将打开的云音乐库添加到自己的GoogleDrive中(须事先申请并开通自己的谷歌账户，并登陆谷歌网盘）
+
+- 通过Rclone等方式将已经添加的云音乐库内容转存到自己的GoogleDrive中，须申请无限空间的GoogleDrive（转存和无限谷盘的申请/使用，请搜索油管或谷歌的相关教程）
+
+- 在安装了Roon/Roon Server的主机上，安装Raidrive或Rclone，将自己的谷歌网盘挂载到本地。
+
+- 在Roon的"配置"-"存储"中，将已经挂载的谷歌网盘中的MUSIC目录导入Roon Core中。
+
+- 经过Roon Core的扫描加载，你就可以愉快的点播云音乐库里的3W音乐文件了。
 
 
 ***
