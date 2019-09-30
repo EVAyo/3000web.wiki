@@ -10,7 +10,7 @@
 
 ***
 # 固件准备
-[目录](#目录)
+[回到目录](#目录)
 
 - 固件下载地址：https://pan.baidu.com/s/1y95HK-vrxNYy9K4TPTsbYg
   提取码:`xdrv`
