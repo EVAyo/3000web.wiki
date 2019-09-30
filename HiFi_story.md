@@ -39,15 +39,16 @@
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config04_hs.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config04_hs.jpg)
 
-三匹大佬瞬间涨红了脸，想怂回去却又无力反驳——因为云上大佬说得是事实，弱弱的问：“那你用什么听歌呢？”云上大佬简单回复了几个字：“K701……”,
-
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config05_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_hs.JPG)
-
-三匹大佬顿时一惊：“推不动的至尊耳机吗？”只见云上大佬又补了一句：“加DAC解码器”……正在三匹大佬急忙打开某宝搜索的时候，云上大佬贴上一张图片：“这个XMOS解码器是上周群主大大推荐的，可以手机type-c直出，也可以作为USB声卡加到任何主机上，基本免驱动。而且，原价399，报上群主的大名打对折。”
+三匹大佬瞬间涨红了脸，想怂回去却又无力反驳——因为云上大佬说得是事实，弱弱的问：“那你用什么听歌呢？”云上大佬简单回复了几个字：“PX200……”,三匹大佬顿时一惊：“森海小王子吗？”只见云上大佬又补了一句：“加DAC解码器”……正在三匹大佬急忙打开某宝搜索的时候，云上大佬贴上一张图片：“这个XMOS解码器是上周群主大大推荐的，可以接手机的Type-c接口转换数字信号为高码率无损信号，也可以作为USB声卡加到任何主机上，基本免驱动。接了这个神器，原本听人声略显干瘪的PX200就像脱胎换骨一般，变得清澈动听。而且，这货原价399，报上群主的大名打对折。”
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG)
 
-三匹大佬在云上大佬的安利之下，成功上了XMOS的车，他翻出了尘封的K701，用解码器接上其谷歌亲儿子的Pixel 3，打开Tidal的Thriller，顿时一股澎湃且圆润的声波钻进了他的耳朵，直达心扉，“我靠，我靠，我靠……”
+
+“我有个AKG的K701，这个XMOS能推得动吗？”，三匹大佬神情激动的期待着屏幕上云上大佬的回复，“你K701的阻抗太大，XMOS只是数字信号转换，搞不定K701的。你可以上车那家的华硕耳放，报群主名号打折后只比XMOS贵上100而已，上周安利王就买了一台回去配他的K701。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG)
+
+就这样，三匹大佬在云上大佬的鼓动下翻出了尘封的K701，成功上了华硕耳放的车。当他接上设备，戴上K701，并打开Tidal的Thriller，顿时一股澎湃且圆润的声波钻进了他的耳朵，直达心扉，“我靠，我靠，我靠……”
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config00_hs.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config00_hs.jpg)
 
