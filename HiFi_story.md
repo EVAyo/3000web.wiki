@@ -1,5 +1,5 @@
 # 三匹大佬的HiFi进化之旅(国庆70周年特别报道）
-# REVOLUTION: The HiFi Tour by 3-P Master
+## REVOLUTION: The HiFi Tour by 3-P Master
 
 ## 目录
 - [第1话：初入HiFi](#第1话：初入HiFi)
