@@ -59,14 +59,16 @@
 
 - Roon Server与Roon Bridge无播放界面。
 
-
 - 初次进入Roon Core，请先进行设置。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config07_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_roon.JPG)
+- 为了保证和谐版不会失灵，请在第一次登陆后及时关闭“设置”-“关于”中的“自动更新”功能。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config18_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config18_roon.JPG)
+
 
 - 在“通用”设置中，打开图示红色标记的开关，保证在音乐库显示时可以区别同一专辑/歌曲的不同版本。
 
-
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config07_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_roon.JPG)
 
 
 - 在"配置"中，请将红笔圈出的遥控器(Remote)开关打开，以便使用手机/平板的相应APP对Roon Core进行操作。
@@ -92,10 +94,6 @@
   ![https://github.com/pin1group/3000web/blob/master/player_images/config17_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config17_roon.JPG)
 
 
-- 另为了保证和谐版不会失灵，请在第一次登陆后及时关闭“设置”-“关于”中的“自动更新”功能。
-
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config18_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config18_roon.JPG)
-
 ***
 
 # 音频文件加载
@@ -106,27 +104,26 @@
   ![https://github.com/pin1group/3000web/blob/master/player_images/config08_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config08_roon.JPG)
 
 
-- 初次进入Roon Core，请先进行设置。
+- 在“通用”设置中，打开图示红色标记的开关，保证在音乐库显示时可以区别同一专辑/歌曲的不同版本。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config09_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config09_roon.JPG)
 
-- 在“通用”设置中，打开图示红色标记的开关，保证在音乐库显示时可以区别同一专辑/歌曲的不同版本。
-
-
-
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG)
 
 - 通过Raidrive或Rclone挂载的云盘（GoogeDrive, OneDrive, Dropbox等），可以轻松得导入Roon Core中作为本地音乐库。
 
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG)
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config11_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config11_roon.JPG)
 
 - 同时Roon Core也支持挂载本地NAS上的资源。
 
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config11_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config11_roon.JPG)
+
+
+- 作为强大的数播系统，Roon还支持账号登陆著名的Hi-res音乐库，如Tidal, qubuz等。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG)
 
-- 作为强大的数播系统，Roon还支持账号登陆著名的Hi-res音乐库，如Tidal, qubuz等。
+
 
 
 ***
