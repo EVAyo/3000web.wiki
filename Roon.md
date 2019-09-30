@@ -105,4 +105,21 @@
 
 - 为了减轻Core主机的CPU压力，请适度调整Roon的实时分析功能，甚至将其关闭。
 
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config15_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config15_roon.JPG)
+
+- “音频”即输出(Output)，Roon为用户囊括了你本地网络中的所有音频输出设备，包括本地aux输出、USB声卡、蓝牙音箱、支持DLNA的智能音箱以及任何可作为音频输出通道(Bridge)的设备。
+
+- “私密空间”的开关可以控制正在操作的设备是作为音频输出(Output)，还是作为遥控器(Remote)。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config16_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config16_roon.JPG)
+
+- Roon Core会根据每个音频输出设备的性能提供对应的参数选项，比如蓝牙音箱只支持最高96khz的采样率，比如XMOS dac支持最高DSD512等，用户可根据设备能力进行自定义调整。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config17_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config17_roon.JPG)
+
+
+- 另为了保证和谐版不会失灵，请在第一次登陆后及时关闭“设置”-“关于”中的“自动更新”功能。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config18_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config18_roon.JPG)
+
 ***
