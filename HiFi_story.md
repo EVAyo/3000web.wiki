@@ -1,11 +1,13 @@
 # 三匹大佬的HiFi进化之旅(国庆70周年特别报道）
-## REVOLUTION: The HiFi Tour by 3-P Master
+### REVOLUTION: The HiFi Tour by 3-P Master
+
 
 ## 目录
 - [第1话：初入HiFi](#第1话：初入HiFi)
 - [第2话：无线or有线，谁的音质更香？](#第2话：无线or有线，谁的音质更香？)
 - [第3话：Volumio+E8，激荡的数播世界](#第3话：Volumio+E8，激荡的数播世界) 【**10/1更新**】
 - 未完待续
+
 
 ***
 # 第1话：初入HiFi
