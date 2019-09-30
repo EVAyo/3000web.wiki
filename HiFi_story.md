@@ -46,7 +46,7 @@
 
 “我有个AKG的K701，这个XMOS能推得动吗？”，三匹大佬神情激动的期待着屏幕上云上大佬的回复，“你K701的阻抗太大，XMOS只是数字信号转换，搞不定K701的。你可以上车那家的华硕耳放，报群主名号打折后只比XMOS贵上100而已，上周安利王就买了一台回去配他的K701。”
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG)
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config09_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config09_hs.JPG)
 
 就这样，三匹大佬在云上大佬的鼓动下翻出了尘封的K701，成功上了华硕耳放的车。当他接上设备，戴上K701，并打开Tidal的Thriller，顿时一股澎湃且圆润的声波钻进了他的耳朵，直达心扉，“我靠，我靠，我靠……”
 
