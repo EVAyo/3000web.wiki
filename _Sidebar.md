@@ -17,7 +17,7 @@
 - [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
 - [数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
 - [数播-Volumio](https://github.com/pin1group/3000web/wiki/Volumio)
-- [数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
+- [数播-Roon（即将发布）](https://github.com/pin1group/3000web/wiki/Roon1)
 - [HiRes-Tidal-DL](https://github.com/pin1group/3000web/wiki/Tidal-dl)
 
 # 其他
