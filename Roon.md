@@ -11,7 +11,7 @@
 
 ***
 # 软件准备
-[目录](#目录)
+[返回目录](#目录)
 
 - 软件下载地址：见TG群的群文件
 
@@ -23,7 +23,7 @@
 
 
 # Roon登陆方式
-[目录](#目录)
+[返回目录](#目录)
 
 - Roon的核心(Core)，即为音乐库，也是系统解析音频的所在。
 
@@ -51,7 +51,7 @@
 
 
 # 参数设置
-[目录](#目录)
+[返回目录](#目录)
 
 - 无论是Roon，还是Roon Remote，在登陆Core之后等会出现Roon的播放界面。
 
@@ -78,5 +78,31 @@
 
 - 在“通用”设置中，打开图示红色标记的开关，保证在音乐库显示时可以区别同一专辑/歌曲的不同版本。
 
+
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG)
+
+- 通过Raidrive或Rclone挂载的云盘（GoogeDrive, OneDrive, Dropbox等），可以轻松得导入Roon Core中作为本地音乐库。
+
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config11_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config11_roon.JPG)
+
+- 同时Roon Core也支持挂载本地NAS上的资源。
+
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG)
+
+- 作为强大的数播系统，Roon还支持账号登陆著名的Hi-res音乐库，如Tidal, qubuz等。
+
+
+- 在"配置"中，请将红笔圈出的遥控器(Remote)开关打开，以便使用手机/平板的相应APP对Roon Core进行操作。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config13_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config13_roon.JPG)
+
+- 同时，你可根据安装有Roon Core主机的性能，为其选择合适的缓存空间，用以保存音乐库的庞大信息。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config14_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config14_roon.JPG)
+
+- 为了减轻Core主机的CPU压力，请适度调整Roon的实时分析功能，甚至将其关闭。
 
 ***
