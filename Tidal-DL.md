@@ -9,6 +9,7 @@
    
 
 ***
+
 # 软件准备
 
 - 软件下载地址：https://github.com/yaronzz/Tidal-Media-Downloader
@@ -18,6 +19,8 @@
 
 - 以下图文教程以windows端的tidal-gui为例。
 
+
+***
 
 # 软件设置
 
@@ -49,6 +52,8 @@
 
 - 已添加的下载项目，可按X来“暂停”或“继续”下载任务。
 
+
+***
 
 # 使用方法
 
@@ -89,6 +94,7 @@
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config10_tdl.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_tdl.JPG)
 
+***
 
 # 注意事项
 
