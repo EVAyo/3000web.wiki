@@ -17,6 +17,7 @@
 
 - 烧录方式：推荐使用balenaEtcher (https://www.balena.io/etcher/) 写入u盘
 
+***
 # 数播登陆方式
 [目录](#目录)
 
@@ -25,7 +26,7 @@
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG)
 
-
+***
 # 参数设置
 [目录](#目录)
 
@@ -58,7 +59,7 @@
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG)
 
-
+***
 # 音频文件加载
 [目录](#目录)
 
@@ -90,7 +91,7 @@
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config10_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_moode.JPG)
 
-
+***
 # 播放界面定制
 [目录](#目录)
 
