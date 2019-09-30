@@ -32,4 +32,23 @@
 从此三匹大佬见人就说：“Sp就是渣，Tidal Master宇宙第一！“
 
 
+# 第2话：无线or有线，谁的音质更香？
+[目录](#目录)
+
+某天，三匹大佬正在群里转发他AptxHD耳机解码Tidal的“好香”截图，冷不防，许久不见的云上大佬冒了出来，“传输协议再怎么牛逼，始终逃不过带宽不够需要压缩的宿命，妥妥的信号丢失！”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config04_hs.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config04_hs.jpg)
+
+三匹大佬瞬间涨红了脸，想怂回去却又无力反驳——因为云上大佬说得是事实，弱弱的问：“那你用什么听歌呢？”云上大佬简单回复了几个字：“K701……”,
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config05_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_hs.JPG)
+
+三匹大佬顿时一惊：“推不动的至尊耳机吗？”只见云上大佬又补了一句：“加DAC解码器”……正在三匹大佬急忙打开某宝搜索的时候，云上大佬贴上一张图片：“这个XMOS解码器是上周群主大大推荐的，可以手机type-c直出，也可以作为USB声卡加到任何主机上，基本免驱动。而且，原价399，报上群主的大名打对折。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.jpg)
+
+三匹大佬在云上大佬的安利之下，成功上了XMOS的车，他翻出了尘封的K701，用解码器接上其谷歌亲儿子的Pixel 3，打开Tidal的Thriller，顿时一股澎湃且圆润的声波钻进了他的耳朵，直达心扉，“我靠，我靠，我靠……”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config00_hs.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config00_hs.jpg)
+
 ***
