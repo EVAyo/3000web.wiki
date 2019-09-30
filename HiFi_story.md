@@ -9,6 +9,7 @@
 - 未完待续
 
 
+
 ***
 # 第1话：初入HiFi
 [目录](#目录)
@@ -32,6 +33,8 @@
 从此三匹大佬见人就说：“Sp就是渣，Tidal Master宇宙第一！“
 
 
+
+
 # 第2话：无线or有线，谁的音质更香？
 [目录](#目录)
 
@@ -45,6 +48,8 @@
 
 
 “我有个AKG的K701，这个XMOS能推得动吗？”，三匹大佬神情激动的期待着屏幕上云上大佬的回复，“你K701的阻抗太大，XMOS只是数字信号转换，搞不定K701的。你可以上车那家的华硕耳放，报群主名号打折后只比XMOS贵上100而已，上周安利王就买了一台回去配他的K701。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config05_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_hs.JPG)
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config09_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config09_hs.JPG)
 
