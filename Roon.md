@@ -2,10 +2,10 @@
 
 ## 目录
 - [软件准备](#软件准备)
-- [Roon登陆方式](#Roon登陆方式)
+- [登陆方式](#登陆方式)
 - [参数设置](#参数设置)
-- [音频文件加载](#音频文件加载)
-- [播放界面定制](#播放界面定制)
+- [音频加载](#音频加载)
+- [播放控制](#播放控制)
 - [遥控播放](#遥控播放)
    
 
@@ -22,7 +22,7 @@
 - 说明档访问密码：TG群完整群名，注意字母大小写
 
 
-# Roon登陆方式
+# 登陆方式
 [返回目录](#目录)
 
 - Roon的核心(Core)，即为音乐库，也是系统解析音频的所在。
@@ -96,7 +96,7 @@
 
 ***
 
-# 音频文件加载
+# 音频加载
 [返回目录](#目录)
 
 - 在“储存”中打开“实时观察”的开关，可以保证添加的音乐库中的任何变动都能即时被系统识别并更新。
@@ -124,6 +124,27 @@
   ![https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG)
 
 
+***
 
+# 播放控制
+[返回目录](#目录)
+
+- 完成基本的配置之后，用户可在播放界面右下角的喇叭处，点击跳出当前播放能够进行音频输出的所有设备(Output)。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config19_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config19_roon.JPG)
+
+- 选定一个设备(Output)后，就可以选择专辑/歌曲进行播放；之后，你还可以选定另一个空闲的设备(Output)，为其安排不同或相同的专辑/歌曲的播放。
+
+- 当音频正在播放的时候，用户可以单击播放界面中下方的两点，对该输出设备(Output)的DSP进行进一步的调试。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config20_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config20_roon.JPG)
+
+- 对于支持DSD解码的输出设备(Output)，可选择将所有音频(无论何种音乐格式，有损还是无损)都锁定在原生的Native DSD输出。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config21_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config21_roon.JPG)
+
+- 有时，因作为Roon Core的主机性能不足，或短时间内传输带宽吃紧，将导致较高码率（或升频到高码率）的音频传输失败，这时可尝试打开“动态余量管理”的开关，并进行调试。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config22_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config22_roon.JPG)
 
 ***
