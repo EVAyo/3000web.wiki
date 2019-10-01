@@ -6,6 +6,7 @@
 - [参数设置](#参数设置)
 - [音频文件加载](#音频文件加载)
 - [播放界面定制](#播放界面定制)
+- [设备适配](#设备适配)
    
 
 ***
@@ -110,5 +111,16 @@
 - 可加载自己喜欢的壁纸作为播放界面的背景图案，壁纸大小不得大于1M，Alpha blend(背景图透明度）设置成1.0以下即可
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config13_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config13_moode.JPG)
+
+
+***
+
+# 设备适配
+[返回目录](#目录)
+
+- 树莓派3B/3B+/4
+- N1
+- 贝壳云
+
 
 ***
