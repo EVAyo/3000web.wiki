@@ -157,14 +157,14 @@
 
 - 安卓设备作为Roon的遥控器(Remote)，可前往Google Play中搜索并安装。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config24_roon.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config24_roon.jpg)
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config24_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config24_roon.JPG)
 
 - 同时，安卓设备也可前往Roon官网下载[客户端](http://download.roonlabs.com/builds/RoonMobile.apk)
 
 
 - iOS的Roon Remote在水果商店中可搜索并安装（中国区就有），请注意iOS版本号必须为11以上。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.jpg)
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config23_roon.JPG)
 
 - 推荐Roon Server作为Core(消耗的主机性能最小)，iPad的Roon Remote作为遥控器(播放控制界面的选项最为完整，相当于Roon)。
 
