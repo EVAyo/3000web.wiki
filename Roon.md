@@ -200,17 +200,19 @@ sudo ./roonbridge-installer-linuxarmv8.sh
 # 设备适配测试
 [返回目录](#目录)
 
-Roon Server
+**Roon Server**
 - x86的群晖(Docker,Ubuntu 15) …… OK
 - Win10主机 …… OK
 
-Roon Bridge
+
+**Roon Bridge**
 - Nanopi Neo2 + LG G5 Hifi/XMOS DAC …… OK
 - OrangePi Zero Plus + LG G5 Hifi/XMOS DAC …… OK
 - N1/Beikeyun + LG G5 Hifi/XMOS DAC …… OK
 - 树莓派3b/3b+ + LG G5 Hifi/XMOS DAC/i2S解码板 …… OK
 
-Roon Remote
+
+**Roon Remote**
 - 安卓手机 (三星、小米、一加） …… OK
 - iPhone …… OK
 - iPad (iOS11+) …… OK
