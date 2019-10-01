@@ -252,7 +252,7 @@ sudo ./roonbridge-installer-linuxarmv8.sh
 - 在Roon的"配置"-"存储"中，将已经挂载的谷歌网盘中的MUSIC目录导入Roon Core中。
 
 ```diff
-由于云音乐库文件夹分布众多，建议以不同的子目录作为音频源添加到Roon Core。
+由于云音乐库文件夹分布众多，建议以不同的子目录作为音频源分批次添加到Roon Core中，以加快刮削速度。
 ```
 
 - 经过Roon Core的扫描加载，你就可以愉快的点播云音乐库里的3W音乐文件了。
