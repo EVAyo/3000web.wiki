@@ -12,8 +12,7 @@
 # 固件准备
 [返回目录](#目录)
 
-- 固件下载地址：https://pan.baidu.com/s/1y95HK-vrxNYy9K4TPTsbYg
-  提取码:`xdrv`
+- 固件下载地址：https://drive.google.com/open?id=1tiRY1nGK_CX_CbOyoLTD77MhJkKoMied
 
 - 烧录方式：推荐使用balenaEtcher (https://www.balena.io/etcher/) 写入u盘
 
