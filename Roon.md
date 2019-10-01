@@ -8,8 +8,9 @@
 - [播放控制](#播放控制)
 - [遥控播放](#遥控播放)
 - [Bridge搭建](#Bridge搭建)
+- [设备适配测试](#设备适配测试)
 - [派群云音乐库](#派群云音乐库)
-   
+
 
 ***
 # 软件准备
@@ -192,6 +193,29 @@ sudo ./roonbridge-installer-linuxarmv8.sh
 ```
 
 - Bridge搭建完成后，用户可在Roon Core的音频设备中找到并选定使用。
+
+
+***
+
+# 设备适配测试
+[返回目录](#目录)
+
+Roon Server
+- x86的群晖(Docker,Ubuntu 15) …… OK
+- Win10主机 …… OK
+
+Roon Bridge
+- Nanopi Neo2 + LG G5 Hifi/XMOS DAC …… OK
+- OrangePi Zero Plus + LG G5 Hifi/XMOS DAC …… OK
+- N1/Beikeyun + LG G5 Hifi/XMOS DAC …… OK
+- 树莓派3b/3b+ + LG G5 Hifi/XMOS DAC/i2S解码板 …… OK
+
+Roon Remote
+- 安卓手机 (三星、小米、一加） …… OK
+- iPhone …… OK
+- iPad (iOS11+) …… OK
+
+
 
 ***
 
