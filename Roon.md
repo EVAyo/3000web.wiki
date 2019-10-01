@@ -5,6 +5,7 @@
 - [登陆方式](#登陆方式)
 - [参数设置](#参数设置)
 - [音频加载](#音频加载)
+- [格式支持](#格式支持)
 - [播放控制](#播放控制)
 - [遥控播放](#遥控播放)
 - [Bridge搭建](#Bridge搭建)
@@ -126,6 +127,16 @@
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG)
 
+***
+
+# 格式支持
+[返回目录](#目录)
+
+- 支持的格式
+FLAC，AAC，MP3以及DSD的各种格式
+
+- 不支持的格式
+APE，CUE和SACD
 
 ***
 
