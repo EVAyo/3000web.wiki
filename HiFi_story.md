@@ -165,6 +165,8 @@
 
 “还是Volumio香，刷了固件就能用，U盘、Samba分享都是妥妥的！”三匹大佬冷不丁冒头出来，同时配上他的数播界面：还是Michael Jackson的Thriller。
 
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config00_hs.jpg](https://github.com/pin1group/3000web/blob/master/player_images/config00_hs.jpg)
+
 “Volumio的音质怎么能和MoOde比……”群主不屑的吐槽着。
 
 “MoOde的MPD宇宙第一，Volumio真的不行！”箭大佬又补了一刀。
