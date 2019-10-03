@@ -7,7 +7,8 @@
 - [第2话：无线or有线，谁的音质更香？](#第2话：无线or有线，谁的音质更香？)
 - [第3话：Volumio+E8，激荡的数播世界](#第3话：Volumio+E8，激荡的数播世界) 
 - [题外小故事一则](#题外小故事一则) 
-- [第4话：决战MoOde之巅](#第4话：决战MoOde之巅)【**10/3更新**】
+- [第4话：决战MoOde之巅](#第4话：决战MoOde之巅)
+- [第5话：奔驰在66号公路上的云音乐库](#第5话：奔驰在66号公路上的云音乐库)【**10/5预定**】
 - 未完待续
 
 
@@ -127,6 +128,136 @@
 ……在刷了几百页的屏幕消息后，三匹大佬终于明白了这嗡鸣声其实是音箱的正常底噪，由于三匹主机没有做接地处理，因此，因性能太高导致的漏电现象尤为明显；更有甚者，8寸的E8喇叭太大，所以平时小小的底噪又被放大了无数倍。
 
 从此，三匹大佬也安心得就把E8接在树莓派上玩Volumio数播，再也不奢望电脑播放音乐了。
+
+
+***
+
+# 第4话：决战MoOde之巅
+[返回目录](#目录)
+
+冬去春来，生机盎然的春天之后便是炎炎夏日的到来。
+
+三匹大佬每晚都窝在他的100平卧室中，一边折腾他的三匹主机，一边用各种手机/平板点播着Volumio里挂载得各种音乐，即使是系统中的TuneIn电台，也能让他不亦乐乎。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config22_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config22_hs.JPG)
+
+在此期间，群主大大和箭大佬都在折腾另一个数播系统——MoOde，三匹大佬不时在旁边观望着，但黑色播放界面的MoOde系统，根本激发不了三匹大佬心里的一丁点涟漪。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config20_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config20_hs.JPG)
+
+某天，群里的嬷嬷大佬（这位大佬也是一个神话般的人物，以后也会有关于她的传奇现世），想入门数播系统，她虚心的向群主大大讨教相关经验，而三匹大佬都会适时得跟上几张高深莫测的GIF来表达他的“兴奋”。
+
+几天后，嬷嬷大佬一口气入手了黑曜石的N1和XMOS DAC，还在箭大佬的推荐下成功在某鱼上以650大洋低价收购了一台骚红版声擎A2+（比起前话中安利王的99新A2又便宜了很多），并且筹齐这几样神器的当晚，嬷嬷大佬就用上了群主大大刚刚编译的N1版MoOde。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config19_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config19_hs.JPG)
+
+“大大，为什么我挂载不了U盘里的音乐”，嬷嬷大佬在纠结。
+
+“忘记适配了，因为我们都用NAS的Samba挂载的”，群主很无奈。
+
+“那我试试把U盘插在路由器上做共享吧……”
+
+“为什么MoOde还是找不到K3上的Samba分享啊？”嬷嬷大佬暴走中……
+
+“梅林固件的Samba很奇葩的，你试试设置Label，再用MoOde扫描……”箭大佬也上来帮忙。
+
+“还是搞不定，K3里没有设置Label的地方……”嬷嬷大佬几近绝望。
+
+“还是Volumio香，刷了固件就能用，U盘、Samba分享都是妥妥的！”三匹大佬冷不丁冒头出来，同时配上他的数播界面：还是Michael Jackson的Thriller。
+
+“Volumio的音质怎么能和MoOde比……”群主不屑的吐槽着。
+
+“MoOde的MPD宇宙第一，Volumio真的不行！”箭大佬又补了一刀。
+
+“怎么不行啦，接XMOS配上我的E8，简直爽的不要不要的了，我还把专辑图片都定制了一遍呢！而且，自带的TuneIN可以随便听……”三匹大佬不服气的争辩着。
+
+“专辑里放一张cover就行了，播放界面能显示专辑图片不是播放器正常的功能吗？”群主显得很无语。
+
+“MoOde里有作者定制的几百个音乐电台，全部都是16bit 44.1以上的码流欸！TuneIN没啥好听的，手机里不都能装吗？”箭大佬也在补刀。
+
+“嬷嬷不是说N1的MoOde不完善嘛，我也没有N1啊！”三匹大佬仍在坚持。
+
+“你去买台树莓派吧，官方的固件就是针对树莓开发的。”群主回复着。
+
+“三匹大佬什么没有啊，快去看看有没有吃灰中的树莓派吧”箭大佬一语中的。
+
+“哦，我去看看……”三匹大佬摩挲着手里的树莓派3B+（前话中的3B库存已经被三匹大佬折腾坏了电源口，所以他又买了一套新的）
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config17_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config17_hs.JPG)
+
+当晚，趁着夜深人静，三匹大佬悄悄得从官网上拖下了最新版的MoOde镜像，一狠心，刷入了他刚从狗东上以99大洋的PLUS价格买来的朗科128G高速卡。
+
+“TMM，果然是A1/V30/U3的高速卡，烧录4G多的镜像文件只花了几十秒”深夜的三匹大佬两眼散发着炽热的光芒。
+
+“咦，怎么登陆界面？上github查一下log……”
+
+“原来只需要在浏览器里输入hostname啊，moode.local/ ……搞定。”
+
+“黑色的桌面，配上绿色的条纹，我擦，老美的审美真奇葩……”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config18_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config18_hs.JPG)
+
+“Appearance啊，可以自定义桌面主题，Nice！”E文爆好的三匹大佬完全没有被全英文的系统界面劝退，反而玩得越发的兴奋。
+
+“Nightshade背景搭配Carrot的条纹，Perfect！”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config13_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config13_hs.JPG)
+
+……
+
+“Library，导入NAS的Samba，右上角开始转圈圈了，说明系统正在扫描加载音乐文件……最后一步搞定了，”三匹大佬一边在Macbook上滚动着箭大佬出品在三千问里的MoOde使用教程，一边在他的5K显示器上挑战着MoOde那纷繁复杂的后台配置。
+
+……
+
+“香肠炒饭吃吗，干炒牛河吃吗，先买现做，味道顶好！”楼下传来流动大排档老板的吆喝声。
+
+三匹大佬按下了MoOde的Clear/Play按钮，起身拉开落地窗前厚重的窗帘（今天晚饭都没吃，饿死宝宝了！！）
+
+It's close to midnight and something
+Evil's lurking in the dark
+……
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config15_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config15_hs.JPG)
+
+还没看清楼下大排档老板的身影，三匹大佬的背后就传来了那再熟悉不过的声音。
+
+Woo…
+
+当Thriller中那声狼嚎响起的刹那，三匹大佬顿时起了一身的鸡皮疙瘩，“太真实了吧，这细节……”MoOde顿时为三匹大佬带来一个清晰的音乐世界，如果说Volumio的声画是普通的4K HDR，那么现在音箱里发出的MoOde声画便是4K杜比视界。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config14_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config14_hs.JPG)
+
+翻来覆去重复着Thriller的播放，三匹大佬不知不觉的打开了窗户，下意识里准备呼唤楼下的大排档老板给他炒一份最爱的香肠蛋炒饭……
+
+“楼上怎么回事啊，那么晚了，鬼叫什么啊，还让不让人睡觉啊……”窗外传来了楼下邻居大娘的谩骂声，三匹大佬一个哆嗦，把刚到嘴边的呼唤又咽了回去，赶紧跑去E8旁边把音量调小，“懂什么啊，这叫真实的HiFi视界，MoOde太牛了”三匹大佬嘟囔着……
+
+之后几日，在群里研究着群主他们对MoOde的各种讨论，三匹大佬没有大势宣传他已上车MoOde的事实，他在默默享受着MoOde带给他的一波又一波“高潮”！
+
+“箭大佬，我想入一个大一点的TF卡插在Neo2上，有啥推荐的吗？”某天，嬷嬷大佬在群里询问着。
+
+“拼多多的朗科TF可以试试，128G的U3高速卡，领券后只要82元”箭大佬建议到。
+
+“……朗科的高速卡可以，我也有同款！“一旁围观的三匹大佬顺手贴上他骚红朗科TF的倩影。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config16_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config16_hs.JPG)
+
+“咦！你又买了一张TF啊，你的3B+不是有三星的高速卡吗，还用买多一张高速卡吗?”
+
+“三星卡是Volumio，朗科这张我刷了MoOde！”激动的三匹大佬一时没忍住，脱口而出。
+
+“你也上了MoOde啦，感觉怎么样啊？”云上大佬冒了一下泡。
+
+“MoOde比起Volumio，怎样啊？”许久不见的玄帝也出现了。
+
+“你不是没买N1嘛，怎么上的MoOde啊？”嬷嬷大佬一脸诧异的望着三匹大佬。
+
+“他不是有3B+嘛，一张TF就可以搞定官方的MoOde固件了！”箭大佬又是正中靶心的一箭。
+
+“哇，那么刷了Volumio的那张三星卡又要雪藏了罗，50包邮出给我吧”连天空大佬都出来补刀。
+
+百口莫辩的三匹大佬顿时狼狈而逃，“人家登上MoOde之巅，容易吗……”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config21_hs.JPG)
 
 
 ***
