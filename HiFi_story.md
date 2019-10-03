@@ -227,7 +227,7 @@ Woo…
 
 当Thriller中那声狼嚎响起的刹那，三匹大佬顿时起了一身的鸡皮疙瘩，“太真实了吧，这细节……”MoOde顿时为三匹大佬带来一个清晰的音乐世界，如果说Volumio的声画是普通的4K HDR，那么现在音箱里发出的MoOde声画便是4K杜比视界。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config14_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config14_hs.JPG)
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config24_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config24_hs.JPG)
 
 翻来覆去重复着Thriller的播放，三匹大佬不知不觉的打开了窗户，下意识里准备呼唤楼下的大排档老板给他炒一份最爱的香肠蛋炒饭……
 
