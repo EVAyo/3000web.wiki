@@ -175,6 +175,11 @@ C. 原厂N1盒子降级-打开U盘启动
 [目录](#目录)  
 感謝 HintLee  
 
+
+N1 Armbian固件下載（S9XXX）：https://yadi.sk/d/pHxaRAs-tZiei  
+N1 Armbian低負載dtb下載：自行到恩山，下載相應版本的大神低負載dtb    
+
+
 注意: 
 1. 降级完成后，版本号不变
 2. 務必断网情況(断开路由器WAN)下降级，以免官方强制升级，造成系统错误。
