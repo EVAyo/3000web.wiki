@@ -325,8 +325,6 @@ Woo…
 
 “可以试试BubbleUPnP，登录Tidal，然后推送给MoOde播放，可以达到Master的24bit。”群主大大毕竟是高手，马上就给出了解决方案。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG)
-
   ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
 
 “是这个吗？咦！居然有谷盘等云盘的选项。”群里沉默了片刻，欧姆大佬再次发声，并附上了一张截图。
