@@ -8,7 +8,8 @@
 - [第3话：Volumio+E8，激荡的数播世界](#第3话-Volumio+E8，激荡的数播世界) 
 - [题外小故事一则](#题外小故事一则) 
 - [第4话：决战MoOde之巅](#第4话-决战MoOde之巅)
-- [第5话：奔驰在66号公路上的云音乐库](#第5话：奔驰在66号公路上的云音乐库)【**10/5预定**】
+- [第5话：奔驰在66号公路上的云音乐库](#第5话-奔驰在66号公路上的云音乐库)
+- [第6话：Roon(上篇)-打造家庭音乐播放系统](#第6话-Roon(上篇)-打造家庭音乐播放系统) 【**10/7预定**】
 - 未完待续
 
 
@@ -262,6 +263,118 @@ Woo…
 百口莫辩的三匹大佬顿时狼狈而逃，“人家登上MoOde之巅，容易吗……”
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config21_hs.JPG)
+
+
+***
+
+# 第5话-奔驰在66号公路上的云音乐库
+[返回目录](#目录)
+
+抛下厚重的书本，迎来了慢长的假期。作为RICH的三匹大佬也不能免俗得开始规划他与三个好基友的暑假出游。
+
+“去美帝租辆车，然后穿越66号公路，如何？”经一个好基友提议，四人立马决定了行程目标。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config26_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config26_hs.JPG)
+
+四人组队，随时随地开桌砌长城！
+
+一人负责当地的住宿和租车事宜，一人负责自由行的签证申请，一人负责出游装备的采买，而作为谷歌大虾的三匹大佬则担负起了整个行程攻略的重责，其中就包括解决慢慢征途上的娱乐问题……
+
+“我喜欢周杰伦，杨千嬅，五月天等的国语歌，记得带上，等会我列个歌单给你哦!”一名好基友微信群里嘱咐着三匹大佬。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config28_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config28_hs.JPG)
+
+“我要ACG，配上我的Cosplay装束。。。”动漫超级粉的一位基友兴奋得说着。
+
+“爵士乐钢琴曲带上一些吧，多培养下音感，最近家里老娘给报了个音乐班，说以后有门路送进交响乐团。”另一个基友的要求简直让人发狂。
+
+“我要带什么歌呢，Eagles的加州旅馆很应景，必须带上。。。Michael Jackson的月中漫步和thriller也一定要带，在夜深人静的66号公路上，Woo。。。”三匹大佬也开始了无限的瞎想。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config23_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config23_hs.JPG)
+
+几天后，三匹大佬终于搞定了600G各式无损音乐的高速U盘，而且在群主大大的指导下，还准备了两套车载数播方案。
+
+就在三匹大佬心满意足的准备汇报战果给好基友们的时候，手机里跳出来一点资讯的推送新闻：近日，四名出境旅游的帝都青年，因携带大量盗版音乐，在美帝的机场海关处被扣留，已由我国驻美帝大使馆工作人员保释并将于明日遣返回国。据悉，此四名遣返回国青年的学校领导，也已收到官方的信息，将于开学之后给予该四名学员以全校通报批评的严正警告。。。“我擦！”看到此处，三匹大佬的心顿时哇凉哇凉的，带歌出境太危险了。。。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config27_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config27_hs.JPG)
+
+“我们别带歌了，用我的Spotify账号，手机网络听歌好了。”三匹大佬劝说好基友们打消带歌出境的念头。
+
+“Sp的音质太差了，怎能配得上我带的JBL战鼓。。。”负责装备的好基友很不乐意的嘟囔着。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config25_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config25_hs.JPG)
+
+
+“我还能白撸Tidal，很多24bit的Master歌单呢。”三匹大佬努力中。
+
+“Tidal都没什么国语歌曲，我的大笑姑婆啊。。。”
+
+“那我的ACG怎么办，できません！”协调几近失败。
+
+“我们不管哦，带歌的事情你搞定。”好基友们撂下这么一句话就下线了。
+
+孤立无援的三匹大佬，又陷入了深深的思索中。。。
+
+“群主，MoOde的Tidal怎么用啊？”最近欧姆大佬也上车玩数播了。
+
+“那个填账号的地方不能直接串流Tidal的。。。”群主大大摊开双手。
+
+“Volumio里填Spotify账号就能直接用！”嬷嬷大佬感慨着。
+
+“Volumio里的Sp不行，大多数歌单都播放不动，即使开了全局。”箭大佬出声必是真相。
+
+“可以试试BubbleUPnP，登录Tidal，然后推送给MoOde播放，可以达到Master的24bit。”群主大大毕竟是高手，马上就给出了解决方案。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG)
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
+
+“是这个吗？咦！居然有谷盘等云盘的选项。”群里沉默了片刻，欧姆大佬再次发声，并附上了一张截图。
+
+“应该是可以的，不过我都听本地的歌，也没大的云盘资源。”群主谦虚道。
+
+“挂载云盘，哪里哪里。。。”三匹大佬冷不丁冒了出来。
+
+“BubbleUPnP，还有三匹大佬不知道的好东东啊？”欧姆大佬很惊讶。
+
+“Bubble只支持安卓端，而且不付费就有一堆的广告。”群主一本正经的诉说着。
+
+“我在吾爱上找到了去广告版bubble，大家试试。”箭大佬放上一个apk安装包。
+
+“我有一个白撸的无限谷盘，配上这个BubbleUPnP，太完美了，哈哈哈”三匹大佬的表情灰常夸张。
+
+接下来的几天，三匹大佬再也没冒过泡，他在拼命上传着U盘里的600G音频文件。
+
+“告诉大家一个好消息！”几天后，三匹大佬在微信群里向基友们宣布道。
+
+“我已经打造好我们的云音乐库，在三丧手机上装好了云播放神器的BubbleUPnP，配上刚刚某宝下单的美帝无限流量卡，我们就可以在66号公路上无所顾虑的HiFi了。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config30_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config30_hs.JPG)
+
+。。。
+
+一个月后，三匹大佬发来了他们的美帝自驾照片。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config36_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config36_hs.JPG)
+
+“快来看哦，66号公路的伪娘秀，哈哈哈！”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config35_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config35_hs.JPG)
+
+
+“我擦，车坏了，只能推着去下一个小镇修理了，距离目的地还有20公里。。。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config37_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config37_hs.JPG)
+
+
+“头顶繁星，脚踏戈壁，围吃烧烤，好带感，Woo。。。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config38_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config38_hs.JPG)
+
+
+三匹大佬和他的好基友们奔驰在66号公路上，永不停息的云音乐库与他们相随着。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config39_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config39_hs.JPG)
 
 
 ***
