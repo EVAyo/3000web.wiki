@@ -341,6 +341,8 @@ Woo…
 
 “我有一个白撸的无限谷盘，配上这个BubbleUPnP，太完美了，哈哈哈”三匹大佬的表情灰常夸张。
 
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG)
+
 接下来的几天，三匹大佬再也没冒过泡，他在拼命上传着U盘里的600G音频文件。
 
 “告诉大家一个好消息！”几天后，三匹大佬在微信群里向基友们宣布道。
