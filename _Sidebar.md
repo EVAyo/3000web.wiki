@@ -11,8 +11,8 @@
 - [N1 玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
 - [Pi 玩法](https://github.com/pin1group/3000web/wiki/playerdev_pi)
 - [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)
-- [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)
-* [固件下載](https://drive.google.com/open?id=1XvhPCwodZzCfV83oW3DXegAvDOrHW7iV)
+- [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)  
+- [固件下載](https://drive.google.com/open?id=1XvhPCwodZzCfV83oW3DXegAvDOrHW7iV)
 
 #### 玩法
 - [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
