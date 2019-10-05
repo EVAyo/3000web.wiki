@@ -12,7 +12,7 @@
 - [Pi 玩法](https://github.com/pin1group/3000web/wiki/playerdev_pi)
 - [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)
 - [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)  
-- [固件下載](https://t.me/PIN1Group)
+- [固件下載](https://github.com/pin1group/3000web/wiki/Firmware)
 
 #### 玩法
 - [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
