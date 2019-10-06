@@ -22,7 +22,7 @@
   ![https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG)
 
 
-- 软件安装说明：[和谐版安装说明](https://github.com/pin1group/3000web/blob/master/zip/%E5%92%8C%E8%B0%90%E7%89%88%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.pdf)
+- 软件和谐说明：[点击此处](https://github.com/pin1group/3000web/blob/master/zip/%E5%92%8C%E8%B0%90%E7%89%88%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.pdf)
 - 说明档访问密码：TG群完整英文群名，注意字母大小写
 - 此和谐版软件仅为群友体验之用，一切对其商用或以此获得非法收入的行为都与本群无关。
 
