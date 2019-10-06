@@ -13,7 +13,7 @@
 # 固件准备
 [返回目录](#目录)
 
-- 固件下载地址：[点击此处](#https://github.com/pin1group/3000web/wiki/Firmware)
+- 固件下载地址：[点击此处](https://github.com/pin1group/3000web/wiki/Firmware)
 
 - 烧录方式：推荐使用balenaEtcher (https://www.balena.io/etcher/) 写入u盘
 
