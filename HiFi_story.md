@@ -419,7 +419,9 @@ _结论_：备选方案
 
 ……
 
-那么有没有既能结合两个方案优点，又能摒弃缺点的**第三种方案**呢？三匹大佬困扰ing...
+那么，有没有既能结合两个方案优点，又能摒弃缺点的**第三种方案**呢？三匹大佬困扰ing...
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config54_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config54_hs.JPG)
 
 “群主，门耳朵他们最近都在玩耍ROON呢，带海报墙的音乐点播系统，我们也试试吧？”某日，箭大佬突然提议道。
 
