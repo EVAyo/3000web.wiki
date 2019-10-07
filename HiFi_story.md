@@ -394,8 +394,7 @@ Woo…
 
 三匹大佬绞尽脑汁，做了两个方案：
 
-**方案一**：
-  三匹主机上FreeNAS系统，跑10G口的主路由虚拟机，4T*4阵列Raid5，各房间通过PC挂载NAS上的Samba服务，再各自通过Foobar点播。
+**方案一**：三匹主机上FreeNAS系统，跑10G口的主路由虚拟机，4T*4阵列Raid5，各房间通过PC挂载NAS上的Samba服务，再各自通过Foobar点播。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG)
 
@@ -408,8 +407,7 @@ _结论_：不可取！
 ……
 
 
-**方案二**：
-  FreeNAS的配置不变，每个人用BubbleUPnP点播。
+**方案二**：FreeNAS的配置不变，每个人用BubbleUPnP点播。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
 
