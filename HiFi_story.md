@@ -439,7 +439,7 @@ _结论_：备选方案
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
 
-“ROON可以替代Tidal/qubuz的APP，在ROON的音乐库中挂载使用，这个功能很不错。”群主发现了亮点。
+“ROON可以替代Tidal/qobuz的APP，在ROON的音乐库中挂载使用，这个功能很不错。”群主发现了亮点。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG)
 
