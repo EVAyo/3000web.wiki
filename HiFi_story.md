@@ -394,7 +394,7 @@ Woo…
 
 三匹大佬绞尽脑汁，做了两个方案：
 
-**方案一  **
+**方案一**：
   三匹主机上FreeNAS系统，跑10G口的主路由虚拟机，4T*4阵列Raid5，各房间通过PC挂载NAS上的Samba服务，再各自通过Foobar点播。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG)
@@ -405,7 +405,10 @@ _缺点_：电脑作为各寝室的音乐子系统，需要一直挂机，并且
 
 _结论_：不可取！
 
-**方案二  **
+……
+
+
+**方案二**：
   FreeNAS的配置不变，每个人用BubbleUPnP点播。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
@@ -415,6 +418,8 @@ _优点_：可以手机遥控操作；可以推送到支持DLNA或UPnP的智能�
 _缺点_：Bubble只支持安卓设备，水果设备只能被劝退改用其他支持NAS点播的播放器；手机点播只能和NAS处于同一网段的WIFI环境中，单元空间太大，需要布局多台AP扩展，有碍单元内的观瞻。
 
 _结论_：备选方案
+
+……
 
 那么有没有既能结合两个方案优点，又能摒弃缺点的**第三种方案**呢？三匹大佬困扰ing...
 
