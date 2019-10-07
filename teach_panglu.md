@@ -12,7 +12,7 @@
 新手入手建议:   
 **方案1** > **方案3** > **方案2** 
 
-|　　　　|　方案1　|　方案2　|　方案3　|　方案4　|
+|　　　　|　[ 方案1](https://github.com/pin1group/3000web/wiki/teach_panglu1) 　|　[方案2](https://github.com/pin1group/3000web/wiki/teach_panglu2)  　|　[方案 3](https://github.com/pin1group/3000web/wiki/teach_panglu3)  　|　方案4　|
 |--------|--------|--------|--------|--------|
 |学习難度|   1     |   3    |   2    |        |
 |個別设备|   ✔     |   ✗   |   ✗    |   ☑   |
