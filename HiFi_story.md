@@ -9,9 +9,9 @@
 - [题外小故事一则](#题外小故事一则) 
 - [第4话：决战MoOde之巅](#第4话-决战MoOde之巅)
 - [第5话：奔驰在66号公路上的云音乐库](#第5话-奔驰在66号公路上的云音乐库)
-- [第6话：Roon(上篇)-打造家庭音乐播放系统](#第6话-Roon(上篇)-打造家庭音乐播放系统)
+- [第6话：Roon(上篇)打造家庭音乐播放系统](#第6话-Roon(上篇)打造家庭音乐播放系统)
 - [三匹语录集节选-PreSonus热门独家菜谱](#三匹语录集节选-PreSonus热门独家菜谱) 
-- [最终话：Roon(下篇)-升频，再升频，伟大的转码极限挑战](#最终话-Roon(下篇)-升频，再升频，伟大的转码极限挑战) 【**10/14预定**】 
+- [最终话：Roon(下篇)升频，再升频，伟大的转码极限挑战](#最终话-Roon(下篇)升频，再升频，伟大的转码极限挑战) 【**10/14预定**】 
 - 未完待续
 
 
@@ -381,7 +381,7 @@ Woo…
 
 ***
 
-# 第6话-Roon(上篇)-打造家庭音乐播放系统
+# 第6话-Roon(上篇)打造家庭音乐播放系统
 [返回目录](#目录)
 
 两个月的暑期生活，对大多数人来说都是漫长的，但对于某些多姿多彩的人来说却是多过于短暂，其中就有从66号公路意兴阑珊归来的三匹大佬。
@@ -399,11 +399,11 @@ Woo…
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG)
 
-_优点：_布置简单。
+_优点_：布置简单。
 
-_缺点：_电脑作为各寝室的音乐子系统，需要一直挂机，并且点播的时候需要人为鼠标操作。
+_缺点_：电脑作为各寝室的音乐子系统，需要一直挂机，并且点播的时候需要人为鼠标操作。
 
-_结论：_不可取！
+_结论_：不可取！
 
 **方案二**
 FreeNAS的配置不变，每个人用BubbleUPnP点播。
@@ -424,7 +424,7 @@ _结论：_备选方案
 
 “DS Audio也带海报墙啊！”砍树哥回复道。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config44_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config4_hs.JPG)
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config44_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config44_hs.JPG)
 
 “ROON最低支持MP3，最高支持DSD1024，不支持Cue、APE和SACD”箭大佬补充道。
 
