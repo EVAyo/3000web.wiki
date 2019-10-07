@@ -9,7 +9,9 @@
 - [题外小故事一则](#题外小故事一则) 
 - [第4话：决战MoOde之巅](#第4话-决战MoOde之巅)
 - [第5话：奔驰在66号公路上的云音乐库](#第5话-奔驰在66号公路上的云音乐库)
-- [第6话：Roon(上篇)-打造家庭音乐播放系统](#第6话-Roon(上篇)-打造家庭音乐播放系统) 【**10/7预定**】
+- [第6话：Roon(上篇)-打造家庭音乐播放系统](#第6话-Roon(上篇)-打造家庭音乐播放系统)
+- [三匹语录集节选-PreSonus热门独家菜谱](#三匹语录集节选-PreSonus热门独家菜谱) 
+- [最终话：Roon(下篇)-升频，再升频，伟大的转码极限挑战](#最终话-Roon(下篇)-升频，再升频，伟大的转码极限挑战) 【**10/14预定**】 
 - 未完待续
 
 
@@ -376,5 +378,124 @@ Woo…
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config39_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config39_hs.JPG)
 
+
+***
+
+# 第6话-Roon(上篇)-打造家庭音乐播放系统
+[返回目录](#目录)
+
+两个月的暑期生活，对大多数人来说都是漫长的，但对于某些多姿多彩的人来说却是多过于短暂，其中就有从66号公路意兴阑珊归来的三匹大佬。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config26_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config26_hs.JPG)
+
+不过，刚开学的三匹大佬也迎来了一个重大考验：他搬入一个8室2厅的单元，两人一间独立的豪华寝室(一人一张150cm*200cm的大床)。原本，生活空间变大应该是一件庆幸之事，但新单元的童鞋们都是音乐超级粉，他们希望三匹大佬能够发挥特长，把每个房间的音箱都能利用起来，并且仅用一台三匹服务器给他们16个人提供统一的音乐库，当然单元内的每个成员都要贡献至少500G的私藏 (包括远古的高码率MP3，FLAC，AAC和当前流行的DSD)
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config41_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config41_hs.JPG)
+
+三匹大佬绞尽脑汁，做了两个方案：
+
+**方案一**
+三匹主机上FreeNAS系统，跑10G口的主路由虚拟机，4T*4阵列Raid5，各房间通过PC挂载NAS上的Samba服务，再各自通过Foobar点播。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config43_hs.JPG)
+
+_优点：_布置简单。
+
+_缺点：_电脑作为各寝室的音乐子系统，需要一直挂机，并且点播的时候需要人为鼠标操作。
+
+_结论：_不可取！
+
+**方案二**
+FreeNAS的配置不变，每个人用BubbleUPnP点播。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
+
+_优点：_可以手机遥控操作；可以推送到支持DLNA或UPnP的智能音箱等设备上播放；支持挂载云音乐库到本地；支持点播Tidal音乐库。
+
+_缺点：_Bubble只支持安卓设备，水果设备只能被劝退改用其他支持NAS点播的播放器；手机点播只能和NAS处于同一网段的WIFI环境中，单元空间太大，需要布局多台AP扩展，有碍单元内的观瞻。
+
+_结论：_备选方案
+
+那么有没有既能结合两个方案优点，又能摒弃缺点的**第三种方案**呢？三匹大佬困扰ing...
+
+“群主，门耳朵他们最近都在玩耍ROON呢，带海报墙的音乐点播系统，我们也试试吧？”某日，箭大佬突然提议道。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config06_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_roon.JPG)
+
+“DS Audio也带海报墙啊！”砍树哥回复道。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config44_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config4_hs.JPG)
+
+“ROON最低支持MP3，最高支持DSD1024，不支持Cue、APE和SACD”箭大佬补充道。
+
+“DSD1024，这个好牛X啊！”嬷嬷大佬感概着。
+
+“ROON可以对音乐库中同一专辑的不同格式/参数的音乐进行归类，点播得时候可以自由选择，避免了庞大音乐库的日常维护工作！”箭大佬拿出官方简介内容检索给众大佬。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
+
+“ROON可以替代Tidal/qubuz的APP，在ROON的音乐库中挂载使用，这个功能很不错。”群主发现了亮点。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_roon.JPG)
+
+“ROON可以挂载NAS的Samba和NFS服务，那应该也可以加载rclone挂载的云盘资源罗。”玄帝也发现了其中的亮点。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_roon.JPG)
+
+“ROON Remote支持 安卓/苹果 设备，可以作为遥控器点播音频到单独的输出设备，也可以本地输出……那不就是加强版的BubbleUPnP了吗？”云上大佬也兴奋了起来。
+
+“ROON Server支持Windows/Mac OS X/群晖/QNAP，也支持x86的Linux系统，已测试Arch, Fedora23和Ubuntu 15.10……那不就是说x86的NAS主机就能同时搞定ROON Server和Rclone挂载云盘了嘛！”群主立马两眼放光。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config05_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_roon.JPG)
+
+“你们在讨论什么呀，很有趣的样子！”三匹大佬凑上头来。
+
+“你不是正发愁你那8室2厅豪华单元的音乐点播系统嘛，这个ROON看上去挺合适的，这是官方简介，拿去研究下下吧！”箭大佬把一个硕大的英文版说明书丢给三匹大佬。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config49_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config49_hs.JPG)
+
+如获至宝的三匹大佬丝毫未被密密麻麻的E文吓到，高高兴兴的下线去折腾了。
+
+没日没夜的鏖战后，三匹大佬的**第三套音乐点播系统方案**终于粉墨登场了。
+
+**NAS：**三匹主机上FreeNAS系统，阵列10T*4组Raid5（兼顾数据分布式存储和校验），其中2个硬盘由室友提供（一个拷满学习用的视频，一个拷满了DSD音乐），另外两个硬盘由其他人分担费用后购入。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config42_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config42_hs.JPG)
+
+**Openwrt（虚拟机1）：**负责拨号，4个G口链路聚合，下接两台AP和一台16口交换机，为全单元提供统一的内/外网覆盖服务以及不可描述的应用。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config46_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config46_hs.JPG)
+
+**Rclone （虚拟机2）：**挂载 一个无限GD盘，和两个5T OD盘。
+
+**Roon Server（虚拟机3）：**负责管理本地NAS和云盘的音乐资源。
+
+**Plex Server （虚拟机4）：**用来挂载本地NAS和云盘的视频资源。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config47_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config47_hs.JPG)
+
+**Roon Bridge：**每个寝室各放置一台N1/贝壳云做的MoOde数播设备，有线网络连接三匹主机接XMOS DAC或LG G5 HIFI，输出给音箱/耳机；对于无Aux In的智能音箱，由Remote进行点播推送。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_hs.JPG)
+
+**Roon Remote：**每个人的手机平板上都安装好APP，并自定义各个房间的输出设备，以便于点播时的准确识别；手机平板平时也可作为播放器，在夜深人静的晚上，接上耳机各听各的。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config52_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config52_hs.JPG)
+
+**其他：**三匹大佬还从家里搬来了闲置的漫步者S1000MKII（废话，家里自从有了E8，哪有“垃圾”漫步者上场的份啊），与即将到货的Vizio 65F组成客厅的娱乐系统——接待女性访客，倍有面子！
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config50_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config50_hs.JPG)
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config51_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config51_hs.JPG)
+
+从此，某校园内，又诞生了十六名肥宅：他们足不出户，一边啃着各种外卖，一边刷大片、听无损、给小姐姐数毛……
+
+***
+
+
+# 三匹语录集节选-PreSonus热门独家菜谱
+[返回目录](#目录)
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config53_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config53_hs.JPG)
 
 ***
