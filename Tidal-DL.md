@@ -112,13 +112,12 @@
 - Pi&N1玩家交流群本着群友一起玩玩玩的分享精神，将不定期提供Tidal Hifi的体验账号供群友下载试听。
 
 
-# 试听账号（2019/09/29 最长有效期1个月）
+# 试听账号（2019/10/11 最长有效期1个月）
 [返回目录](#目录)
 
-- lojomo@mailr24.com
-- xinos@mails-24.net
-- hiliso@webhomes.net
+- lijah@imailweb.top
+- jayi@whkart.com
 
-- 密码为TG群群名，请注意大小写。
+- 密码为TG群英文群名，请注意大小写。
 
 ***
