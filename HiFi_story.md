@@ -11,8 +11,8 @@
 - [第5话：奔驰在66号公路上的云音乐库](#第5话-奔驰在66号公路上的云音乐库)
 - [第6话：打造家庭音乐播放系统_Roon上篇](#第6话-打造家庭音乐播放系统_Roon上篇)
 - [三匹语录集节选-PreSonus热门独家菜谱](#三匹语录集节选-PreSonus热门独家菜谱) 
-- [最终话：升频，再升频，伟大的转码极限挑战_Roon下篇](#最终话-升频，再升频，伟大的转码极限挑战_Roon下篇) 【**10/14预定**】 
-- 未完待续
+- [最终话：升频，再升频，伟大的转码极限挑战_Roon下篇](#最终话-升频，再升频，伟大的转码极限挑战_Roon下篇)  
+
 
 
 
@@ -507,5 +507,157 @@ _结论_：备选方案
 
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config53_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config53_hs.JPG)
+
+***
+
+
+# 最终话-升频，再升频，伟大的转码极限挑战_Roon下篇
+[返回目录](#目录)
+
+
+送走秋老虎，已入深秋。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config65_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config65_hs.JPG)
+
+随之而来的是秋困袅袅——睡不醒啊，睡不醒！三匹大佬也不可免俗的经常睡懒觉，顺利得加入了翘课大军中……
+
+“困死了，点播一首周董的新歌……寝室里居然一个人都没！”一日早上10点，慵懒的三匹大佬刚从懵懵睡意中醒来，望着空荡荡的客厅，随手用平板进入ROON点播周杰伦的新歌《说好不哭》。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config55_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config55_hs.JPG)
+
+一缕钢琴的片头曲袭来：
+
+“没有了联络 后来的生……我都是听别人说……说你怎么了 说你怎么过……放不下的人是我”
+
+“有点平淡啊，没有那种要哭的感觉，差评！“三匹大佬开始自言自语的点评歌曲，并顺手打开了手机刷昨晚的群消息。
+
+“箭大佬，你在三千问里的ROON截屏，我怎么没有这个设置啊？”嬷嬷大佬问。
+
+“这个啊，需要支持DSD的输出设备才能打开的。你现在接得是什么？”箭大佬回复着。
+
+“声擎A2+啊，用USB直插电脑的啊。”嬷嬷大佬有点郁闷。
+
+“额，A2+的USB声卡只支持PCM输入，最高16bit 48khz……不支持DSD。”箭大佬度娘一番后，无奈的摊开了手，“要不你试试接XMOS DAC吧！”
+
+“只能这样了，我XMOS还接在N1上呢，拔来拔去真麻烦……明天再去入一个”嬷嬷大佬的买买买节奏又开始了！
+
+“可以了，我选重采样到DSD128，再照着你教程里的截图设置下。”嬷嬷大佬的手脚还是相当可以的。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config66_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config66_hs.JPG)
+
+“放一首我最喜欢的叶子试试看。”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config56_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config56_hs.JPG)
+
+“哇！声音好靓啊。”
+
+“这个感觉……心头麻麻的沧桑，想哭！”嬷嬷大佬已经进入了阿桑的世界。
+
+“怎么样，升频后的听感很舒服吧。”箭大佬问到。
+
+“嗯，虽然说不出具体来，但是升频后，音乐里的很多细节都出来了。而且，我感觉人也融入进去了。”嬷嬷大佬感慨着。
+
+……
+
+“升频这么厉害？我也试一把！”刷消息中的三匹大佬立马精神起来，打开电脑，进入三千问的“ROON使用教程”，也搞起了升频设置。
+
+“DSD128，O了，重播《不哭》……”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config57_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config57_hs.JPG)
+
+……眼看着你难过 挽留的话却没有说……你会微笑放手 说好不哭让我走……
+
+“我的心变得好沉重啊，眼睛里痒痒的：想哭！”升频后的《说好不哭》果然深深得刺激到了三匹大佬的神经。
+
+“换一首 加州招待所，试试”
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config58_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config58_hs.JPG)
+
+“这开头好帅啊，吉他的连续拨弦声好清亮，打击鼓声声敲击着心扉，让人浑身酥麻。”
+
+Just to hear them say……"Welcome to the Hotel California Such a lovely place, Such a lovely face……They living it up at the Hotel California What a nice surprise, bring your alibis"……
+
+“哈哈，好搞笑的广告语！”升频后的加州旅馆，让三匹大佬仿佛身临其境，在旅馆门口驻足。
+
+“再来一首，GEM的《光年之外》”
+
+……面对浩瀚的星海 我们微小得像尘埃 漂浮在 一片无奈……
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config59_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config59_hs.JPG)
+
+“好像在太空里漫游。”闭上眼睛的三匹大佬不免感叹道。
+
+……也许航道以外 是醒不来的梦……乱世以外 是纯粹的相拥……
+
+“这是《Passenger》里的桥段，感觉在看大片呢。”三匹大佬的脑海里回荡着电影里的惊心动魄的桥段。
+
+“小心脏快吃不消了，换一首《回家》放松一下”三匹大佬又搜索出Kenny G的曲目。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config60_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config60_hs.JPG)
+
+“我想妈妈了……”Kenny G的萨克斯乐曲好像有种魔力，不断得感染着三匹大佬。
+
+……
+
+“我想回家了……”身穿裤衩脚拖人字拖的三匹大佬，不知不觉中走出了单元的大门。
+
+砰！关闭的寝室大门阻断了萨克斯魔力声音对三匹大佬的继续侵蚀，同时，也把他阻挡在了门外。
+
+“我擦！大门关了，我没带钥匙……”清醒过来的三匹大佬歇斯底里的冲向公寓一楼舍监的所在（否则就得等单元的室友回来帮他开门了）
+
+……
+
+“谢谢张叔，麻烦张叔了……”三匹大佬恭敬得把舍监送走，终于又回到了客厅。
+
+“还是播放Adele的《Hello》吧，压压惊，累死宝宝了！”三匹大佬一屁股躺在了地板上的瑜伽垫上（这是他们单元一胖哥们练仰卧起坐的地方）
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config61_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config61_hs.JPG)
+
+……Hello, it's me……
+
+清澈的钢琴键音带出了Adele那高靓的声音。
+
+……So hello from the other side, I must've called a thousand times to tell you. I'm sorry, ……
+
+“好困啊，这是我的肉味吗，不管了，先眯会……”听着听着，三匹大佬在许久未清洗的瑜伽垫上趴着睡着了……
+
+“Woo……woo”一阵狼吠声把美梦中的三匹大佬惊醒，“哪里来的狼声！“
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config62_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config62_hs.JPG)
+
+“哈哈哈！”惊起的三匹大佬只看到舍友阿飞摇晃着他的平板，正一脸戏谑的瞧着他。
+
+“靠！吓死本佬不用偿命阿……”三匹大佬愤愤然从阿飞手中抢回平板。
+
+“今早你没去上课啊？”
+
+“嗯，睡过头了，你们出门的时候都不叫我一声！”三匹大佬一边责备着，一边继续点播ROON音乐库。
+
+“换个竖琴的专辑，舒缓下心情，这天怎么老是睡不醒啊。”
+
+一阵阵回旋的竖琴音波从Isabelle Perrin的竖琴专辑《Arabesque》里飘散出来，萦绕在客厅里。
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config63_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config63_hs.JPG)
+
+阿飞也从寝室里放好书包出来，和三匹大佬一起并排坐着。
+
+“今天的声音好像有点不一样嘛，你调过了？”阿飞也被阵阵靓音迷得不行。
+
+“这叫升频，懂吗？数播的高级玩法，我可是调了一个上午了呢，差点……”洋洋得意的三匹大佬差点又将自己一早被关门外的糗事脱口而出。
+
+“差点什么？”
+
+“没什么，没什么……咱们继续听歌！”
+
+不得不说，升频后的音乐果然不同凡响，一段小插曲后，两个人又继续静心的聆听着……聆听者……直到，下午的上课时间开始了，他们还在浑然未觉得沉寂在音乐的海洋内，升频后的伊甸园内……
+
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config64_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config64_hs.JPG)
+
+
+画外音：
+
+- 《三匹大佬的HiFi进化之旅》终于完结了，但是三匹大佬的故事还在每天继续着……
+
+- 加入PIN1Group电报群，关注派群的三千问，更多好看得好玩得内容正在赶来路上，请稍等片刻……
 
 ***
