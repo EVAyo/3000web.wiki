@@ -439,7 +439,7 @@ _结论_：备选方案
 
 “ROON可以对音乐库中同一专辑的不同格式/参数的音乐进行归类，点播得时候可以自由选择，避免了庞大音乐库的日常维护工作！”箭大佬拿出官方简介内容检索给众大佬。
 
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config29_hs.JPG)
+  ![https://github.com/pin1group/3000web/blob/master/player_images/config01_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_roon.JPG)
 
 “ROON可以替代Tidal/qobuz的APP，在ROON的音乐库中挂载使用，这个功能很不错。”群主发现了亮点。
 
