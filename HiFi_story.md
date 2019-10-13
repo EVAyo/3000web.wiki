@@ -654,10 +654,12 @@ Just to hear them say……"Welcome to the Hotel California Such a lovely place,
   ![https://github.com/pin1group/3000web/blob/master/player_images/config64_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config64_hs.JPG)
 
 
-画外音：
+**画外音**：
 
-- 《三匹大佬的HiFi进化之旅》终于完结了，但是三匹大佬的故事还在每天继续着……
+```diff
 
-- 加入PIN1Group电报群，关注派群的三千问，更多好看得好玩得内容正在赶来路上，请稍等片刻……
+《三匹大佬的HiFi进化之旅》终于完结了，但是三匹大佬的故事还在每天继续着……
 
+加入PIN1Group电报群，关注派群的三千问，更多好看得好玩得内容正在赶来路上，请稍等片刻……
+```
 ***
