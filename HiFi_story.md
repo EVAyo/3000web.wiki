@@ -515,7 +515,7 @@ _结论_：备选方案
 [返回目录](#目录)
 
 
-送走秋老虎，已入深秋。
+送走秋老虎，已是深秋。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config65_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config65_hs.JPG)
 
