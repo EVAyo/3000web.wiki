@@ -613,7 +613,7 @@ Just to hear them say……"Welcome to the Hotel California Such a lovely place,
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config61_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config61_hs.JPG)
 
-……Hello, it's me……
+_**……Hello, it's me……**_
 
 清澈的钢琴键音带出了Adele那高靓的声音。
 
