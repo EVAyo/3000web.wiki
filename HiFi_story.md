@@ -527,7 +527,7 @@ _结论_：备选方案
 
 一缕钢琴的片头曲袭来：
 
-“没有了联络 后来的生……我都是听别人说……说你怎么了 说你怎么过……放不下的人是我”
+_**……没有了联络 后来的生，我都是听别人说，说你怎么了 说你怎么过，放不下的人是我……**_
 
 “有点平淡啊，没有那种要哭的感觉，差评！“三匹大佬开始自言自语的点评歌曲，并顺手打开了手机刷昨晚的群消息。
 
@@ -565,7 +565,7 @@ _结论_：备选方案
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config57_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config57_hs.JPG)
 
-……眼看着你难过 挽留的话却没有说……你会微笑放手 说好不哭让我走……
+_**……眼看着你难过 挽留的话却没有说……你会微笑放手 说好不哭让我走……**_
 
 “我的心变得好沉重啊，眼睛里痒痒的：想哭！”升频后的《说好不哭》果然深深得刺激到了三匹大佬的神经。
 
@@ -575,19 +575,19 @@ _结论_：备选方案
 
 “这开头好帅啊，吉他的连续拨弦声好清亮，打击鼓声声敲击着心扉，让人浑身酥麻。”
 
-Just to hear them say……"Welcome to the Hotel California Such a lovely place, Such a lovely face……They living it up at the Hotel California What a nice surprise, bring your alibis"……
+_**Just to hear them say……"Welcome to the Hotel California Such a lovely place, Such a lovely face……They living it up at the Hotel California What a nice surprise, bring your alibis"……**_
 
 “哈哈，好搞笑的广告语！”升频后的加州旅馆，让三匹大佬仿佛身临其境，在旅馆门口驻足。
 
 “再来一首，GEM的《光年之外》”
 
-……面对浩瀚的星海 我们微小得像尘埃 漂浮在 一片无奈……
+_**……面对浩瀚的星海 我们微小得像尘埃 漂浮在 一片无奈……**_
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config59_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config59_hs.JPG)
 
 “好像在太空里漫游。”闭上眼睛的三匹大佬不免感叹道。
 
-……也许航道以外 是醒不来的梦……乱世以外 是纯粹的相拥……
+_**……也许航道以外 是醒不来的梦……乱世以外 是纯粹的相拥……**_
 
 “这是《Passenger》里的桥段，感觉在看大片呢。”三匹大佬的脑海里回荡着电影里的惊心动魄的桥段。
 
@@ -617,7 +617,7 @@ _**……Hello, it's me……**_
 
 清澈的钢琴键音带出了Adele那高靓的声音。
 
-……So hello from the other side, I must've called a thousand times to tell you. I'm sorry, ……
+_**……So hello from the other side, I must've called a thousand times to tell you. I'm sorry, ……**_
 
 “好困啊，这是我的肉味吗，不管了，先眯会……”听着听着，三匹大佬在许久未清洗的瑜伽垫上趴着睡着了……
 
