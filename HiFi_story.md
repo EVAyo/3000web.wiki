@@ -664,6 +664,6 @@ _**……So hello from the other side, I must've called a thousand times to tell
 
 _《三匹大佬的HiFi进化之旅》终于完结了，但是三匹大佬的故事还在每天翻新着……_
 
-_加入PIN1Group电报群，关注派群的三千问，更多好看得好玩得内容正在赶来路上，请稍等片刻……_
+_加入PIN1Group电报群，关注派群的三千问，更多好看的好玩的内容正在赶来路上，请稍等片刻……_
 
 ***
