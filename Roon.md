@@ -10,7 +10,6 @@
 - [遥控播放](#遥控播放)
 - [Bridge搭建](#Bridge搭建)
 - [设备适配测试](#设备适配测试)
-- [派群云音乐库](#派群云音乐库)
 
 
 ***
@@ -236,28 +235,3 @@ sudo ./roonbridge-installer-linuxarmv8.sh
 
 ***
 
-# 派群云音乐库
-[返回目录](#目录)
-
-- 为群友们都能玩上数播系统，本群特别提供了500G的谷歌盘云音乐库（更新替换内容中，将于11月发布），登陆TG群频道获取地址：[点击此处](https://t.me/NewPiN1Channel)
-
-  ![https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG)
-
-- 将打开的云音乐库添加到自己的GoogleDrive中(须事先申请并开通自己的谷歌账户，并登陆谷歌网盘）
-
-- 通过Rclone等方式将已经添加的云音乐库内容转存到自己的GoogleDrive中，须申请无限空间的GoogleDrive（转存和无限谷盘的申请/使用，请搜索油管或谷歌的相关教程）
-
-- 在安装了Roon/Roon Server的主机上，安装Raidrive或Rclone，将自己的谷歌网盘挂载到本地。
-
-- 在Roon的"配置"-"存储"中，将已经挂载的谷歌网盘中的MUSIC目录导入Roon Core中。
-
-```diff
-由于云音乐库文件夹分布众多，为加快刮削速度，
-
-建议以不同的子目录作为音频源分批次添加到Roon Core中。
-```
-
-- 经过Roon Core的扫描加载，你就可以愉快的点播云音乐库里的3W音乐文件了。
-
-
-***
