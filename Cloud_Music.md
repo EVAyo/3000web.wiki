@@ -8,7 +8,7 @@
 # 云音乐库地址
 [返回目录](#目录)
 
-为群友们都能玩上数播系统，本群特别提供了500G的谷歌盘云音乐库（更新替换内容中，将于11月发布），登陆TG群频道获取地址：[点击此处](https://t.me/NewPiN1Channel)
+为群友们都能玩上数播系统，本群特别提供了500G的谷歌盘云音乐库（**更新替换内容中，将于11月发布**），登陆TG群频道获取地址：[点击此处](https://t.me/NewPiN1Channel)
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG)
 
