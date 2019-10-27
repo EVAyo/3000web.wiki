@@ -1,9 +1,24 @@
 # 派群云音乐库
+
+## 目录
+- [云音乐库地址](#云音乐库地址)
+- [云音乐库挂载](#云音乐库挂载)
+
+
+***
+
+# 云音乐库地址
 [返回目录](#目录)
 
 - 为群友们都能玩上数播系统，本群特别提供了500G的谷歌盘云音乐库（更新替换内容中，将于11月发布），登陆TG群频道获取地址：[点击此处](https://t.me/NewPiN1Channel)
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG)
+
+***
+
+# 云音乐库挂载
+[返回目录](#目录)
+
 
 - 将打开的云音乐库添加到自己的GoogleDrive中(须事先申请并开通自己的谷歌账户，并登陆谷歌网盘）
 
