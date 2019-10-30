@@ -670,4 +670,4 @@ _稍等片刻，马上回来……_
 
 ***
 
-<center><audio controls="" preload="none" src="http://ip.h5.nf01.sycdn.kuwo.cn/792784a25834dbbd97ba54ea62204039/5db935a2/resource/n2/29/9/2385738997.mp3"></audio></center>
+<center><audio controls="" preload="none" src="https://github.com/pin1group/3000web/blob/master/zip/Thriller.mp3"></audio></center>
