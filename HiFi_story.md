@@ -1,7 +1,6 @@
 # 三匹大佬的HiFi进化之旅(国庆70周年特别报道）
 ### REVOLUTION: The HiFi Tour by 3-P Master
 
-<center><audio controls="" preload="none" src="http://ip.h5.nf01.sycdn.kuwo.cn/792784a25834dbbd97ba54ea62204039/5db935a2/resource/n2/29/9/2385738997.mp3"></audio></center>
 
 
 ## 目录
@@ -670,3 +669,5 @@ _加入PIN1Group电报群，关注派群的三千问，更多好看的好玩的�
 _稍等片刻，马上回来……_
 
 ***
+
+<center><audio controls="" preload="none" src="http://ip.h5.nf01.sycdn.kuwo.cn/792784a25834dbbd97ba54ea62204039/5db935a2/resource/n2/29/9/2385738997.mp3"></audio></center>
