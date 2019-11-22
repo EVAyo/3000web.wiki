@@ -285,32 +285,32 @@ Woo…
 
 一人负责当地的住宿和租车事宜，一人负责自由行的签证申请，一人负责出游装备的采买，而作为谷歌大虾的三匹大佬则担负起了整个行程攻略的重责，其中就包括解决慢慢征途上的娱乐问题……
 
-“我喜欢周杰伦，杨千嬅，五月天等的国语歌，记得带上，等会我列个歌单给你哦!”一名好基友微信群里嘱咐着三匹大佬。
+“我喜欢周杰伦，杨千嬅，五月天等的国语歌，周末我把原版黑胶碟带去你家!”一名好基友微信群里嘱咐着三匹大佬。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config28_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config28_hs.JPG)
 
-“我要ACG，配上我的Cosplay装束。。。”动漫超级粉的一位基友兴奋得说着。
+“我有一堆从Sony Music购买的ACG，帮忙带上，配上我的Cosplay装束。。。”动漫超级粉的一位基友兴奋得说着。
 
-“爵士乐钢琴曲带上一些吧，多培养下音感，最近家里老娘给报了个音乐班，说以后有门路送进交响乐团。”另一个基友的要求简直让人发狂。
+“爵士乐钢琴曲的原声带也带上一些吧，多培养下音感，最近家里老娘给报了个音乐班，说以后有门路送进交响乐团。”另一个基友的要求简直让人发狂。
 
-“我要带什么歌呢，Eagles的加州旅馆很应景，必须带上。。。Michael Jackson的月中漫步和thriller也一定要带，在夜深人静的66号公路上，Woo。。。”三匹大佬也开始了无限的瞎想。
+“我要带什么歌呢，Eagles的加州旅馆很应景，必须带上。。。Michael Jackson的纪念版CD，尤其是Thriller一定要带，在夜深人静的66号公路上，Woo。。。”三匹大佬也开始了无限的瞎想。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config23_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config23_hs.JPG)
 
-几天后，三匹大佬终于搞定了600G各式无损音乐的高速U盘，而且在群主大大的指导下，还准备了两套车载数播方案。
+几天后，三匹大佬终于打包好了3个CD包和1个拷满正版音乐的高速U盘，而且在群主大大的指导下，还准备了两套车载数播方案。
 
-就在三匹大佬心满意足的准备汇报战果给好基友们的时候，手机里跳出来一点资讯的推送新闻：近日，四名出境旅游的帝都青年，因携带大量盗版音乐，在美帝的机场海关处被扣留，已由我国驻美帝大使馆工作人员保释并将于明日遣返回国。据悉，此四名遣返回国青年的学校领导，也已收到官方的信息，将于开学之后给予该四名学员以全校通报批评的严正警告。。。“我擦！”看到此处，三匹大佬的心顿时哇凉哇凉的，带歌出境太危险了。。。
+就在三匹大佬心满意足的准备汇报战果给好基友们的时候，手机里跳出来一点资讯的推送新闻：近日，四名出境旅游的帝都青年，因携带大量CD触犯了美帝的进口规则，在美帝的机场海关处被扣留，已由我国驻美帝大使馆工作人员保释并将于明日遣返回国。据悉，此四名遣返回国青年的学校领导，也已收到官方的信息，将于开学之后给予该四名学员以全校通报批评的严正警告。。。“我擦！”看到此处，三匹大佬的心顿时哇凉哇凉的，带歌出境太危险了。。。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config27_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config27_hs.JPG)
 
-“我们别带歌了，用我的Spotify账号，手机网络听歌好了。”三匹大佬劝说好基友们打消带歌出境的念头。
+“我们别带CD了，用我的Spotify账号，手机网络听歌好了。”三匹大佬劝说好基友们打消带歌出境的念头。
 
 “Sp的音质太差了，怎能配得上我带的JBL战鼓。。。”负责装备的好基友很不乐意的嘟囔着。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config25_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config25_hs.JPG)
 
 
-“我还能白撸Tidal，很多24bit的Master歌单呢。”三匹大佬努力中。
+“我还能免费试用Tidal，很多24bit的Master歌单呢。”三匹大佬努力中。
 
 “Tidal都没什么国语歌曲，我的大笑姑婆啊。。。”
 
@@ -344,15 +344,19 @@ Woo…
 
 “我在吾爱上找到了去广告版bubble，大家试试。”箭大佬放上一个apk安装包。
 
-“我有一个白撸的无限谷盘，配上这个BubbleUPnP，太完美了，哈哈哈”三匹大佬的表情灰常夸张。
+“我们国际学校给每个学生都配了一个无限量的谷盘，配上这个BubbleUPnP，太完美了，哈哈哈”三匹大佬的表情灰常夸张。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config40_hs.JPG)
 
-接下来的几天，三匹大佬再也没冒过泡，他在拼命上传着U盘里的600G音频文件。
+接下来的几天，三匹大佬再也没冒过泡，他在拼命抓轨音频并上传到他的国际学校专用网盘里。
 
 “告诉大家一个好消息！”几天后，三匹大佬在微信群里向基友们宣布道。
 
 “我已经打造好我们的云音乐库，在三丧手机上装好了云播放神器的BubbleUPnP，配上刚刚某宝下单的美帝无限流量卡，我们就可以在66号公路上无所顾虑的HiFi了。”
+
+。。。
+
+一个月后，三匹大佬发来了他们的美帝自驾照片。
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config30_hs.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config30_hs.JPG)
 
