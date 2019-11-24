@@ -1,9 +1,9 @@
 # HomeAssisant
 
 ## 目录
-- [N1 HomeAssisant](#N1-HomeAssisant)
-- [树莓派 HomeAssisant](#树莓派-HomeAssisant)
-  
+- [N1 HomeAssisant镜像集成HA](#N1-HomeAssisant)
+- [树莓派 HomeAssisant镜像集成HA](#树莓派-HomeAssisant)
+- 手工安装Home Assistant 
 * [使用指南](#使用指南)   
 
 ***
@@ -18,7 +18,14 @@ ArmBian 5.99版本，系统负载正常，集成Home Assistant。
 固件介绍：
 Raspbian-buster，集成Home Assistant.
 固件下载：https://t.me/itcommander/43
-  
+
+
+# 手工安装
+  armbian 装好后检查python版本，一定要python3以上版本。
+  输入pip3 install homeassistant 完成安装
+  输入hass运行homeassistant
+ 
+ 
 # 使用指南
 [目录](#目录)
 
