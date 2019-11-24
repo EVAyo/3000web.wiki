@@ -1,1 +1,17 @@
-<center><audio controls="" preload="none" src="http://ip.h5.nf01.sycdn.kuwo.cn/792784a25834dbbd97ba54ea62204039/5db935a2/resource/n2/29/9/2385738997.mp3"></audio></center>
+# N1教程
+
+## 目录
+- [N1使用指南](#N1使用指南)
+- [N1教程-降级-打开U盘启动命令](#N1教程-降级-打开U盘启动命令)
+- [N1刷Armbian](#N1刷Armbian)
+- [N1备份还原EMMC](#N1备份还原EMMC)
+   
+* [N1疑难](#N1疑难)   
+
+- [N1救砖法](#N1救砖法)  
+  -   [N1-TTL救砖法](#N1-TTL救砖法)  
+
+
+***
+# N1使用指南
+[目录](#目录)
