@@ -21,7 +21,7 @@ Raspbian-buster，集成Home Assistant.
 
 
 # 手工安装
-  操作系统装好后检查python版本，一定要python3.6以上版本。    
+  操作系统装好后检查python版本，一定要python3.7以上版本。    
   输入python3 —-version    
   输入pip3 install homeassistant 完成安装    
   输入hass运行homeassistant    
