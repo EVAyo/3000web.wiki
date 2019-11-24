@@ -3,7 +3,7 @@
 ## 目录
 - [N1 HomeAssisant镜像集成HA](#N1-HomeAssisant)
 - [树莓派 HomeAssisant镜像集成HA](#树莓派-HomeAssisant)
-- 手工安装Home Assistant 
+- 手工安装Home Assistant （#手工安装）
 * [使用指南](#使用指南)   
 
 ***
