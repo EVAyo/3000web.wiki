@@ -21,6 +21,9 @@
 - [数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
 - [HiRes-Tidal-DL](https://github.com/pin1group/3000web/wiki/Tidal-dl)
 - [派群云音乐库](https://github.com/pin1group/3000web/wiki/Cloud_Music)
+- [智能家居HA](https://github.com/real-pin1group/3000web/wiki/HomeAssisant)
+
+
 
 # 其他
 - [三匹大佬的HiFi进化之路
