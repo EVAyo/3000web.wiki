@@ -11,13 +11,15 @@
 
 固件介绍：
 ArmBian 5.99版本，系统负载正常，集成Home Assistant。  
-固件下载：https://t.me/itcommander/42. 
+固件下载：https://t.me/itcommander/42.   
+SSH 用户名：root 密码：1234
 
   
 # 树莓派-HomeAssisant
 固件介绍：. 
 Raspbian-buster，集成Home Assistant.  
-固件下载：https://t.me/itcommander/43. 
+固件下载：https://t.me/itcommander/43.     
+SSH 用户名：pi 密码：raspberry
 
 
 # 手工安装
@@ -31,6 +33,8 @@ Raspbian-buster，集成Home Assistant.
 [目录](#目录)
 
 整合好的固件，视频使用介绍链接：https://youtu.be/cCY2rMhJaNQ
+
+刷入emmc方法，ssh远程登陆到N1，然后输入./install.sh即可刷入emmc。
 
 摄像头移动侦测教程：https://youtu.be/xGfBWMgRp4M
 
