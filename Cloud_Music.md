@@ -30,7 +30,7 @@
 # 云音乐库挂载
 [返回目录](#目录)
 
-具体操作可参考“小溪之歌”的相关帖子，[点击此处](https://streamelody.github.io/2018/09/rclone-gdrive-baidupcs/)
+谷歌网盘在本地的挂载，具体操作可参考“小溪之歌”的相关帖子，[点击此处](https://streamelody.github.io/2018/09/rclone-gdrive-baidupcs/)
 
 
 # 云音乐库点播
