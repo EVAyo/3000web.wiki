@@ -42,6 +42,8 @@
 
 -  在Roon的"配置"-"存储"中，将已经挂载的谷歌网盘中的MUSIC目录导入Roon Core中。
 
+-  Roon的安装使用说明，请参考三千问中的相关教程：[数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
+
 
 ```diff
 由于云音乐库文件夹分布众多，为加快刮削速度，
