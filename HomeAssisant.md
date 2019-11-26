@@ -40,4 +40,14 @@ SSH 用户名：pi 密码：raspberry
 
 文字转语音tts教程：https://youtu.be/hqsCc7WHrWo
 
+HA社区应用商店安装教程：https://youtu.be/UZOgqB2FqZc
+
+蓝牙音箱连接教程：https://youtu.be/fDnat7gwBi0
+
+设备追踪之ROS路由器：https://youtu.be/cCiBc4z6ZOc
+
+忘记HA密码如何处理：https://youtu.be/x4jHLtNZFrI
+
+NAS存储接入HA： https://youtu.be/vRrNFClAUp8
+
   
