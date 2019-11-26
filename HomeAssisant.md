@@ -1,4 +1,4 @@
-# HomeAssisant
+# 
 
 ## 目录
 - [N1 HomeAssisant镜像集成HA](#N1-HomeAssisant)
@@ -36,6 +36,7 @@ SSH 用户名：pi 密码：raspberry
 
 刷入emmc方法，ssh远程登陆到N1，然后输入./install.sh即可刷入emmc。
 
+  
 摄像头移动侦测教程：https://youtu.be/xGfBWMgRp4M
 
 文字转语音tts教程：https://youtu.be/hqsCc7WHrWo
@@ -50,4 +51,14 @@ HA社区应用商店安装教程：https://youtu.be/UZOgqB2FqZc
 
 NAS存储接入HA： https://youtu.be/vRrNFClAUp8
 
-  
+HA配置编辑器网页版安装：https://youtu.be/ej3C36PtNOI
+
+HA和风天气安装：https://youtu.be/v-dI5s0q6Gk
+
+网络摄像头移动侦测：https://youtu.be/ZgtqPwX4CMU
+
+离家在家联动：https://youtu.be/51QyqE-Za1k
+
+斐讯DC1 接入教程：https://youtu.be/vqvzF_mwM7E
+
+小米插座基础版接入：https://youtu.be/MdtIqwOF6gk
