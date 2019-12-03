@@ -54,6 +54,8 @@
 -  经过Roon Core的扫描加载，你就可以愉快的点播云音乐库里的音乐文件了。
 
 
+
+
 **方案二**（MoOde）：
 
 -  在NAS主机上安装Rclone，将已关联自己谷歌网盘的云音乐盘挂载到本地。
@@ -63,6 +65,8 @@
 -  在Moode的Library中挂载SMB/NFS方式的云音乐盘，并利用Moode进行刮削加载。
 
 -  Moode的安装使用说明，请参考三千问中的相关教程：[数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
+
+
 
 
 **方案三**（手机使用方案）：
