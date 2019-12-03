@@ -10,14 +10,14 @@
 # 云音乐库地址
 [返回目录](#目录)
 
--  为群友们都能玩上数播系统，本群特别提供了**硕大**的谷歌盘云音乐库（**更新替换内容中，将于11月11日发布**），登陆TG群频道获取地址：[点击此处](https://t.me/NewPiN1Channel)
+-  为群友们都能玩上数播系统，且为了防止恶意盗链与无限盘可能翻车造成的无法访问风险，本群特别提供了的谷歌云音乐盘的在线试听租用服务，服务详情可登陆TG群频道咨询获取：[点击此处](https://t.me/NewPiN1Channel)
 
 
   ![https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config99_roon.JPG)
 
 
 
-# 云音乐库转存
+# 云音乐库转存（不推荐）
 [返回目录](#目录)
 
 -  将打开的云音乐库添加到自己的GoogleDrive中(须事先申请并开通自己的谷歌账户，并登陆谷歌网盘）
@@ -36,11 +36,11 @@
 # 云音乐库点播
 [返回目录](#目录)
 
-**方案一（推荐）**：
+**方案一**（Roon）：
 
 -  在安装了Roon/Roon Server的主机上，安装Raidrive或Rclone，将自己的谷歌网盘挂载到本地。
 
--  在Roon的"配置"-"存储"中，将已经挂载的谷歌网盘中的MUSIC目录导入Roon Core中。
+-  在Roon的"配置"-"存储"中，将已经挂载的谷歌网盘中的云音乐盘的文件夹分别导入Roon Core中。
 
 -  Roon的安装使用说明，请参考三千问中的相关教程：[数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
 
@@ -54,13 +54,20 @@
 -  经过Roon Core的扫描加载，你就可以愉快的点播云音乐库里的音乐文件了。
 
 
+**方案二**（MoOde）：
+
+-  在NAS主机上安装Rclone，将已关联自己谷歌网盘的云音乐盘挂载到本地。
+
+-  在NAS中将挂载的云音乐盘通过Samba或NFS方式共享给局域网使用。
+
+-  在Moode的Library中挂载SMB/NFS方式的云音乐盘，并利用Moode进行刮削加载。
+
+-  Moode的安装使用说明，请参考三千问中的相关教程：[数播-MoOde](https://github.com/pin1group/3000web/wiki/Moode)
 
 
-**方案二**：
+**方案三**（手机使用方案）：
 
--  在安卓设备上通过BubbleUPnP挂载云音乐库（不支持谷歌共享盘的挂载），点播并推送给局域网中支持UPnP服务的音频设备。
-
--  在iOS设备上可通过nPlayer挂载云音乐库并点播。
+-  在安卓或iOS设备上通过nPlayer挂载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
 -  在电视盒上可通过KODI播放器的Gdrive插件挂载云音乐库并点播。
 
