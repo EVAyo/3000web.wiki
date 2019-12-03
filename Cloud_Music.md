@@ -10,7 +10,7 @@
 # 云音乐库地址
 [返回目录](#目录)
 
--  为群友们都能玩上数播系统，且为了防止恶意盗链与无限盘可能翻车造成的无法访问风险，本群特别提供了的谷歌云音乐盘的在线试听租用服务，服务详情可登陆TG群频道咨询获取：[点击此处](https://t.me/NewPiN1Channel)
+-  为群友们都能玩上数播系统，且为了防止**恶意盗链**与无限盘可能**翻车**造成的无法访问风险，本群特别提供了的谷歌云音乐盘的**在线试听租用服务**，服务详情可登陆TG群频道咨询获取：[点击此处](https://t.me/NewPiN1Channel)
 
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group).JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group).JPG)
