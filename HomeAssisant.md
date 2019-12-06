@@ -11,14 +11,14 @@
 
 固件介绍：
 ArmBian 5.99版本，系统负载正常，集成Home Assistant。  
-固件下载：https://t.me/itcommander/48.   
+固件下载：https://t.me/itcommander/55.   
 SSH 用户名：root 密码：1234
 
   
 # 树莓派-HomeAssisant
 固件介绍：. 
 Raspbian-buster，集成Home Assistant.  
-固件下载：https://t.me/itcommander/47.     
+固件下载：https://t.me/itcommander/56.     
 SSH 用户名：pi 密码：raspberry
 
 
