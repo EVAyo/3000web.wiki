@@ -72,13 +72,14 @@ A.准备工具
      - 鼠标
      - PC
      - 路由器 
+     - 雙公頭線(如果不刷安卓官改系統，不需要準備。亦不會影響U盤啟動U盤固件) 
 
 
 2. 软件：
      - N1盒子 一键降级工具  (https://www.right.com.cn/forum/thread-340279-1-1.html)
      - 固件 
      - U盘烧录工具 :
-          -  建议: Etcher ( https://www.balena.io/etcher/ )
+          -  建议: Etcher ( https://www.balena.io/etcher/ )  或 rufus
           - win32diskimager
           - USB Image Tool  
 
