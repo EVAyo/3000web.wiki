@@ -14,6 +14,7 @@
 - [1 NanoPi NEO2 OLED显示屏 套件群购优惠](#1-nanopi-neo2-oled%E6%98%BE%E7%A4%BA%E5%B1%8F-%E5%A5%97%E4%BB%B6%E7%BE%A4%E8%B4%AD%E4%BC%98%E6%83%A0)
 - [2 NanoPi NEO2 单板与金属套装盒子  ](#2-nanopi-neo2-%E5%8D%95%E6%9D%BF%E4%B8%8E%E9%87%91%E5%B1%9E%E5%A5%97%E8%A3%85%E7%9B%92%E5%AD%90)
 - [3 NanoPi NEO2 单板 与 散热片](#3-nanopi-neo2-%E5%8D%95%E6%9D%BF-%E4%B8%8E-%E6%95%A3%E7%83%AD%E7%89%87)
+- [4 N1购买](#4-N1购买)
 - [优惠安利区](#优惠安利区)
 
 
@@ -86,20 +87,32 @@ https://item.taobao.com/item.htm?id=595853713741
 　　　　　　　　
 
 ## 3 NanoPi NEO2 单板 与 散热片
-https://item.taobao.com/item.htm?id=572291731778  
+
  <img width = "350" src="https://img.alicdn.com/imgextra/i3/73291228/TB2k6g_tpXXXXa0XpXXXXXXXXXX_!!73291228.jpg" alt="图片" align=center /> 
 
 [店B] 友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)  
 https://item.taobao.com/item.htm?id=571597321716
 
 [店B] 配件: 散热片  
-
+https://item.taobao.com/item.htm?id=572291731778  
 
 
 　　　　　　　　
 　　　　　　　　
-　　　　　　　　
+　　　　　　
+   　　
+## 4 N1购买
+```diff
+  - 轉轉
+  - 拼夕夕
+  - 維C商城
+```
 
+
+　　　　　　　　
+　　　　　　　　
+　　　　
+  
 ***
 
 # 优惠安利区
