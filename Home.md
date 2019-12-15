@@ -11,14 +11,17 @@
 ```
 
 購買資訊
+- [1 NanoPi NEO2 OLED显示屏 套件群购优惠](#1-nanopi-neo2-oled%E6%98%BE%E7%A4%BA%E5%B1%8F-%E5%A5%97%E4%BB%B6%E7%BE%A4%E8%B4%AD%E4%BC%98%E6%83%A0)
+- [2 NanoPi NEO2 单板与金属套装盒子  ](#2-nanopi-neo2-%E5%8D%95%E6%9D%BF%E4%B8%8E%E9%87%91%E5%B1%9E%E5%A5%97%E8%A3%85%E7%9B%92%E5%AD%90)
+- [3 NanoPi NEO2 单板 与 散热片](#3-nanopi-neo2-%E5%8D%95%E6%9D%BF-%E4%B8%8E-%E6%95%A3%E7%83%AD%E7%89%87)
+- [优惠安利区](#优惠安利区)
 
-- 2 NanoPi NEO2 单板与金属套装盒子  
-- 3 NanoPi NEO2 单板 + 散热片
 
-
+　　　　　　　　
+　　　　　　　　
+　　　　　　　　
 
 # 群购信息区
-
 ## 1 NanoPi NEO2 OLED显示屏 套件群购优惠
 
 ```diff
@@ -62,6 +65,10 @@
  <img width = "350" src="https://github.com/pin1group/3000web/blob/master/images/neo2D.png" alt="图片" align=center />  
 
 
+　　　　　　　　
+　　　　　　　　
+　　　　　　　　
+
 ## 2 NanoPi NEO2 单板与金属套装盒子   
 自行注意型号规格
 
@@ -73,6 +80,10 @@ https://item.taobao.com/item.htm?id=546671692554
 [店A] 配件: NanoPi NEO2 单层小金属外盒     
 https://item.taobao.com/item.htm?id=595853713741  
 
+
+　　　　　　　　
+　　　　　　　　
+　　　　　　　　
 
 ## 3 NanoPi NEO2 单板 与 散热片
 https://item.taobao.com/item.htm?id=572291731778  
@@ -88,6 +99,8 @@ https://item.taobao.com/item.htm?id=571597321716
 　　　　　　　　
 　　　　　　　　
 　　　　　　　　
+
+***
 
 # 优惠安利区
 
