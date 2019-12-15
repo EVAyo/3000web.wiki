@@ -61,13 +61,17 @@
 https://item.taobao.com/item.htm?id=546671692554
 
 [店A] 配件: NanoPi NEO2 单层小金属外盒     
-https://item.taobao.com/item.htm?id=595853713741
+https://item.taobao.com/item.htm?id=595853713741  
+ <img width = "350" src="https://img.alicdn.com/imgextra/i1/56072745/O1CN01hKZEYL1W9FjaNtMnq_!!56072745.jpg" alt="图片" align=center />  
+
+
 
 [店B] 友善超小 NanoPi NEO2裸板 (注意: 支架套餐不包括 散热片)  
 https://item.taobao.com/item.htm?id=571597321716
 
 [店B] 配件: 散热片  
-https://item.taobao.com/item.htm?id=572291731778
+https://item.taobao.com/item.htm?id=572291731778  
+ <img width = "350" src="https://img.alicdn.com/imgextra/i3/73291228/TB2k6g_tpXXXXa0XpXXXXXXXXXX_!!73291228.jpg" alt="图片" align=center /> 
 
 
 　　　　　　　　
