@@ -62,3 +62,5 @@ HA和风天气安装：https://youtu.be/v-dI5s0q6Gk
 斐讯DC1 接入教程：https://youtu.be/vqvzF_mwM7E
 
 小米插座基础版接入：https://youtu.be/MdtIqwOF6gk
+
+天猫精灵接入HA教程：https://youtu.be/8Dcrb_ODwA8
