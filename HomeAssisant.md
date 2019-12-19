@@ -21,6 +21,8 @@ Raspbian-buster，集成Home Assistant.
 固件下载：https://t.me/itcommander/56.     
 SSH 用户名：pi 密码：raspberry
 
+#最新固件 
+https://t.me/itcommander
 
 # 手工安装
   操作系统装好后检查python版本，一定要python3.7以上版本。    
