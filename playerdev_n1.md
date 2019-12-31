@@ -1,5 +1,11 @@
 # N1 玩法
 
+## 前往[N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)  
+
+---  
+    
+## 前往[N1 玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
+
 梁非凡的吔屎教学
 
 整理者: 梁非凡  
