@@ -10,6 +10,9 @@
 
 - [N1救砖法](#N1救砖法)  
   -   [N1-TTL救砖法](#N1-TTL救砖法)  
+ 
+
+- 前往[N1 玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
 
 ```diff
 注意:
@@ -354,3 +357,9 @@ N1无法正常运作固件U盤情况
 
  
 8. 如果不正常，盒子断电，重新打开USB_Burning_Tool，检查驱动是否正确，或者换个刷机包，然后再输入命令。  
+
+
+# 梁非凡的吔屎教学
+
+# N1 docker + op  
+https://t.me/PIN1Group/702566
