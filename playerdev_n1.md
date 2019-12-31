@@ -7,3 +7,10 @@
  <img width = "700" src="https://github.com/pin1group/3000web/blob/master/player_images/n1play.png" alt="图片" align=center />  
 
 GoogleDrive，链接地址请前往[TG群](https://t.me/PIN1Group)获取
+
+
+N1 docker + op
+https://t.me/PIN1Group/702566
+
+
+
