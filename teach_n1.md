@@ -13,6 +13,8 @@
  
 
 - 前往[N1 玩法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
+  -   [梁非凡的吔屎教学](https://github.com/real-pin1group/3000web/wiki/teach_n1#%E6%A2%81%E9%9D%9E%E5%87%A1%E7%9A%84%E5%90%94%E5%B1%8E%E6%95%99%E5%AD%A6)
+  -   [N1 docker + op](https://github.com/real-pin1group/3000web/wiki/teach_n1#n1-docker--op) 
 
 ```diff
 注意:
