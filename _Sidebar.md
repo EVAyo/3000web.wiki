@@ -19,6 +19,8 @@
 - [数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
 - [数播-Volumio（待定）](https://github.com/pin1group/3000web/wiki/Volumio)
 - [数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
+- [数播-nPlayer（待定）](https://github.com/pin1group/3000web/wiki/nPlayer)
+- [数播-海贝音乐（待定）](https://github.com/pin1group/3000web/wiki/Hiby)
 - [HiRes-Tidal-DL](https://github.com/pin1group/3000web/wiki/Tidal-dl)
 - [派群云音乐库](https://github.com/pin1group/3000web/wiki/Cloud_Music)
 - [智能家居HA](https://github.com/real-pin1group/3000web/wiki/HomeAssisant)
