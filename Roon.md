@@ -28,7 +28,7 @@ _注意事项：当前官方升级中，1.6和谐版需调整处理_
 - 因Roon官方升级，须完整按照上述的**软件和谐说明操作**，方可正常使用Roon和谐版。
 
 
-**_如下效果表示和谐无误_**
+_和谐无误表现为如下_：
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Roon_16ok.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Roon_16ok.JPG)
 
