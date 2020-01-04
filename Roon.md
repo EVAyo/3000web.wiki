@@ -27,8 +27,11 @@ _注意事项：当前官方升级中，1.6和谐版需调整处理_
 - 和谐说明档访问密码：**TG群完整英文群名**，注意字母大小写
 - 因Roon官方升级，须完整按照上述的**软件和谐说明操作**，方可正常使用Roon和谐版。
 
-**如下效果表示和谐无误**
+
+**_如下效果表示和谐无误_**
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Roon_16ok.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Roon_16ok.JPG)
+
 
 
 - 此和谐版软件仅为群友体验之用，一切对其商用或以此获得非法收入的行为都与本群无关。
