@@ -23,7 +23,7 @@ _注意事项：当前官方升级中，1.6和谐版需调整处理_
   ![https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_roon.JPG)
 
 
-- 软件和谐说明：[点击此处](https://github.com/real-pin1group/3000web/blob/master/zip/Roon%E5%92%8C%E8%B0%90%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E.pdf)
+- 软件和谐图文说明（已更新）：[点击此处](https://github.com/real-pin1group/3000web/blob/master/zip/Roon%E5%92%8C%E8%B0%90%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E.pdf)
 - 和谐说明档访问密码：**TG群完整英文群名**，注意字母大小写
 - 因Roon官方升级，须完整按照上述的**软件和谐说明操作**，方可正常使用Roon和谐版。
 
