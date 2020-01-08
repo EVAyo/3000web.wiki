@@ -24,6 +24,9 @@ SSH 用户名：pi 密码：raspberry
 # 最新固件(不定時更新)   
 https://t.me/itcommander
 
+# 教程集锦
+http://1t.click/avAU
+
 # 手工安装
   操作系统装好后检查python版本，一定要python3.7以上版本。    
   输入python3 --version    
