@@ -28,10 +28,10 @@
 # N1使用指南
 [目录](#目录)
 
-![https://github.com/pin1group/3000web/blob/master/player_images/N1Guide.jpg](https://github.com/pin1group/3000web/blob/master/player_images/N1Guide.jpg)
+![https://github.com/pin1group/3000web/blob/master/player_images/N1Guide2020.jpg](https://github.com/pin1group/3000web/blob/master/player_images/N1Guide2020.jpg)
 
 - 超清版下载地址：
-[N1使用指南UHD版](https://github.com/pin1group/3000web/blob/master/zip/N1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97UHD%E7%89%88_20190712.rar)
+[N1使用指南UHD版](https://github.com/real-pin1group/3000web/blob/master/zip/N1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97UHD%E7%89%88_20200120.rar)
 - 解压密码：`PIN1Group`
 
 
