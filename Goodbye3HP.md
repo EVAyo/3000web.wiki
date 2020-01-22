@@ -3,6 +3,7 @@
 
 送走2019年猪事不顺，跨入了2020年的米奇妙妙屋。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_00.JPG)
 
 三匹大佬这些天有些兴奋，又有些沮丧: 接学校领导通知，作为国际学校的优秀学生之一，三匹君即将开启他为期一年的环球游学之旅。
 
@@ -21,6 +22,7 @@
 
 “所以，你的三匹主机又要吃灰了吗？”玄帝问道。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_01.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_01.JPG)
 
 “那也没办法的事情啊，一年里要去十几个国家，不可能带着我的三匹机跑来跑去的啊……”三匹大佬表示无可奈何。
 
@@ -109,9 +111,11 @@
 
 “咦，三千问里有梁非凡的吃屎教程，好像里面的op固件很新啊！”三匹大佬又歪楼了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG)
 
 “你是要回国模式吧，别用折腾梁的固件，老老实实用70周年mix吧，等会我把群主最新的hello world帮你适配好，这样到了十六国也不会搞不清楚在哪里了！”老徐也给出了专业建议。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_05.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_05.JPG)
 
 “你是不是喜欢刷高晓松的奇葩说啊，我帮你去拉条回国专线，方便你翻回来！”表情帝出手就是与众不同。
 
@@ -121,6 +125,7 @@
 
 “我朋友刚在徐州开了一家黄屁股国际大学，可以使用office365 A1的套餐服务，附赠5T的OneDrive，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
 “阿里的东西也没啥好送你的，这样吧，给你一台菊花的M30pro库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
 
@@ -130,6 +135,7 @@
 
 “Shit，难怪这么多库存机，原来是大佬们功能性抵制才卖不动啊……那我去问他们华东区负责人要一台菊花最新版蓝牙音箱吧，不大，听说音效可以比肩水果的HomePod。”欧姆大佬最近的脾气也见长了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG)
 
 “我刚在华强北弄到一批史上最小蓝牙手柄，手感巨好，明早给你发两套过去，反正N1有游戏机固件，路上可以随时游戏。”折腾小王子也不甘示弱。
 
