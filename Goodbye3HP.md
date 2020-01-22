@@ -4,7 +4,6 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_00.JPG)
 
-
 送走2019年猪事不顺，跨入了2020年的米奇妙妙屋。
 
 三匹大佬这些天有些兴奋，又有些沮丧: 接学校领导通知，作为国际学校的优秀学生之一，三匹君即将开启他为期一年的环球游学之旅。
