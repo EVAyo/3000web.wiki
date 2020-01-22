@@ -84,19 +84,24 @@
 
 “咱们派群云音乐库也一并带上，20w的无损音乐，可以随时HiFi。”嬷嬷大佬又补充道。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121f.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121f.JPG)
 
 “云音乐盘怎么用啊，麻麻？”三匹大佬开始撒娇。
 
 
 “手机上用nPlayer随时点播，在室内的时候，你可以用JK给你定制的MoOde挂载云音乐盘听。”零总抢答道。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer.jpg)
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/moode1.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/moode1.JPG)
 
 “N1做电视盒的时候，可以rclone挂载后samba出来给手机的海贝音乐点播。”一吉居然也会这么骚的操作。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Hiba.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Hiba.JPG)
 
 “记得Samba用guest模式，否则海贝没法输入账号密码。”一旁的GS大佬补充道。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_12.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_12.JPG)
 
 “上个月多加了点班，加班费就给你买个耳放吧，XMOS这次就别带出去了，入门级丢份啊！”道士也与时俱进了。
 
