@@ -79,9 +79,9 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG)
 
-“儿子乖，麻麻给你定制一个邮箱（3HPViktor@gmail.com），以后方便你给麻麻写信哦！”嬷嬷大佬不舍道。
+“儿子乖，麻麻给你定制一个邮箱，以后方便你给麻麻写信哦！”嬷嬷大佬不舍道。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_29.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_29.jpg)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_29.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_29.JPG)
 
 
 “蜀黍帮你定制一个优化版MoOde固件，出门在外，可不能委屈了自己的耳朵！”JK大佬也行动了起来。
