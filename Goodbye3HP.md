@@ -123,9 +123,11 @@
 
 “你是不是喜欢刷高晓松的奇葩说啊，我帮你去拉条回国专线，方便你翻回来！”表情帝出手就是与众不同。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_03.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_03.jpg)
 
 “我帮你写个clash脚本吧，方便你每个应用都能对应相关的地区ip。”猫大佬偶尔浮上了水面。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG)
 
 “我朋友刚在徐州开了一家黄屁股国际大学，可以使用office365 A1的套餐服务，附赠5T的OneDrive，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
 
@@ -144,6 +146,8 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG)
 
 “我刚在华强北弄到一批史上最小蓝牙手柄，手感巨好，明早给你发两套过去，反正N1有游戏机固件，路上可以随时游戏。”折腾小王子也不甘示弱。
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_08.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_08.JPG)
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_18.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_18.JPG)
 
@@ -164,7 +168,7 @@
 
 ***
 
-# 【尾声】
+# 尾声
 
 
 
@@ -223,5 +227,13 @@
 （*对啊，游学专用的“礼物“，现在还有游学吗*？）
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
+
+***
+
+# 画外音
+
+再见吧，三匹君……你好，十匹桑！
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_02.jpg)
 
 ***
