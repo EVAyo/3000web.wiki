@@ -169,6 +169,8 @@
 
 “你们说了那么多应用，我根本记不过来啊……”三匹大佬已经被大家的七嘴八舌搞晕了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
+
 
 “喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的《三匹君N1把玩说明书》已经华丽出炉了。
 
@@ -199,7 +201,7 @@
 (麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没考虑给我一台，让我如何流浪啊……)
 
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_28.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_28.JPG)
 
 
 
