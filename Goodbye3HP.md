@@ -1,5 +1,6 @@
 # 再见吧!带着N1去流浪的三匹君。。。
 
+***
 
 送走2019年猪事不顺，跨入了2020年的米奇妙妙屋。
 
@@ -161,8 +162,11 @@
 
 ……
 
+***
 
 # 尾声：
+
+***
 
 ## 【结局一】
 
@@ -177,6 +181,7 @@
 
 
 
+***
 
 ## 【结局二】
 
@@ -218,3 +223,5 @@
 （*对啊，游学专用的“礼物“，现在还有游学吗*？）
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
+
+***
