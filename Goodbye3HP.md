@@ -84,6 +84,7 @@
 
 “咱们派群云音乐库也一并带上，20w的无损音乐，可以随时HiFi。”嬷嬷大佬又补充道。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121.JPG)
 
 “云音乐盘怎么用啊，麻麻？”三匹大佬开始撒娇。
 
