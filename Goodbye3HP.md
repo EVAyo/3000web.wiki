@@ -51,24 +51,30 @@
 
 “临别之际，蜀黍送你超清版N1使用攻略一份，另外附赠高速U盘一打，都是能快速刷入固件并成功在N1上启动的U盘哦。”箭大佬送上了第一份礼物。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/N1Guide2020.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/N1Guide2020.jpg)
+
 
 “具体使用教程在哪里？”三匹大佬一脸懵逼。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_09.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_09.JPG)
 
 “为了你本次出游，今晚我熬夜把三千问更新一下，保证你随时刷随便刷随便用！”玄帝拍着胸脯应承着。
 
 
 “固件哪里下载呢？”三匹君继续懵逼着。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_10.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_10.JPG)
 
 “外公帮你把常用软件的VIP都开通了，什么奈飞，什么Tidal/Qobuz/Deezer，什么油管……统统点上路上随便用！”肉处大手一挥叫身边秘书去准备了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG)
 
 “儿子乖，麻麻给你定制一个邮箱（3HPViktor@gmail.com），以后方便你给麻麻写信哦！”嬷嬷大佬不舍道。
 
 
 “蜀黍帮你定制一个优化版MoOde固件，出门在外，可不能委屈了自己的耳朵！”JK大佬也行动了起来。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_04.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_04.jpg)
 
 “我给你准备400T的4K云盘，反正国外电视机都普遍4K了，咱不能亏待了视网膜不是！”天空大佬直接大手笔送出。
 
