@@ -54,12 +54,14 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
+
 “对对，非N1莫属了！”众人附议着。
 
 
 “临别之际，蜀黍送你超清版N1使用攻略一份，另外附赠高速U盘一打，都是能快速刷入固件并成功在N1上启动的U盘哦。”箭大佬送上了第一份礼物。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/N1Guide2020.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/N1Guide2020.jpg)
+
 
 
 “具体使用教程在哪里？”三匹大佬一脸懵逼。
@@ -73,6 +75,7 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_10.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_10.JPG)
 
+
 “外公帮你把常用软件的VIP都开通了，什么奈飞，什么Tidal/Qobuz/Deezer，什么油管……统统点上路上随便用！”肉处大手一挥叫身边秘书去准备了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG)
@@ -84,17 +87,21 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_04.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_04.jpg)
 
+
 “我给你准备400T的4K云盘，反正国外电视机都普遍4K了，咱不能亏待了视网膜不是！”天空大佬直接大手笔送出。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG)
+
 
 “今晚我帮你定制一个CE吧，配上剑桥的皮肤，可以直接挂载天空给你的4K网盘随时点播……咱们踏出国门，播放器也得高大上啊！”群主大大感慨着。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_23.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_23.JPG)
 
+
 “咱们派群云音乐库也一并带上，20w的无损音乐，可以随时HiFi。”嬷嬷大佬又补充道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121f.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121f.JPG)
+
 
 “云音乐盘怎么用啊，麻麻？”三匹大佬开始撒娇。
 
@@ -104,6 +111,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer.jpg)
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/moode1.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/moode1.JPG)
+
 
 “N1做电视盒的时候，可以rclone挂载后samba出来给手机的海贝音乐点播。”一吉居然也会这么骚的操作。
 
@@ -117,9 +125,11 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG)
 
+
 “咦，三千问里有梁非凡的吃屎教程，好像里面的op固件很新啊！”三匹大佬又歪楼了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG)
+
 
 “你是要回国模式吧，别用折腾梁的固件，老老实实用70周年mix吧，等会我把群主最新的hello world帮你适配好，这样到了十六国也不会搞不清楚在哪里了！”老徐也给出了专业建议。
 
@@ -137,6 +147,7 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
+
 “阿里的东西也没啥好送你的，这样吧，给你一台菊花的Mate30pro库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_19.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_19.JPG)
@@ -145,9 +156,11 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21JPG.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21JPG.JPG)
 
+
 “Shit，难怪这么多库存机，原来是大佬们功能性抵制才卖不动啊……那我去问他们华东区负责人要一台菊花最新版蓝牙音箱吧，不大，听说音效可以比肩水果的HomePod。”欧姆大佬最近的脾气也见长了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG)
+
 
 “我刚在华强北弄到一批史上最小蓝牙手柄，手感巨好，明早给你发两套过去，反正N1有游戏机固件，路上可以随时游戏。”折腾小王子也不甘示弱。
 
@@ -161,6 +174,7 @@
 “喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的《三匹君N1把玩说明书》已经华丽出炉了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG)
+
 
 “哇，好多繁体字，密密麻麻的，晕死了……”三匹大佬继续着撒娇的把戏。
 
@@ -182,10 +196,12 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
+
 (麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没考虑给我一台，让我如何流浪啊……)
 
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
+
 
 
 
@@ -209,6 +225,7 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
+
 “既然你不去了，就把菊花音箱还我，我给我女儿英语听力用。“欧姆大佬伸手道。
 
 
@@ -228,9 +245,11 @@
 
   ![https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG)
 
+
 （*对啊，游学专用的“礼物“，现在还有游学吗*？）
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
+
 
 ***
 
@@ -239,5 +258,6 @@
 再见吧，三匹君……你好，十匹桑！
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_02.jpg)
+
 
 ***
