@@ -82,9 +82,11 @@
 
 “我给你准备400T的4K云盘，反正国外电视机都普遍4K了，咱不能亏待了视网膜不是！”天空大佬直接大手笔送出。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG)
 
 “今晚我帮你定制一个CE吧，配上剑桥的皮肤，可以直接挂载天空给你的4K网盘随时点播……咱们踏出国门，播放器也得高大上啊！”群主大大感慨着。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_23.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_23.JPG)
 
 “咱们派群云音乐库也一并带上，20w的无损音乐，可以随时HiFi。”嬷嬷大佬又补充道。
 
@@ -134,7 +136,7 @@
 
 “菊花牌手机就算了，大雕的源码不定时定向断流操作……”群主大大赶紧刹车。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21JPG.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21JPG.JPG)
 
 “Shit，难怪这么多库存机，原来是大佬们功能性抵制才卖不动啊……那我去问他们华东区负责人要一台菊花最新版蓝牙音箱吧，不大，听说音效可以比肩水果的HomePod。”欧姆大佬最近的脾气也见长了。
 
