@@ -171,6 +171,9 @@
 
 (麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没考虑给我一台，让我如何流浪啊……)
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
 
 
 
@@ -213,3 +216,5 @@
   ![https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG)
 
 _（对啊，游学专用的“礼物“，现在还有游学吗！）_
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
