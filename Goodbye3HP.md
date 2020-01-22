@@ -33,6 +33,7 @@
 
 “嗯，第一站澳洲的墨尔本，过年期间差不多都在那里度过了。。。植树节那天直飞夏威夷待上两个月，之后是巴西的里约热内卢，阿根廷的布宜诺斯艾利斯，古巴的哈瓦那，然后是美帝的硅谷，加拿大的渥太华，冰岛的雷克雅维克，差不多9月之后去欧洲七国，感恩节左右到棒子的釜山，最后在小日本的京都跨年后回国……”
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_13.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_13.JPG)
 
 “我外孙现在这么出息了啊，环游地球365？”肉处做惊讶状。
 
