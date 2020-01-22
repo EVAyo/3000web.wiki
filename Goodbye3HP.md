@@ -184,6 +184,7 @@
 
 “我妈今早帮我报名了黄屁股国际大学，对，就是Setter给我弄5T OneDrive的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
 “既然你不去了，就把菊花音箱还我，我给我女儿英语听力用。“欧姆大佬伸手道。
 
@@ -202,5 +203,6 @@
 
 “你们怎么可以这样，不是说好是送我游学路上用的嘛……“三匹大佬泪奔……
 
+  ![https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG)
 
-（对啊，游学专用的“礼物“，现在还有游学吗！）
+_（对啊，游学专用的“礼物“，现在还有游学吗！）_
