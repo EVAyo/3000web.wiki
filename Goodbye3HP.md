@@ -247,7 +247,7 @@
   ![https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG)
 
 
-（*对啊，游学专用的“礼物“，现在还有游学吗*？）
+（**对啊，游学专用的“礼物“，现在还有游学吗**？）
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
 
@@ -256,7 +256,7 @@
 
 # 画外音
 
-再见吧，三匹君……你好，十匹桑！
+**再见吧，三匹君……你好，十匹桑！**
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_02.jpg)
 
