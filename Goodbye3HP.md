@@ -6,6 +6,7 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_00.JPG)
 
+
 三匹大佬这些天有些兴奋，又有些沮丧: 接学校领导通知，作为国际学校的优秀学生之一，三匹君即将开启他为期一年的环球游学之旅。
 
 
@@ -25,6 +26,7 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_01.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_01.JPG)
 
+
 “那也没办法的事情啊，一年里要去十几个国家，不可能带着我的三匹机跑来跑去的啊……”三匹大佬表示无可奈何。
 
 
@@ -37,6 +39,7 @@
 “嗯，第一站澳洲的墨尔本，过年期间差不多都在那里度过了。。。植树节那天直飞夏威夷待上两个月，之后是巴西的里约热内卢，阿根廷的布宜诺斯艾利斯，古巴的哈瓦那，然后是美帝的硅谷，加拿大的渥太华，冰岛的雷克雅维克，差不多9月之后去欧洲七国，感恩节左右到棒子的釜山，最后在小日本的京都跨年后回国……”
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_13.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_13.JPG)
+
 
 “我外孙现在这么出息了啊，环游地球365？”肉处做惊讶状。
 
@@ -112,6 +115,7 @@
 
 “上个月多加了点班，加班费就给你买个耳放吧，XMOS这次就别带出去了，入门级丢份啊！”道士也与时俱进了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG)
 
 “咦，三千问里有梁非凡的吃屎教程，好像里面的op固件很新啊！”三匹大佬又歪楼了。
 
@@ -176,10 +180,10 @@
 
 一周后，三匹君带着诸位大佬满满的“礼物”，踏上了他为期一年的环球游学之旅……作为宇宙第一神器的N1，会在三匹君的游学旅途带给他怎样的丰富多彩呢，大家都在无限憧憬着……
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
 (麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没考虑给我一台，让我如何流浪啊……)
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
 
