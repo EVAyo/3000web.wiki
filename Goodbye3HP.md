@@ -46,8 +46,9 @@
 “你们快帮我想想，这次出远门带什么设备好，除了我的MacBook外，尽量小巧且功能多？”三匹大佬连忙阻止众人的浮想联翩。
 
 
-“肯定是N1啊，居家旅行必备之神器，无其左”箭大佬一矢中的。
+“肯定是N1啊，居家旅行必备之神器，无其左！”箭大佬一矢中的。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
 “对对，非N1莫属了！”众人附议着。
 
@@ -127,11 +128,13 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
-“阿里的东西也没啥好送你的，这样吧，给你一台菊花的M30pro库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
+“阿里的东西也没啥好送你的，这样吧，给你一台菊花的Mate30pro库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_19.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_19.JPG)
 
 “菊花牌手机就算了，大雕的源码不定时定向断流操作……”群主大大赶紧刹车。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG)
 
 “Shit，难怪这么多库存机，原来是大佬们功能性抵制才卖不动啊……那我去问他们华东区负责人要一台菊花最新版蓝牙音箱吧，不大，听说音效可以比肩水果的HomePod。”欧姆大佬最近的脾气也见长了。
 
@@ -139,12 +142,14 @@
 
 “我刚在华强北弄到一批史上最小蓝牙手柄，手感巨好，明早给你发两套过去，反正N1有游戏机固件，路上可以随时游戏。”折腾小王子也不甘示弱。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_18.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_18.JPG)
 
 “你们说了那么多应用，我根本记不过来啊……”三匹大佬已经被大家的七嘴八舌搞晕了。
 
 
 “喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的《三匹君N1把玩说明书》已经华丽出炉了。
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG)
 
 “哇，好多繁体字，密密麻麻的，晕死了……”三匹大佬继续着撒娇的把戏。
 
