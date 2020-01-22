@@ -215,6 +215,6 @@
 
   ![https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG)
 
-_（对啊，游学专用的“礼物“，现在还有游学吗！）_
+（*对啊，游学专用的“礼物“，现在还有游学吗*？）
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
