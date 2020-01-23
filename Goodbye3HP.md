@@ -114,7 +114,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/moode1.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/moode1.JPG)
 
 ```diff
-派群云音乐盘挂载步骤
+【派群云音乐盘挂载步骤】
 1. SSH登陆设备后台（MoOde）
 2. sudo apt-get install screen git && curl https://rclone.org/install.sh | sudo bash
 3. rclone config --> 新建Music --> GoogleDrive --> 选择能够访问云音乐盘的谷歌账户 --> 选择为Team Drive --> 选择 Music (PIN1Group) --> 确认操作后退出q
@@ -125,7 +125,8 @@
 8. sudo ln -s /mnt/GoogleDrive /var/lib/mpd/music/GoogleDrive
 9. MoOde的管理界面Configure-Library-Update (MPD database)
 10. 漫长等待后，云音乐盘的所有音乐就会全部刮削到MoOde的音乐库里了。
-11. 若为其他Linux系统的设备进行挂载云音乐盘，只需在第6部后将/mnt/GoogleDrive设置成Samba分享出来，再由Moode添加这个分享地址即可完成刮削动作。
+11. 若为其他Linux系统的设备进行挂载云音乐盘，只需在第6步后将/mnt/GoogleDrive设置成Samba分享出来，再由Moode添加这个分享地址即可完成刮削动作。
+（前方高能！MoOde完整刮削一遍云音乐盘需要400G左右的流量……）
 
 ```
 
