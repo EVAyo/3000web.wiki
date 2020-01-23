@@ -49,15 +49,15 @@
 “你们快帮我想想，这次出远门带什么设备好，除了我的MacBook外，尽量小巧且功能多？”三匹大佬连忙阻止众人的浮想联翩。
 
 
-“肯定是N1啊，居家旅行必备之神器，无其左！”箭大佬一矢中的。
+“肯定是**N1**啊，居家旅行必备之神器，无其左！”箭大佬一矢中的。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
 
-“对对，非N1莫属了！”众人附议着。
+“对对，非**N1**莫属了！”众人附议着。
 
 
-“临别之际，蜀黍送你超清版N1使用攻略一份，另外附赠高速U盘一打，都是能快速刷入固件并成功在N1上启动的U盘哦。”箭大佬送上了第一份礼物。
+“临别之际，蜀黍送你**超清版N1使用攻略**一份，另外附赠高速U盘一打，都是能快速刷入固件并成功在N1上启动的U盘哦。”箭大佬送上了第一份礼物。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/N1Guide2020.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/N1Guide2020.jpg)
 
@@ -67,7 +67,7 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_09.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_09.JPG)
 
-“为了你本次出游，今晚我熬夜把三千问更新一下，保证你随时刷随便刷随便用！”玄帝拍着胸脯应承着。
+“为了你本次出游，今晚我熬夜把**三千问**更新一下，保证你随时刷随便刷随便用！”玄帝拍着胸脯应承着。
 
 
 “固件哪里下载呢？”三匹君继续懵逼着。
@@ -75,31 +75,31 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_10.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_10.JPG)
 
 
-“外公帮你把常用软件的VIP都开通了，什么奈飞，什么Tidal/Qobuz/Deezer，什么油管……统统点上路上随便用！”肉处大手一挥叫身边秘书去准备了。
+“外公帮你把常用软件的**VIP**都开通了，什么奈飞，什么Tidal/Qobuz/Deezer，什么油管……统统点上路上随便用！”肉处大手一挥叫身边秘书去准备了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_11.JPG)
 
-“儿子乖，麻麻给你定制一个邮箱，以后方便你给麻麻写信哦！”嬷嬷大佬不舍道。
+“儿子乖，麻麻给你定制一个**邮箱**，以后方便你给麻麻写信哦！”嬷嬷大佬不舍道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_29.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_29.JPG)
 
 
-“蜀黍帮你定制一个优化版MoOde固件，出门在外，可不能委屈了自己的耳朵！”JK大佬也行动了起来。
+“蜀黍帮你定制一个**优化版MoOde固件**，出门在外，可不能委屈了自己的耳朵！”JK大佬也行动了起来。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_04.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_04.jpg)
 
 
-“我给你准备400T的4K云盘，反正国外电视机都普遍4K了，咱不能亏待了视网膜不是！”天空大佬直接大手笔送出。
+“我给你准备400T的**4K云盘**，反正国外电视机都普遍4K了，咱不能亏待了视网膜不是！”天空大佬直接大手笔送出。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_21.JPG)
 
 
-“今晚我帮你定制一个CE吧，配上剑桥的皮肤，可以直接挂载天空给你的4K网盘随时点播……咱们踏出国门，播放器也得高大上啊！”群主大大感慨着。
+“今晚我帮你定制一个**CE**吧，配上**剑桥的皮肤**，可以直接挂载天空给你的4K网盘随时点播……咱们踏出国门，播放器也得高大上啊！”群主大大感慨着。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_23.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_23.JPG)
 
 
-“咱们派群云音乐库也一并带上，20w的无损音乐，可以随时HiFi。”嬷嬷大佬又补充道。
+“咱们**派群云音乐库**也一并带上，20w的无损音乐，可以随时HiFi。”嬷嬷大佬又补充道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121f.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200121f.JPG)
 
@@ -107,7 +107,7 @@
 “云音乐盘怎么用啊，麻麻？”三匹大佬开始撒娇。
 
 
-“手机上用nPlayer随时点播，在室内的时候，你可以用JK给你定制的MoOde挂载云音乐盘听。”零总抢答道。
+“手机上用**nPlayer**随时点播，在室内的时候，你可以用JK给你定制的**MoOde**挂载**云音乐盘**听。”零总抢答道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer.jpg)
 
@@ -130,25 +130,25 @@
 
 ```
 
-“N1做电视盒的时候，可以rclone挂载后samba出来给手机的海贝音乐点播。”一吉居然也会这么骚的操作。
+“N1做电视盒的时候，可以rclone挂载后samba出来给手机的**海贝音乐**点播。”一吉居然也会这么骚的操作。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Hiba.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Hiba.JPG)
 
-“记得Samba用guest模式，否则海贝没法输入账号密码。”一旁的GS大佬补充道。
+“**记得Samba用guest模式，否则海贝没法输入账号密码**。”一旁的GS大佬补充道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_12.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_12.JPG)
 
-“上个月多加了点班，加班费就给你买个耳放吧，XMOS这次就别带出去了，入门级丢份啊！”道士也与时俱进了。
+“上个月多加了点班，加班费就给你买个**耳放**吧，XMOS这次就别带出去了，入门级丢份啊！”道士也与时俱进了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG)
 
 
-“咦，三千问里有梁非凡的吃屎教程，好像里面的op固件很新啊！”三匹大佬又歪楼了。
+“咦，三千问里有梁非凡的吃屎教程，好像里面的Op固件很新啊！”三匹大佬又歪楼了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG)
 
 
-“你是要回国模式吧，别用折腾梁的固件，老老实实用70周年mix吧，等会我把群主最新的hello world帮你适配好，这样到了十六国也不会搞不清楚在哪里了！”老徐也给出了专业建议。
+“你是要回国模式吧，别用折腾梁的固件，老老实实用**70周年Mix**吧，等会我把群主最新的**Hello World**帮你适配好，这样到了十六国也不会搞不清楚在哪里了！”老徐也给出了专业建议。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_05.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_05.JPG)
 
@@ -156,16 +156,16 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_03.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_03.jpg)
 
-“我帮你写个clash脚本吧，方便你每个应用都能对应相关的地区ip。”猫大佬偶尔浮上了水面。
+“我帮你写个**Clash脚本**吧，方便你每个应用都能对应相关的地区ip。”猫大佬偶尔浮上了水面。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG)
 
-“我朋友刚在徐州开了一家黄屁股国际大学，可以使用office365 A1的套餐服务，附赠5T的OneDrive，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
+“我朋友刚在徐州开了一家**黄屁股国际大学**，可以使用office365 A1的套餐服务，附赠5T的**OneDrive**，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
 
-“阿里的东西也没啥好送你的，这样吧，给你一台菊花的Mate30pro库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
+“阿里的东西也没啥好送你的，这样吧，给你一台菊花的**Mate30pro**库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_19.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_19.JPG)
 
@@ -179,7 +179,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_16.JPG)
 
 
-“我刚在华强北弄到一批史上最小蓝牙手柄，手感巨好，明早给你发两套过去，反正N1有游戏机固件，路上可以随时游戏。”折腾小王子也不甘示弱。
+“我刚在华强北弄到一批**史上最小蓝牙手柄**，手感巨好，明早给你发两套过去，反正N1有游戏机固件，路上可以随时游戏。”折腾小王子也不甘示弱。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_08.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_08.JPG)
 
@@ -190,7 +190,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
 
 
-“喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的《三匹君N1把玩说明书》已经华丽出炉了。
+“喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的**《三匹君N1把玩说明书》**已经华丽出炉了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG)
 
@@ -198,7 +198,7 @@
 “哇，好多繁体字，密密麻麻的，晕死了……”三匹大佬继续着撒娇的把戏。
 
 
-“行了，我也没啥送你的，谅你也看不上……等会我把玄帝的说明书做成思维导图给你吧，包括每个固件下载地址和具体使用方法的超链接。”夜猫子一脸鄙视的说着。
+“行了，我也没啥送你的，谅你也看不上……等会我把玄帝的说明书做成**思维导图**给你吧，包括每个固件下载地址和具体使用方法的超链接。”夜猫子一脸鄙视的说着。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_32.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_32.JPG)
 
@@ -213,12 +213,12 @@
 
 ## 【结局一】
 
-一周后，三匹君带着诸位大佬满满的“礼物”，踏上了他为期一年的环球游学之旅……作为宇宙第一神器的N1，会在三匹君的游学旅途带给他怎样的丰富多彩呢，大家都在无限憧憬着……
+一周后，三匹君带着诸位大佬满满的“**礼物**”，踏上了他为期一年的环球游学之旅……作为**宇宙第一神器的N1**，会在三匹君的游学旅途带给他怎样的丰富多彩呢，大家都在无限憧憬着……
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_20.JPG)
 
 
-(麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没考虑给我一台，让我如何流浪啊……)
+__(麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没考虑给我一台，让我如何流浪啊……)__
 
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_28.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_28.JPG)
@@ -242,7 +242,7 @@
 ”Rich!"
 
 
-“我妈今早帮我报名了黄屁股国际大学，对，就是Setter给我弄5T OneDrive的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
+“我妈今早帮我报名了**黄屁股国际大学**，对，就是Setter给我弄5T OneDrive的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
@@ -267,7 +267,7 @@
   ![https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config21_hs.JPG)
 
 
-（**对啊，游学专用的“礼物“，现在还有游学吗**？）
+（**对啊，游学专用的“**礼物**“，现在还有游学吗**？）
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_25.JPG)
 
