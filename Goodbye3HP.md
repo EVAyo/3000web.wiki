@@ -190,7 +190,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_24.JPG)
 
 
-“喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的**《三匹君N1把玩说明书》**已经华丽出炉了。
+“喏，刚才大家说的都帮你记录好了。”玄帝果然不负金牌客服的盛名，一个完整的《**三匹君N1把玩说明书**》已经华丽出炉了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_17.JPG)
 
