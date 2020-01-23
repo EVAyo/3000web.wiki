@@ -184,7 +184,7 @@
 
 “行了，我也没啥送你的，谅你也看不上……等会我把玄帝的说明书做成思维导图给你吧，包括每个固件下载地址和具体使用方法的超链接。”夜猫子一脸鄙视的说着。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_31.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_31.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_32.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_32.JPG)
 
 
 ……
