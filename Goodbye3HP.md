@@ -243,7 +243,7 @@ __(麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没
 ”Rich!"
 
 
-“我妈今早帮我报名了**黄屁股国际大学**，说是再也不用担心账号会翻车了。对，就是Setter给我弄无限GD和5T OneDrive的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
+“我妈今早帮我报名了**黄屁股国际大学**，说是再也不用担心账号会翻车了。对，就是Setter给我弄无限GD和5T OD的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG)
 
