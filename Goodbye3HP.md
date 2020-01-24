@@ -126,6 +126,7 @@
 9. MoOde的管理界面Configure-Library-Update (MPD database)
 10. 漫长等待后，云音乐盘的所有音乐就会全部刮削到MoOde的音乐库里了。
 11. 若为其他Linux系统的设备进行挂载云音乐盘，只需在第6步后将/mnt/GoogleDrive设置成Samba分享出来，再由Moode添加这个分享地址即可完成刮削动作。
+
 （前方高能！MoOde完整刮削一遍云音乐盘需要400G左右的流量……）
 
 ```
@@ -160,11 +161,10 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG)
 
-“我朋友刚在徐州开了一家**黄屁股国际大学**，无限**GoogleDrive**，可以使用**office365 A1**的套餐服务，附赠5T的**OneDrive**，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
+“我朋友刚在徐州开了一家**黄屁股国际大学**，拥有无限**GoogleDrive**，可以使用**office365 A1**的套餐服务，附赠5T的**OneDrive**，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG)
 
 “阿里的东西也没啥好送你的，这样吧，给你一台菊花的**Mate30pro**库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
 
@@ -243,9 +243,9 @@ __(麻麻呀，外公啊，各位蜀黍们，我哪有N1盒子啊，你们都没
 ”Rich!"
 
 
-“我妈今早帮我报名了**黄屁股国际大学**，对，就是Setter给我弄5T OneDrive的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
+“我妈今早帮我报名了**黄屁股国际大学**，说是再也不用担心账号会翻车了。对，就是Setter给我弄无限GD和5T OneDrive的那所大学，你们说巧不巧！”三匹大佬一脸得意的说道。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG)
 
 
 “既然你不去了，就把菊花音箱还我，我给我女儿英语听力用。“欧姆大佬伸手道。
