@@ -143,7 +143,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_27.JPG)
 
 
-“咦，三千问里有梁非凡的吃屎教程，好像里面的Op固件很新啊！”三匹大佬又歪楼了。
+“咦，三千问里有**梁非凡的吔屎教学**，好像里面的Op固件很新啊！”三匹大佬又歪楼了。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_14.JPG)
 
@@ -160,10 +160,11 @@
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_26.JPG)
 
-“我朋友刚在徐州开了一家**黄屁股国际大学**，可以使用office365 A1的套餐服务，附赠5T的**OneDrive**，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
+“我朋友刚在徐州开了一家**黄屁股国际大学**，无限**GoogleDrive**，可以使用**office365 A1**的套餐服务，附赠5T的**OneDrive**，我找他去给你开个子账号，你可以一边环球游学一边搭建个人网站，方便我们一起感受你路上的所见所闻。”Setter大佬的建议很有意义。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_15.JPG)
 
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/3HP_33.JPG)
 
 “阿里的东西也没啥好送你的，这样吧，给你一台菊花的**Mate30pro**库存机，是老任赊账抵押给我们马云老大的。”欧姆大佬自从入了阿里系就很少露面了。
 
