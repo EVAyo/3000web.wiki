@@ -32,7 +32,8 @@
 # 三匹传
 - [三匹大佬的HiFi进化之路
 (国庆70周年特别报道)](https://github.com/pin1group/3000web/wiki/HiFi_story)
-
+- [再见吧！带着N1去流浪的三匹君……
+(鼠年吉祥)](https://github.com/real-pin1group/3000web/wiki/Goodbye3HP)
 
 # 其他
 * [绝版DIY盒子晒照](https://www.evernote.com/shard/s652/sh/70ee33ec-3200-462b-b57f-a75850d14998/05e1de0fde0a68db0d787581f13c7552)
