@@ -34,7 +34,17 @@
 
 谷歌网盘在本地的挂载，具体操作可参考“小溪之歌”的相关帖子，[点击此处](https://streamelody.github.io/2018/09/rclone-gdrive-baidupcs/)
 
+```diff
+【派群云音乐盘挂载之七步曲】
+1. SSH登陆设备后台
+2. sudo apt-get install screen git && curl https://rclone.org/install.sh | sudo bash
+3. rclone config --> 新建Music --> GoogleDrive --> 选择能够访问云音乐盘的谷歌账户 --> 选择为Team Drive --> 选择 Music (PIN1Group) --> 确认操作后退出q
+4. mkdir -p -r /mnt/GoogleDrive
+5. rclone mount Music:/ /mnt/GoogleDrive --copy-links --no-gzip-encoding --no-check-certificate --allow-other --allow-non-empty --umask 000
+6. df -h 确认云音乐盘已经成功挂载到NAS
+7. 之后只需将/mnt/GoogleDrive设置成Samba分享出来，再由数播软件/系统添加这个分享地址即可完成刮削/点播动作。
 
+```
 
 # 云音乐库点播
 [返回目录](#目录)
@@ -56,7 +66,7 @@
 
 -  经过Roon Core的扫描加载，你就可以愉快的点播云音乐库里的音乐文件了。
 
-
+-  **根据网络状况，Roon完整刮削一遍云音乐盘可能需要4-14天+，消耗600G+的流量**！
 
 
 **方案二（MoOde）**：
@@ -65,14 +75,15 @@
 
 -  在NAS中将挂载的云音乐盘通过Samba或NFS方式共享给局域网使用。
 
--  在Moode的Library中挂载SMB/NFS方式的云音乐盘，并利用Moode进行刮削加载。
+-  在MoOde的Library中挂载SMB/NFS方式的云音乐盘，并利用Moode进行刮削加载。
 
--  Moode的安装使用说明，请参考三千问中的相关教程：[数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
+-  MoOde的安装使用说明，请参考三千问中的相关教程：[数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
+
+-  **根据网络状况，MoOde完整刮削一遍云音乐盘可能需要2-7天+，消耗400G+的流量**！
 
 
 
-
-**方案三（手机使用方案）**：
+**方案三（手机使用方案——最简方案）**：
 
 -  在安卓或iOS设备上通过nPlayer挂载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
