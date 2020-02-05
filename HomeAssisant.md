@@ -20,7 +20,7 @@ SSH 用户名：root 密码：1234
 固件介绍：. 
 Raspbian-buster，集成Home Assistant.  
 固件下载1：https://t.me/itcommander/60.     
-固件下载2: https://pan.baidu.com/s/1gI_ELgMdQKX2zDZpBL6H-Q 提取码：zqd0
+固件下载2: https://pan.baidu.com/s/1gI_ELgMdQKX2zDZpBL6H-Q 提取码：zqd0  
 SSH 用户名：pi 密码：raspberry
 
 # 最新固件(不定時更新)   
