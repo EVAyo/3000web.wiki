@@ -12,7 +12,7 @@
 固件介绍：
 ArmBian 5.99版本，系统负载正常，集成Home Assistant。  
 固件下载1：https://t.me/itcommander/59.   
-固件下载2：https://pan.baidu.com/s/1zPZXbZA36rTujfHqJXOCKA 提取码：xz5b    
+固件下载2：https://pan.baidu.com/s/1PNX8W7Nmjni0ryWiEqDTdw 提取码:g487    
 SSH 用户名：root 密码：1234
 
   
