@@ -90,11 +90,13 @@
 
 **方案三（最简方案）**：
 
--  在安卓或iOS设备上通过nPlayer挂载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓或iOS设备上通过**nPlayer**挂载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
--  在安卓或iOS设备上通过海贝音乐挂载NAS上的云音乐库（_海贝音乐仅支持Guest账号的Samba挂载_），点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓或iOS设备上通过**海贝音乐**挂载NAS上的云音乐库（_海贝音乐仅支持Guest账号的Samba挂载_），点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
--  在电视盒上可通过KODI播放器的Gdrive插件挂载云音乐库并点播。
+-  在安卓设备上可通过**BubbleUPnP**的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+
+-  在电视盒上可通过**KODI**播放器的Gdrive插件挂载云音乐库并点播。
 
 
 
