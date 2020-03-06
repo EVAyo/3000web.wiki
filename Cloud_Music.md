@@ -96,7 +96,7 @@
 
 -  在安卓设备上可通过**BubbleUPnP**的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
--  在iOS设备上可通过**Boom**的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在iOS设备上可通过**Boom**的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备（对节点要求较高，且刮削时间/方式有很大出入，有待考验）
 
 -  在电视盒上可通过**KODI**播放器的Gdrive插件挂载云音乐库并点播。
 
