@@ -11,10 +11,10 @@
 # nPlayer简介
 [返回目录](#目录)
 
-Windows上有万能播放器 PotPlayer ，安卓/iOS上同样有一款万能格式高清视频播放器——nPlayer。nPlayer 可以直接在手机上播放各种 MKV、MP4、MOV、AVI、WMV、ASF、FLV、OGV、RMVB 等几乎所有视频格式，还可以支持 DTS / DTS-HD / DTS DTS Headphone:X、Dolby AC3 / E-AC3 音频编码以及 Dolby 移动环绕立体声，支持挂载云盘点播，支持推送服务！
+Windows上有万能播放器 PotPlayer ，安卓/iOS上同样有一款万能格式高清视频播放器——##nPlayer##。##nPlayer##可以直接在手机上播放各种 MKV、MP4、MOV、AVI、WMV、ASF、FLV、OGV、RMVB 等几乎所有视频格式，还可以支持 DTS / DTS-HD / DTS DTS Headphone:X、Dolby AC3 / E-AC3 音频编码以及 Dolby 移动环绕立体声，支持挂载云盘点播，支持推送服务！
 
 
-#nPlayer 特色功能#：
+##nPlayer 特色功能##：
 - 正式支持 DTS 音频编码 (DTS HD 以及 DTS Headphone:X)
 - 正式支持 Dolby 杜比音频编码 (AC3, E-AC3)
 - 支持 Dolby 杜比移动环绕立体声
