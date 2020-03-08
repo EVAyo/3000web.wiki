@@ -16,7 +16,7 @@ Windows上有万能播放器 PotPlayer ，安卓/iOS上同样有一款万能格�
 
 
 1. **nPlayer 特色功能**：
--  正式支持 DTS 音频编码 (DTS HD 以及 DTS Headphone:X)
+* 正式支持 DTS 音频编码 (DTS HD 以及 DTS Headphone:X)
 * 正式支持 Dolby 杜比音频编码 (AC3, E-AC3)
 * 支持 Dolby 杜比移动环绕立体声
 * **支持 Chromecast / 智能电视投影串流**
