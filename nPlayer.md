@@ -73,7 +73,7 @@ Windows上有万能播放器 PotPlayer ，安卓/iOS上同样有一款万能格�
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer02.JPG)
 
 
-3. 登陆你申请派群音乐盘时提供的**谷歌账号**。
+3. 登陆你申请[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music)时提供的**谷歌账号**。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer03.JPG)
 
@@ -83,7 +83,7 @@ Windows上有万能播放器 PotPlayer ，安卓/iOS上同样有一款万能格�
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer04.JPG)
 
 
-5. 在Shared Drivers的列表中选择派群云音乐盘 “**Music (PIN1Group)**”，若操作正常且网络连接正常的话，派群云音乐盘的列表将出现。
+5. 在Shared Drivers的列表中选择[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music) “**Music (PIN1Group)**”，若操作正常且网络连接正常的话，[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music)的列表将出现。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer06.JPG)
 
