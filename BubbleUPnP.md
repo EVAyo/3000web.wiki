@@ -22,7 +22,7 @@ BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机�
 [返回目录](#目录)
 
 -  登陆**派群**（[点击此处](https://t.me/PIN1Group)），群文件中会经常更新安卓版本。
--  iOS版本可自行度娘后轻松解决安装/更新问题。
+-  iOS版本暂无。
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer09.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer09.JPG)
 
