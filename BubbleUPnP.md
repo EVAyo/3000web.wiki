@@ -58,10 +58,21 @@ BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机�
 # 软件设置
 [返回目录](#目录)
 
+-  打开软件下端的 “**More**”菜单，点击齿轮形状的图标，进入 “**Settings**”页面
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble12.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble12.JPG)
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG)
 
--  若优化缓冲后播放依旧卡顿，你还是尽早升级你的网络线路吧——**世界加钱可及！**
+-  选择 “**Now Playing**”，参考下图进行播放时候的页面布局。
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble10.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble10.JPG)
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble11.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble11.JPG)
+
+
+-  选择 “**Local Renderer**”，参考下图选择，非设备硬解支持的情况下，用FFmpeg进行解码（不要选其他的，除非你的设备连FLAC都不支持硬解）。
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble13.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble13.JPG)
+
+-  选择 “**Local and Cloud**”，可通过勾选 “**Enable**”打开或关闭默认的音乐源（如Qobuz, Tidal, Google Music, Google Photos, Dropbox, Box, OneDrive等），这样 “**Library**”中将不会再出现这些已经关闭的音乐源。
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble14.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble14.JPG)
 
 ***
 
