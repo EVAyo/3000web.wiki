@@ -4,7 +4,8 @@
 - [BubbleUPnP简介](#BubbleUPnP简介)
 - [软件获取方法](#软件获取方法)
 - [加载云盘方法](#加载云盘方法)
-- [注意事项](#注意事项)
+- [软件设置](#软件设置)
+- [使用技巧](#使用技巧)
 
 
 ***
@@ -54,13 +55,18 @@ BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机�
 
 ***
 
-# 注意事项
+# 软件设置
 [返回目录](#目录)
 
--  若你的网络状况不是太好，或者你正在使用移动网络，你可在“**设置**”-"**网络**"中，将**缓冲**调高，这样播放时就不会卡顿。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer08.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG)
 
 -  若优化缓冲后播放依旧卡顿，你还是尽早升级你的网络线路吧——**世界加钱可及！**
+
+***
+
+# 使用技巧
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG)
 
 ***
