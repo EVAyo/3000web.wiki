@@ -53,26 +53,34 @@ BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机�
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble04.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble04.JPG)
 
 
+5. 现在你就可以尽情的点播派群云音乐盘里的各种专辑和单曲了。
+
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble15.JPG)
+
 ***
 
 # 软件设置
 [返回目录](#目录)
 
 -  打开软件下端的 “**More**”菜单，点击齿轮形状的图标，进入 “**Settings**”页面
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble12.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble12.JPG)
 
 
 -  选择 “**Now Playing**”，参考下图进行播放时候的页面布局。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble10.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble10.JPG)
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble11.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble11.JPG)
 
 
 -  选择 “**Local Renderer**”，参考下图选择，非设备硬解支持的情况下，用FFmpeg进行解码（不要选其他的，除非你的设备连FLAC都不支持硬解）。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble13.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble13.JPG)
 
 
 -  选择 “**Local and Cloud**”，可通过勾选 “**Enable**”打开或关闭默认的音乐源（如Qobuz, Tidal, Google Music, Google Photos, Dropbox, Box, OneDrive等），这样 “**Library**”中将不会再出现这些已经关闭的音乐源。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble14.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble14.JPG)
 
 
@@ -81,20 +89,24 @@ BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机�
 # 使用技巧
 
 -  选择 “**Library**”中的派群云音乐盘，在需要点播的专辑或单曲的右边按钮（三个点）处，选择顺序播放（Play)/随机播放(Shuffle Play)/下一首播放（Play Next）/加入播放队列（Enqueue）/清空播放列表并播放（Enqueue and Play）。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble05.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble05.JPG)
 
 
 -  在 “**Now Playing**”的播放界面中，点击**三个点形状的图标**，选择 “**Equalizer**”，可打开手机支持的音效（**强烈推荐**）。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble06.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble06.JPG)
 
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble07.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble07.JPG)
 
 
 -  在 “**Now Playing**”的播放界面中，点击**Wifi+窗户形状的图标**，选择你需要控制播放的 “**Renderer**”。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble08.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble08.JPG)
 
 
 -  若你要控制某个播放终端，你需要先选中这个Renderer，再进行操作；比如，你要在贝壳云的MoOde上点播派群云音乐盘里的音乐，先选中这个 “**Rock64 UPNP**”的Renderer，然后在 “**Library**”中选择需要点播的专辑或单曲。
+
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble09JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble09.JPG)
 
 
