@@ -11,9 +11,9 @@
 # BubbleUPnP简介
 [返回目录](#目录)
 
+BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机在安装该APP后，与智能电视或盒子一同链接到家里的路由器，这样当我们的手机与智能电视都在同一个网段时，我们就可以将手机的媒体文件如视频、音乐和图片分享到电视上了。另外，手机与智能电视或盒子之间是利用DLNA或UPnP通信协议来搜索对方，所以如果您还是PC或NAS的使用者，也可以利用这个APP来操作，将PC和NAS上的媒体文件分享到电视上。
 
-
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG)
+  ![https://github.com/pin1group/3000web/raw/master/player_images/config29_hs.JPG](https://github.com/pin1group/3000web/raw/master/player_images/config29_hs.JPG)
 
 
 ***
