@@ -32,35 +32,24 @@ BubbleUPnP是一款控制UPnP与DLNA设备的APP，通过它当我们的手机�
 # 加载云盘方法
 [返回目录](#目录)
 
-1. 打开软件的 “**网络**”菜单，点击右上角的 加号“**+**” （iOS版本在左上角）。
+1. 打开软件下端的 “**More**”菜单，点击“**Google Drive**”。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer01.JPG)
-
-
-2. 在弹出的挂载方式列表中，找到 “**Google Drive**”。
-
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer02.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble01.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble01.JPG)
 
 
-3. 登陆你申请[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music)时提供的**谷歌账号**。
+2. 登陆你申请[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music)时提供的**谷歌账号**。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer03.JPG)
-
-
-4. 挂载谷歌云盘成功后，点击进入，选择 “**Shared Drivers**”。
-
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer04.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble02.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble02.JPG)
 
 
-5. 在Shared Drivers的列表中选择[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music) “**Music (PIN1Group)**”，若操作正常且网络连接正常的话，[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music)的列表将出现。
+3. 挂载谷歌云盘成功后，点击进入，选择 “**Shared Drivers**”。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer06.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble03.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble03.JPG)
 
 
-6. 至此，按分类选取你心仪的歌曲，尽情的点播吧！（点播状态时，点击左下角的图标，将自动搜出局域网中所有的UPnP和DLNA设备，你可以将歌曲推送过去播放）
+4. 在Shared Drivers的列表中选择[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music) “**Music (PIN1Group)**”，若操作正常且网络连接正常的话，[派群云音乐库](https://github.com/real-pin1group/3000web/wiki/Cloud_Music)的列表将出现。
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer00.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/nplayer07.JPG)
-
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble04.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Config_Bubble04.JPG)
 
 
 ***
