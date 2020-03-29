@@ -1,4 +1,4 @@
-# 派群云音乐库
+# 數播(nPlayer使用指南)
 
 ## 目录
 - [nPlayer简介](#nPlayer简介)
