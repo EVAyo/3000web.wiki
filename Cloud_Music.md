@@ -13,7 +13,7 @@
 -  为群友们都能玩上数播系统，且为了防止**恶意盗链**与无限盘可能**翻车**造成的无法访问风险，本群特别提供了的谷歌云音乐盘的**在线试听租用服务**，服务详情可登陆TG群咨询获取：[点击此处](https://t.me/PIN1Group)
 
 
-  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200301.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200301.JPG)
+  ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200401.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200401.JPG)
 
 
 
@@ -88,7 +88,7 @@
 
 
 
-**方案三（最简方案）**：
+**方案三（手机方案）**：
 
 -  在安卓或iOS设备上通过[nPlayer](https://github.com/real-pin1group/3000web/wiki/nPlayer)挂载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
