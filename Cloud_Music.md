@@ -94,12 +94,11 @@
 
 -  在安卓或iOS设备上通过**海贝音乐**挂载NAS上的云音乐库（_海贝音乐仅支持Guest账号的Samba挂载_），点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
--  在安卓设备上可通过**BubbleUPnP**的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓设备上可通过[BubbleUPnP](https://github.com/real-pin1group/3000web/wiki/BubbleUPnP)的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
 -  在iOS设备上可通过**Boom**的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备（对节点要求较高，且刮削时间/方式有很大出入，有待考验）
 
 -  在电视盒上可通过**KODI**播放器的Gdrive插件挂载云音乐库并点播。
-
 
 
 ***
