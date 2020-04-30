@@ -16,7 +16,7 @@
   ![https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200401.JPG](https://github.com/real-pin1group/3000web/blob/master/player_images/Music(PIN1Group)_20200401.JPG)
 
 
-
+[云音乐盘检索](https://github.com/real-pin1group/3000web/blob/master/zip/Music_List.html)
 
 # 云音乐库转存（不推荐）
 [返回目录](#目录)
