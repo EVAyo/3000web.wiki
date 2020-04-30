@@ -87,7 +87,8 @@
 
 **方案三（BubbleUPnP方案）**：
 
--  在安卓设备上可通过BubbleUPnP的Google drive模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓设备上可通过**BubbleUPnP**的**Google drive**模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  推荐直接推送到**MoOde**的**UPnP服务器**上（无须耗时刮削音乐库）。
 -  BubbleUPnP的安装使用说明，请参考三千问中的相关教程：[数播-BubbleUPnP](https://github.com/real-pin1group/3000web/wiki/BubbleUPnP)
 
 ......
