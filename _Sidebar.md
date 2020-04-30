@@ -20,11 +20,11 @@
 #### 玩法
 - [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
 - [数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
-- [数播-Volumio（待定）](https://github.com/pin1group/3000web/wiki/Volumio)
+- [数播-Volumio（待定）]
 - [数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
 - [数播-nPlayer](https://github.com/pin1group/3000web/wiki/nPlayer)
 - [数播-BubbleUPnP](https://github.com/real-pin1group/3000web/wiki/BubbleUPnP)
-- [数播-海贝音乐（待定）](https://github.com/pin1group/3000web/wiki/Hiby)
+- [数播-海贝音乐（待定）]
 - [智能家居HA](https://github.com/real-pin1group/3000web/wiki/HomeAssisant)
 - [派群云音乐库](https://github.com/pin1group/3000web/wiki/Cloud_Music)
 
