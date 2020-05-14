@@ -27,7 +27,7 @@
 # 云音乐盘挂载
 [返回目录](#目录)
 
-谷歌网盘在本地的挂载，具体操作可参考“小溪之歌”的相关帖子，[点击此处](https://streamelody.github.io/2018/09/rclone-gdrive-baidupcs/)
+云音乐盘在本地的挂载，具体操作可参考“小溪之歌”的相关帖子，[点击此处](https://streamelody.github.io/2018/09/rclone-gdrive-baidupcs/)
 
 ```diff
 【派群云音乐盘挂载之七步曲】
@@ -83,7 +83,7 @@
 
 **方案三（BubbleUPnP）**：
 
--  在安卓设备上可通过**BubbleUPnP**的**Google drive**模块加载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓设备上可通过**BubbleUPnP**的**Google drive**模块加载云音乐盘，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 -  推荐直接推送到**MoOde**的**UPnP服务器**上（无须耗时刮削音乐库）。
 -  BubbleUPnP的安装使用说明，请参考三千问中的相关教程：[数播-BubbleUPnP](https://github.com/real-pin1group/3000web/wiki/BubbleUPnP)
 
@@ -91,11 +91,11 @@
 
 **方案四（手机方案）**：
 
--  在安卓或iOS设备上通过[nPlayer](https://github.com/real-pin1group/3000web/wiki/nPlayer)挂载云音乐库，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓或iOS设备上通过[nPlayer](https://github.com/real-pin1group/3000web/wiki/nPlayer)挂载云音乐盘，点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
--  在安卓或iOS设备上通过**海贝音乐**挂载NAS上的云音乐库（_海贝音乐仅支持Guest账号的Samba挂载_），点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
+-  在安卓或iOS设备上通过**海贝音乐**挂载NAS上的云音乐盘（_海贝音乐仅支持Guest账号的Samba挂载_），点播并推送给局域网中支持UPnP/Airplay服务的音频设备。
 
--  在电视盒上可通过**KODI**播放器的Gdrive插件挂载云音乐库并点播。
+-  在电视盒上可通过**KODI**播放器的Gdrive插件挂载云音乐盘并点播。
 
 
 ***
