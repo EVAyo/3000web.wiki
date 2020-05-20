@@ -30,14 +30,15 @@
 云音乐盘在本地的挂载，具体操作可参考“小溪之歌”的相关帖子，[点击此处](https://streamelody.github.io/2018/09/rclone-gdrive-baidupcs/)
 
 ```diff
-【派群云音乐盘挂载之七步曲】
+【派群云音乐盘挂载之八步曲】
 1. SSH登陆设备后台
 2. sudo apt-get install screen git && curl https://rclone.org/install.sh | sudo bash
 3. rclone config --> 新建Music --> GoogleDrive --> 选择能够访问云音乐盘的谷歌账户 --> 选择为Team Drive --> 选择 Music (PIN1Group) --> 确认操作后退出q
 4. mkdir -p -r /mnt/GoogleDrive
 5. rclone mount Music:/ /mnt/GoogleDrive --copy-links --no-gzip-encoding --no-check-certificate --allow-other --allow-non-empty --umask 000
 6. df -h 确认云音乐盘已经成功挂载到NAS
-7. 之后只需将/mnt/GoogleDrive设置成Samba分享出来，再由数播软件/系统添加这个分享地址即可完成刮削/点播动作。
+7. 如果没有挂载成功，可能是缺少依赖，请执行 apt install fuse 或者 opkg install fuse，再尝试一下
+8. 之后只需将/mnt/GoogleDrive设置成Samba分享出来，再由数播软件/系统添加这个分享地址即可完成刮削/点播动作。
 
 ```
 
