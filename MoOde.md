@@ -51,7 +51,7 @@
 ![https://github.com/pin1group/3000web/blob/master/player_images/config03_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config03_moode.JPG)
 
 
-- 点击正中间顶部的“Audio Config”，进入MPD的设置
+- 点击正中间顶部的“**Audio Config**”，进入MPD的设置
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG)
 
