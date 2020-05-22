@@ -31,7 +31,6 @@
 
 - 注意事项：某些浏览器由于保护策略无法使用方法一登陆。
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG)
 
 ***
 # 参数设置
