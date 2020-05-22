@@ -23,8 +23,13 @@
 # 数播登陆方式
 [返回目录](#目录)
 
-- 浏览器输入：http://aml.local/
-- 前往路由器中查找数播的IP地址并登陆
+- 方法一：
+浏览器输入：http://moode.local/
+
+- 方法二：
+前往路由器中查找数播的IP地址并输入浏览器，如192.168.1.123
+
+- 注意事项：某些浏览器由于保护策略无法使用方法一登陆。
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config00_moode.JPG)
 
