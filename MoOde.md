@@ -36,12 +36,12 @@
 # 参数设置
 [返回目录](#目录)
 
-- 选择右上角的菜单，点击“Config”
+- 选择右上角的菜单，点击“**Config**”
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG)
 
 
-- 首先点击“System”
+- 首先点击“**System**”
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config02_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config02_moode.JPG)
 
@@ -56,12 +56,12 @@
 ![https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG)
 
 
-- “Volume control”中若设置成“Disabled”，即为100%播放音量输出；若设置为"Software”，则播放音量可调（**默认音量为0**）
+- “Volume control”中若设置成“**Disabled**”，即为100%播放音量输出；若设置为"**Software**”，则播放音量可调（**默认音量为0**）
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config05_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_moode.JPG)
 
 
-- MoOde支持ios的Airplay推送，也支持BubbleUPNP等提供的UPNP服务，设置如下图
+- MoOde支持ios的**Airplay**推送，也支持BubbleUPNP等提供的**UPNP**服务，设置如下图
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG)
 
@@ -69,13 +69,13 @@
 # 音频文件加载
 [返回目录](#目录)
 
-- 进入“Library”，点击“Create”加载内网中的NAS资源
+- 进入“**Library**”，点击“**Create**”加载内网中的NAS资源
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG)
 
 
 - 先扫描内网的NAS设备后选择存有音频文件的NAS分区（建议EDIT将加载NAS的具体地址编辑上去，而非NAS的HOST名称）
-- 输入加载分区的访问账号与密码（若无，此处无须设置）
+- 输入加载分区的访问账号与密码，若默认为**匿名访客**模式，请在**User ID**的项目内填入**guest**，密码留空
 - 设置加载分区的名称后，点击左上角的SAVE按钮，并返回上一页
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config08_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config08_moode.JPG)
@@ -101,8 +101,8 @@
 # 播放界面定制
 [返回目录](#目录)
 
-- 若MPD的Volume Control设置成Disabled，播放界面中的播放音量即不可调整；
-- 若MPD的Volume Control设置成Software，播放界面中的播放音量默认为0，请按实际需求进行调整
+- 若MPD的Volume Control设置成**Disabled**，播放界面中的播放音量即不可调整，音量由终端（音箱、功放等）负责控制；
+- 若MPD的Volume Control设置成**Software**，播放界面中的播放音量**默认为0**，请按实际需求进行调整
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config11_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config11_moode.JPG)
 
