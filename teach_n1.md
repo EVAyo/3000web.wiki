@@ -19,6 +19,8 @@
   -   [梁非凡N1 docker + op教学](https://github.com/real-pin1group/3000web/wiki/teach_n1#%E6%A2%81%E9%9D%9E%E5%87%A1n1-docker--op%E6%95%99%E5%AD%A6) 
 
 - [旁路使用](https://github.com/real-pin1group/3000web/wiki/teach_panglu)
+- [主路使用] (自行查找教程)
+
 
 ```diff
 注意:
