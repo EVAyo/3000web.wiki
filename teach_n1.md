@@ -10,11 +10,15 @@
 
 - [N1救砖法](#N1救砖法)  
   -   [N1-TTL救砖法](#N1-TTL救砖法)  
+
+
  
 
 - [N1折腾大法](https://github.com/pin1group/3000web/wiki/playerdev_n1)
   -   [梁非凡的吔屎教学](https://github.com/real-pin1group/3000web/wiki/playerdev_n1#%E6%A2%81%E9%9D%9E%E5%87%A1%E7%9A%84%E5%90%94%E5%B1%8E%E6%95%99%E5%AD%A6)
   -   [梁非凡N1 docker + op教学](https://github.com/real-pin1group/3000web/wiki/teach_n1#%E6%A2%81%E9%9D%9E%E5%87%A1n1-docker--op%E6%95%99%E5%AD%A6) 
+
+- [旁路使用](https://github.com/real-pin1group/3000web/wiki/teach_panglu)
 
 ```diff
 注意:
