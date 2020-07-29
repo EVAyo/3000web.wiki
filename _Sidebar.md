@@ -6,7 +6,7 @@
 # 玩转教程
 * [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)
 * [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi)
-- [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
+* [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
 
 # 其他玩法
 #### 设备
