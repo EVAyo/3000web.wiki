@@ -367,8 +367,14 @@ N1无法正常运作固件U盤情况
 8. 如果不正常，盒子断电，重新打开USB_Burning_Tool，检查驱动是否正确，或者换个刷机包，然后再输入命令。  
 
 
-# 梁非凡的吔屎教学
-https://github.com/real-pin1group/3000web/wiki/playerdev_n1#%E6%A2%81%E9%9D%9E%E5%87%A1%E7%9A%84%E5%90%94%E5%B1%8E%E6%95%99%E5%AD%A6
+### 梁非凡的吔屎教学
 
-# 梁非凡N1 docker + op教学  
+整理者: 梁非凡  
+
+ <img width = "700" src="https://github.com/pin1group/3000web/blob/master/player_images/n1play.png" alt="图片" align=center />  
+
+GoogleDrive，链接地址请前往[TG群](https://t.me/PIN1Group)获取
+
+ 
+### 梁非凡N1 docker + op教学  
 https://t.me/PIN1Group/702566
