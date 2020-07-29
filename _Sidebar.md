@@ -3,16 +3,14 @@
 * [优惠安利区](https://github.com/pin1group/3000web/wiki#%E4%BC%98%E6%83%A0%E5%AE%89%E5%88%A9%E5%8C%BA)
 
 
-# 玩转教程
-* [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)
-* [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi)
-* [网关旁路](https://github.com/pin1group/3000web/wiki/teach_panglu)
+#### 玩转教程
+- [网关旁路方案](https://github.com/pin1group/3000web/wiki/teach_panglu)  
+- [固件下載](https://github.com/pin1group/3000web/wiki/Firmware)  
 
-# 其他玩法
-#### 设备
-- [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)
-- [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)  
-- [固件下載](https://github.com/pin1group/3000web/wiki/Firmware)
+- [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)  
+- [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi)  
+- [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)  
+- [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)    
 
 
 #### 玩法
