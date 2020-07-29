@@ -6,13 +6,16 @@
 #### 玩转教程
 - [网关旁路方案](https://github.com/pin1group/3000web/wiki/teach_panglu)
 - [固件下載](https://github.com/pin1group/3000web/wiki/Firmware)
+
 - [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)  
 - [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi) 
 - [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)
 - [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)
 
 
-#### 玩法
+#### 数播玩法
+- [派群云音乐库](https://github.com/pin1group/3000web/wiki/Cloud_Music)
+
 - [数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
 - 数播-Volumio（待定）
 - [数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
@@ -20,7 +23,7 @@
 - [数播-BubbleUPnP](https://github.com/real-pin1group/3000web/wiki/BubbleUPnP)
 - 数播-海贝音乐（待定）
 - [智能家居HA](https://github.com/real-pin1group/3000web/wiki/HomeAssisant)
-- [派群云音乐库](https://github.com/pin1group/3000web/wiki/Cloud_Music)
+
 
 
 # 三匹传
