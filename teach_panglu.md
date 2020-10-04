@@ -98,3 +98,5 @@
 
 强制DHCP服务  
 - 不要试图去抢夺其他路由器的DHCP服务，经测试，大部分情况下，此操作可能会引发其他已提供DHCP服务的路由器的强烈抗议，导致强制开关功能失效。  
+
+[/img]https://github.com/real-pin1group/3000web/blob/master/t_images/DHCP_force.jpg[img]
