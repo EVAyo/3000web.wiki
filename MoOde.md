@@ -38,7 +38,7 @@
 
 - 选择右上角的菜单，点击“**Config**”
 
-![https://raw.githubusercontent.com/real-pin1group/3000web/blob/master/player_images/config01_moode.JPG](https://raw.githubusercontent.com/real-pin1group/3000web/blob/master/player_images/config01_moode.JPG)
+![https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG)
 
 
 - 首先点击“**System**”
