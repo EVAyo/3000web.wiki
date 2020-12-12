@@ -1,5 +1,7 @@
 《提问的艺术》 -- by 厨师老师
 
+![叫你不读《提问的艺术》！](https://github.com/real-pin1group/3000web/blob/master/t_images/Art_of_Questioning.jpg)
+
 1. 禁止的提问方式：“某某某在不在呀”，“有没有人会xxx啊”，准确详细地说明你的问题。不要做抽象派，你又不是梵高！
 
 2. 提问忌自称小白（或新手，年纪大了等其它),认真地描述问题，别整这些废话；
