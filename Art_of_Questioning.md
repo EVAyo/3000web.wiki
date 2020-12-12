@@ -1,4 +1,7 @@
-《提问的艺术》 -- by 厨师老师
+***
+# 《提问的艺术》 -- by 厨师老师
+
+***
 
 ![叫你不读《提问的艺术》！](https://github.com/real-pin1group/3000web/blob/master/t_images/Art_of_Questioning.jpg)
 
@@ -21,3 +24,4 @@
 > 我尝试了如下步骤 xxxxxxxx
 > 但是我还是遇到 了如下问题 xxxxx, 我的配置（或命令行运行参数）截图 如下 xxxxxxx
 
+***
