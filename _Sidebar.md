@@ -36,7 +36,7 @@
 #### 其他
 * [绝版DIY盒子晒照](https://www.evernote.com/shard/s652/sh/70ee33ec-3200-462b-b57f-a75850d14998/05e1de0fde0a68db0d787581f13c7552)
 
-* [厨师版《提问的艺术》](https://github.com/real-pin1group/3000web/wiki/ArtofAsk)
+* [厨师版《提问的艺术》](https://github.com/real-pin1group/3000web/wiki/Art_of_Questioning)
 
 
 
