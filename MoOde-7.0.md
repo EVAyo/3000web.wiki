@@ -43,7 +43,7 @@
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg)
 
 
-1. 设置音频参数，点击“**Audio
+1. 设置音频参数，点击“**Audio**”
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
@@ -68,9 +68,26 @@
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config06.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config06.jpg)
 
+
+* “**Audio buffer size**”为播放音乐的缓存，为了更好的点播体验，建议把默认的4M提高到32M以上。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config07.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config07.jpg)
+
+
+* **Airplay**为水果设备的音乐推送服务；**Spotify**为该app的推送服务；**Squeezelit**为ROON的音乐推送服务，用户可根据自身情况来设置。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config08.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config08.jpg)
+
+
+* **UPnP/DLNA**为专业无损音乐推送服务，安卓用户推荐用BubbleUPnP来配合使用，具体请参考：。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config09.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config09.jpg)
+
+
 2. 设置网络参数，点击“**Network**”
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
+
 
 
 3. 设置系统参数，点击“**System**”
