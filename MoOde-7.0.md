@@ -15,7 +15,7 @@
 
 - 固件下载地址：[点击此处](https://t.me/NewPiN1Channel)
 
-- 烧录方式：推荐使用balenaEtcher (https://www.balena.io/etcher/) 写入u盘
+- 刷机方法：请仔细查看固件中包含的说明档
 
 - 此固件仅为群友体验之用，一切对其商用或以此获得非法收入的行为都与本群无关。
 
@@ -36,9 +36,11 @@
 # 参数设置
 [返回目录](#目录)
 
+- 首次登陆MoOde，请先进行参数配置后再进行挂载音源等操作；
+
 - 选择右上角的菜单，点击“**Config**”
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config01_moode.JPG)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg)
 
 
 - 首先点击“**System**”
