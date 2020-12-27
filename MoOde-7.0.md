@@ -207,6 +207,11 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg)
 
 
+4. 在播放界面，可通过点击歌曲名旁边的...对播放列表进行删减或播放顺序调整。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg)
+
+
 ***
 
 # 设备适配
@@ -214,7 +219,7 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 
 **当前已经适配固件的设备：**
 
-- 树莓派3B/3B+/4
+- 树莓派3B/3B+/4 （请至[官方地址下载](https://github.com/moode-player/moode/releases)）
 - N1
 - 贝壳云
 - OrangePi Zero Plus
