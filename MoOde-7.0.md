@@ -4,7 +4,7 @@
 - [固件准备](#固件准备)
 - [数播登陆方式](#数播登陆方式)
 - [参数设置](#参数设置)
-- [音频文件加载](#音频文件加载)
+- [自定义音源挂载](#自定义音源挂载)
 - [播放界面定制](#播放界面定制)
 - [设备适配](#设备适配)
    
@@ -121,7 +121,11 @@ _注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法
 * 需要自定义Hostname来方便http://xxx.local/登陆，请在SSH中输入armbian-config指令，并进去修改Hostname。
 
 
-4. 挂载音源，点击“**Library**”
+***
+# 自定义音源挂载
+[返回目录](#目录)
+
+* 挂载音源，点击“**Library**”
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
@@ -160,38 +164,6 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config19.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config19.jpg)
 
-
-***
-# 音频文件加载
-[返回目录](#目录)
-
-- 进入“**Library**”，点击“**Create**”加载内网中的NAS资源
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG)
-
-
-- 先扫描内网的NAS设备后选择存有音频文件的NAS分区（建议EDIT将加载NAS的具体地址编辑上去，而非NAS的HOST名称）
-- 输入加载分区的访问账号与密码，若默认为**匿名访客**模式，请在**User ID**的项目内填入**guest**，密码留空
-- 设置加载分区的名称后，点击左上角的SAVE按钮，并返回上一页
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config08_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config08_moode.JPG)
-
-
-- 成功加载分区后，播放资源里就能有该地址的选择：点击NAS
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config09_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config09_moode.JPG)
-
-
-- 第一次加载成功NAS分区，地址前面会有绿色的✔
-- 第一次加载的分区，数播系统将自带扫描其内所有目录下的音频文件及相关封面等，右上角有标识加载中的转圈（扫描时间长短视文件多寡为准）
-- 之后若加载分区内新增或更新了音频内容，可点击UPDATE进行资料库的更新扫描
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config07_moode.JPG)
-
-
-- 若要加载某个目录或音频文件到播放列表，可点击该目录或音频文件前的图标弹出相关菜单
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config10_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config10_moode.JPG)
 
 ***
 # 播放界面定制
