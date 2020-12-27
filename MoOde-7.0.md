@@ -212,6 +212,8 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg)
 
 
+5. 在播放界面，可通过点击**专辑封面**跳转回到首页。
+
 ***
 
 # 设备适配
