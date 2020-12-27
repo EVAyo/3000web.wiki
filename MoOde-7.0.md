@@ -133,6 +133,7 @@ _注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法
 
 * 注意：
 > 若为匿名账号，请在UserID中输入**guest**，Password留空
+
 > 若SAMBA源为高版本，请在Advanced-Mount flags中设定vers=3.0 (默认值为1.0)
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config15.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config15.jpg)
