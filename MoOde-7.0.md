@@ -43,20 +43,27 @@
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg)
 
 
-- 首先点击“**System**”
+1. 设置音频参数，点击“**Audio**”
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config02_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config02_moode.JPG)
-
-
-- 确保网线连接已经打开
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config03_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config03_moode.JPG)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
 
+2. 设置网络参数，点击“**Network**”
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
+
+
+3. 设置系统参数，点击“**System**”
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 - 点击正中间顶部的“**Audio Config**”，进入MPD的设置
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG)
 
+
+4. 挂载音源，点击“**Library**”
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
 - “Volume control”中若设置成“**Disabled**”，即为100%播放音量输出；若设置为"**Software**”，则播放音量可调（**默认音量为0**）
 
