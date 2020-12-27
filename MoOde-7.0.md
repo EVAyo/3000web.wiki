@@ -79,10 +79,14 @@
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config08.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config08.jpg)
 
 
-* **UPnP/DLNA**为专业无损音乐推送服务，安卓用户推荐用BubbleUPnP来配合使用，具体请参考：。
+* **UPnP/DLNA**为专业无损音乐推送服务，安卓用户推荐用BubbleUPnP来配合使用，具体请参考：[數播(BubbleUPnP使用指南)](https://github.com/real-pin1group/3000web/wiki/BubbleUPnP)。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config09.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config09.jpg)
 
+
+_注意：UPnP中的A/V Services及OpenHome Services建议按如下图进行设置，否则可能会导致UPnP的播放列表无法完整传输过来MoOde中_
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config10.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config10.jpg)
 
 2. 设置网络参数，点击“**Network**”
 
@@ -102,14 +106,7 @@
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
-- “Volume control”中若设置成“**Disabled**”，即为100%播放音量输出；若设置为"**Software**”，则播放音量可调（**默认音量为0**）
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config05_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config05_moode.JPG)
-
-
-- MoOde支持ios的**Airplay**推送，也支持BubbleUPNP等提供的**UPNP**服务，设置如下图
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config06_moode.JPG)
 
 ***
 # 音频文件加载
