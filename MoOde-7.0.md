@@ -92,6 +92,21 @@ _注意：UPnP中的A/V Services及OpenHome Services建议按如下图进行设�
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
+* 当网线连接的时候，默认为DHCP自动获取IP地址，建议用户手动锁定MoOde的IP地址，以便日常登陆访问。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config11.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config11.jpg)
+
+
+* 若需要设定WiFi连接，用户需首先点击“**Scan**”，之后在SSID的下拉列表中选择你需要连接的2.4G或5G WiFi热点，输入WiFi密码后，点击“**Connect**”即可完成连接。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config12.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config12.jpg)
+
+
+* 输入WiFi密码后，点击“**Connect**”即可完成连接，连接完成后，WiFi Status会自动显示连接状态，包括可通过WiFi访问的MoOde IP地址。
+
+_注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法连通，需要将上述步骤再完整执行一遍_
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config13.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config13.jpg)
 
 
 3. 设置系统参数，点击“**System**”
@@ -100,6 +115,10 @@ _注意：UPnP中的A/V Services及OpenHome Services建议按如下图进行设�
 - 点击正中间顶部的“**Audio Config**”，进入MPD的设置
 
 ![https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG)
+
+* 默认的设置已完善，无须再调整；
+* 需要只连接WIFI的用户，可关闭 Wait for eth0 address 即可；
+* 需要自定义Hostname来方便http://xxx.local/登陆，请在SSH中输入armbian-config指令，并进去修改Hostname。
 
 
 4. 挂载音源，点击“**Library**”
