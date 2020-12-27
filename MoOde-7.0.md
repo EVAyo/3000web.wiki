@@ -43,10 +43,30 @@
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config01.jpg)
 
 
-1. 设置音频参数，点击“**Audio**”
+1. 设置音频参数，点击“**Audio
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
+* 播放解码器设定，点击“**Edit**”
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config03.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config03.jpg)
+
+
+* “**Output Device**”列表中选择你需要声音输出的设备名，默认是HDMI软解；若插入USB声卡或解码器后，则可以选择它
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config04.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config04.jpg)
+
+
+* “**DSD Support**”列表中选择你如何处理DSD音源的解码，Native为硬解（需要解码器适配）；Dop为软解成PCM输出
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config05.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config05.jpg)
+
+* “**Mix Type**”为音量控制的方法，Software为界面控制音量大小（强烈建议终端设备为耳机的用户设置这个模式，否则耳膜Boom……）；Disabled为100%输出并由播放终端的音箱或耳机来控制实际音量
+
+
+* “**SoX Resampling**”为软升频的操作，可人为将16/44.1的普通无损音源升频到24/96的Hi-Res体验，实际升频效果以个人操作及脑放程度为准。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config06.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config06.jpg)
 
 2. 设置网络参数，点击“**Network**”
 
