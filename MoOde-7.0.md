@@ -118,8 +118,8 @@ _注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法
 ![https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config04_moode.JPG)
 
 * 默认的设置已完善，无须再调整；
-* 需要只连接WIFI的用户，可关闭 Wait for eth0 address 即可；
-* 需要自定义Hostname来方便http://xxx.local/登陆，请在SSH中输入armbian-config指令，并进去修改Hostname。
+* 需要只连接WIFI的用户，可关闭 **Wait for eth0 address** 即可；
+* 需要自定义Hostname来方便 http://xxx.local/ 登陆，请在SSH中输入**armbian-config**指令，并进去修改Hostname。
 
 
 ***
@@ -139,12 +139,12 @@ _注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法
 * 注意：
 > 若为匿名账号，请在UserID中输入**guest**，Password留空
 
-> 若SAMBA源为高版本，请在Advanced-Mount flags中设定vers=3.0 (默认值为1.0)
+> 若SAMBA源为高版本，请在**Advanced-Mount flags**中设定vers=3.0 (默认值为1.0)
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config15.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config15.jpg)
 
 
-* NFS源挂载，需要在Path-Edit中手动输入链接地址。
+* NFS源挂载，需要在**Path-Edit**中手动输入链接地址。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config16.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config16.jpg)
 
@@ -159,7 +159,7 @@ _注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config18.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config18.jpg)
 
 
-* 若用户因特殊原因，想立即中止刮削并保留之前的刮削结果列表，请至Config-Audio-MPD Options-MPD Settings，点击“**Restart**”，等它完成页面的自动刷新且给出MPD Restart已完成的提示后，中止刮削的动作才算完成。
+* 若用户因特殊原因，想立即中止刮削并保留之前的刮削结果列表，请至**Config-Audio-MPD Options-MPD Settings**，点击“**Restart**”，等它完成页面的自动刷新且给出MPD Restart已完成的提示后，中止刮削的动作才算完成。
 
 _注意：每次刮削操作完成后，需等待若干时间，后台才能完成相关文件的索引工作，才能再次进行刮削操作。_
 
@@ -187,27 +187,27 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 # 音乐点播
 [返回目录](#目录)
 
-* 在首页左上角的Library下拉列表，可以选择不同的索引风格，包括Folder（文件夹）、Tag（文件信息）、Album（海报墙）。
+* 在首页左上角的Library下拉列表，可以选择不同的索引风格，包括**Folder**（文件夹）、**Tag**（文件信息）、**Album**（海报墙）。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config22.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config22.jpg)
 
 
-1. 在Folder（文件夹）索引模式下点播：点击文件夹图标，在弹出的列表中选择/添加到播放列表。
+1. 在**Folder**（文件夹）索引模式下点播：点击文件夹图标，在弹出的列表中选择/添加到播放列表。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config23.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config23.jpg)
 
 
-2. 在Tag（文件信息）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
+2. 在**Tag**（文件信息）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config25.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config25.jpg)
 
 
-3. 在Album（海报墙）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
+3. 在**Album**（海报墙）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg)
 
 
-4. 在播放界面，可通过点击歌曲名旁边的...对播放列表进行删减或播放顺序调整。
+4. 在播放界面，可通过点击歌曲名旁边的**...**对播放列表进行删减或播放顺序调整。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg)
 
