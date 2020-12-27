@@ -6,6 +6,7 @@
 - [参数设置](#参数设置)
 - [自定义音源挂载](#自定义音源挂载)
 - [播放界面定制](#播放界面定制)
+- [音乐点播](#音乐点播)
 - [设备适配](#设备适配)
    
 
@@ -169,20 +170,41 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 # 播放界面定制
 [返回目录](#目录)
 
-- 若MPD的Volume Control设置成**Disabled**，播放界面中的播放音量即不可调整，音量由终端（音箱、功放等）负责控制；
-- 若MPD的Volume Control设置成**Software**，播放界面中的播放音量**默认为0**，请按实际需求进行调整
+* 点击右上角下拉菜单，选择“**Preferences**”
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config11_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config11_moode.JPG)
+1. 在Appearance中设定你喜欢的主题与字体颜色
 
-
-- 点击右上角菜单，选择Appearance，可对播放界面进行定制
-
-![https://github.com/pin1group/3000web/blob/master/player_images/config12_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config12_moode.JPG)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config20.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config20.jpg)
 
 
-- 可加载自己喜欢的壁纸作为播放界面的背景图案，壁纸大小不得大于1M，Alpha blend(背景图透明度）设置成1.0以下即可
+2. 在Library中设定Tag和海报墙视角下的首页风格配置
 
-![https://github.com/pin1group/3000web/blob/master/player_images/config13_moode.JPG](https://github.com/pin1group/3000web/blob/master/player_images/config13_moode.JPG)
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config21.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config21.jpg)
+
+
+***
+
+# 音乐点播
+[返回目录](#目录)
+
+* 在首页左上角的Library下拉列表，可以选择不同的索引风格，包括Folder（文件夹）、Tag（文件信息）、Album（海报墙）。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config22.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config22.jpg)
+
+
+1. 在Folder（文件夹）索引模式下点播：点击文件夹图标，在弹出的列表中选择/添加到播放列表。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config23.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config23.jpg)
+
+
+2. 在Tag（文件信息）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config25.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config25.jpg)
+
+
+3. 在Album（海报墙）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg)
 
 
 ***
@@ -196,7 +218,7 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 - N1
 - 贝壳云
 - OrangePi Zero Plus
-- NanoPi Neo2 (屏幕功能暂时未适配）
+- NanoPi Neo2 (屏幕功能未适配）
 
 
 ***
