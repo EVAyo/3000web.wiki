@@ -17,6 +17,7 @@
 - [派群云音乐库](https://github.com/pin1group/3000web/wiki/Cloud_Music)
 ####
 - [数播-MoOde](https://github.com/pin1group/3000web/wiki/MoOde)
+- [数播-MoOde7](https://github.com/real-pin1group/3000web/wiki/MoOde-7.0)
 - 数播-Volumio（待定）
 - [数播-Roon](https://github.com/pin1group/3000web/wiki/Roon)
 - [数播-nPlayer](https://github.com/pin1group/3000web/wiki/nPlayer)
