@@ -125,6 +125,39 @@ _注意：点击连接WiFi后，请勿手动刷新页面，否则将可能无法
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config02.jpg)
 
+* 点击“**Create**”，创建新的音源，一般是NAS的音乐文件夹
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config14.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config14.jpg)
+
+* 点击“**Scan**”后，在下拉列表中找到你本地NAS上已经分享的连接
+
+* 注意：
+> 若为匿名账号，请在UserID中输入**guest**，Password留空
+> 若SAMBA源为高版本，请在Advanced-Mount flags中设定vers=3.0 (默认值为1.0)
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config15.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config15.jpg)
+
+
+* NFS源挂载，需要在Path-Edit中手动输入链接地址。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config16.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config16.jpg)
+
+
+* 音源挂载完毕后，请回到首页，按右上角列表中的“**Update Library**”，MoOde就会对进行刮削。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config17.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config17.jpg)
+
+
+* 过一会儿后，按首页的刷新图标，将会自动出现NAS字样，其中就是MoOde对你所添加音源的刮削列表；首页右上角的转圈仍为停止，说明此时刮削工作仍未完成，建议不要进其他行任何操作。
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config18.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config18.jpg)
+
+
+* 若用户因特殊原因，想立即中止刮削并保留之前的刮削结果列表，请至Config-Audio-MPD Options-MPD Settings，点击“**Restart**”，等它完成页面的自动刷新且给出MPD Restart已完成的提示后，中止刮削的动作才算完成。
+
+_注意：每次刮削操作完成后，需等待若干时间，后台才能完成相关文件的索引工作，才能再次进行刮削操作。_
+
+![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config19.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config19.jpg)
 
 
 ***
