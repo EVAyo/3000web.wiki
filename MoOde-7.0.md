@@ -196,25 +196,27 @@ _注意：每次刮削操作完成后，需等待若干时间，后台才能完�
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config23.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config23.jpg)
 
+2. 若需要更新专辑列表信息，可点击“**Update this Folder**”。
 
-2. 在**Tag**（文件信息）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
+
+3. 在**Tag**（文件信息）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config25.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config25.jpg)
 
 
-3. 在**Album**（海报墙）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
+4. 在**Album**（海报墙）索引模式下点播：点击专辑/歌曲图标，在弹出的列表中选择/添加到播放列表。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config27.jpg)
 
 
-4. 在播放界面，可通过点击歌曲名旁边的**...**对播放列表进行删减或播放顺序调整。
+5. 在播放界面，可通过点击歌曲名旁边的**...**对播放列表进行删减或播放顺序调整。
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config24.jpg)
 
 
-5. 在播放界面，可通过点击**专辑封面**跳转回到首页；
+6. 在播放界面，可通过点击**专辑封面**跳转回到首页；
 
-6. 若需要更新专辑列表信息，可右击专辑图标并选择“**Update this Folder**”。
+
 
 ***
 
