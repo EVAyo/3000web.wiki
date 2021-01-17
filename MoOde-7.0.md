@@ -58,7 +58,7 @@
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config04.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config04.jpg)
 
 
-* “**DSD Support**”列表中选择你如何处理DSD音源的解码，Native为硬解（需要解码器适配）；Dop为软解成PCM输出
+* “**DSD Support**”列表中选择你如何处理DSD音源的解码，Native为硬解（需要解码器适配）；Dop为通过PCM通道输出DSD
 
 ![https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config05.jpg](https://github.com/real-pin1group/3000web/blob/master/player_images/Moode_config05.jpg)
 
