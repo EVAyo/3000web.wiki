@@ -10,7 +10,6 @@
 - [N1教程](https://github.com/pin1group/3000web/wiki/teach_n1)  
 - [Pi教程](https://github.com/pin1group/3000web/wiki/teach_pi) 
 - [贝壳云 玩法](https://github.com/pin1group/3000web/wiki/player_beike)
-- [闻上云 玩法](https://github.com/pin1group/3000web/wiki/player_wisnuc)
 
 
 #### 数播玩法
