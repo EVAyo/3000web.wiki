@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 前言：
 > _在日常群聊中，我们发现很多群友经常会问些莫名其妙的问题，为此他们的问题通常会引发其他群友的反感；为了帮助这些群友提问，我们特别推出了“厨师老师的[《提问的艺术》](https://github.com/real-pin1group/3000web/wiki/Art_of_Questioning)”，供群友们学习！_
 
@@ -164,3 +165,6 @@ https://item.taobao.com/item.htm?id=572291731778
 
 
 
+=======
+Welcome to the 3000web wiki!
+>>>>>>> aa9a4c6397420f8b8b83967cefacdb67b1ee2304
